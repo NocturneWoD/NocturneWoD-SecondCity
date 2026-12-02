@@ -93,6 +93,6 @@
 		}
 	},
 	"max_npcs": 45,
-	"umbra_map_path": "map_files/Vampire/westfield_mall",
-	"umbra_map_file": "westfield_umbra.dmm"
+	"umbra_map_path": "map_files/Vampire/palm_desert",
+	"umbra_map_file": "palm_desert_umbra.dmm"
 }
