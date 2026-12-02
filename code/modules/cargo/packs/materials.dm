@@ -52,14 +52,6 @@
 	contains = list(/obj/item/stack/sheet/mineral/wood/fifty)
 	crate_name = "wood planks crate"
 
-/datum/supply_pack/materials/iron50
-	name = "50 Iron Sheets"
-	desc = "Turn boring metal groundwork into beautiful \
-		panelled flooring and much more with fifty iron sheets!"
-	cost = CARGO_CRATE_VALUE * 4
-	contains = list(/obj/item/stack/sheet/mineral/iron/fifty)
-	crate_name = "iron sheets crate"
-
 /datum/supply_pack/materials/glass50
 	name = "50 Glass Sheets"
 	desc = "Create a bunch of glass panels."
@@ -68,11 +60,20 @@
 	crate_name = "glass sheets crate"
 
 /datum/supply_pack/materials/cloth50
-	name = "50 Cloth Sheets"
+	name = "Cloth Sheets"
 	desc = "Create a bunch of cloth items."
 	cost = CARGO_CRATE_VALUE * 2
-	contains = list(/obj/item/stack/sheet/cloth/fifty)
-	crate_name = "cloth Sheets crate"
+	contains = list(/obj/item/stack/sheet/cloth/five),
+	list(/obj/item/stack/sheet/cloth/five),
+	list(/obj/item/stack/sheet/cloth/five),
+	list(/obj/item/stack/sheet/cloth/five),
+	list(/obj/item/stack/sheet/cloth/five),
+	list(/obj/item/stack/sheet/cloth/five),
+	list(/obj/item/stack/sheet/cloth/five),
+	list(/obj/item/stack/sheet/cloth/five),
+	list(/obj/item/stack/sheet/cloth/five),
+	list(/obj/item/stack/sheet/cloth/five),
+	crate_name = "Cloth Sheets crate"
 
 /datum/supply_pack/materials/foamtank
 	name = "Firefighting Foam Tank Crate"
