@@ -72,7 +72,7 @@
 	list(/obj/item/stack/sheet/cloth/five),
 	list(/obj/item/stack/sheet/cloth/five),
 	list(/obj/item/stack/sheet/cloth/five),
-	list(/obj/item/stack/sheet/cloth/five),
+	list(/obj/item/stack/sheet/cloth/five)
 	crate_name = "Cloth Sheets crate"
 
 /datum/supply_pack/materials/foamtank
