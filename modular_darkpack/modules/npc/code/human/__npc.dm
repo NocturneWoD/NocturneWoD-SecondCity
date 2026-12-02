@@ -70,7 +70,6 @@
 
 	var/lifespan = 0	//How many cycles. He'll be deleted if over than a ten thousand
 	var/old_movement = FALSE
-	var/max_stat = 2
 
 	var/list/spotted_bodies = list()
 
@@ -118,7 +117,6 @@
 
 /mob/living/carbon/human/npc/Destroy()
 	UnregisterSignal(src, list(COMSIG_ATOM_WAS_ATTACKED, COMSIG_LIVING_MOB_BUMPED, COMSIG_CARBON_HELP_ACT))
-	QDEL_NULL(socialrole)
 	danger_source = null
 	QDEL_NULL(afraid_of_fire)
 	last_attacker = null
@@ -133,6 +131,7 @@
 	drop_on_death_list = null
 	GLOB.npc_list -= src
 	GLOB.alive_npc_list -= src
+	SShumannpcpool.currentrun -= src
 	SShumannpcpool.try_repopulate()
 	return ..()
 
@@ -268,4 +267,9 @@
 	return TRUE
 
 /mob/living/carbon/human/npc/proc/ghoul_player_controlled(mob/owner)
+	// NOCTURNE ADDITION START
+	for (var/obj/item/dropping_item in drop_on_death_list)
+		LAZYREMOVE(drop_on_death_list, dropping_item)
+		REMOVE_TRAIT(dropping_item, TRAIT_NODROP, NPC_ITEM_TRAIT)
+	// NOCTURNE ADDITION END
 	message_admins("[key_name_admin(src)] has became a ghoul by [key_name_admin(owner)].")

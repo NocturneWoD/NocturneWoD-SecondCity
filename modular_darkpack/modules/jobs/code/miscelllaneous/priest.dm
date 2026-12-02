@@ -6,7 +6,7 @@
 	supervisors = "your faith"
 	config_tag = "PRIEST"
 	outfit = /datum/outfit/job/vampire/priest
-	job_flags = STATION_JOB_FLAGS // NOCTURNE EDIT - ORIGINAL: job_flags = CITY_JOB_FLAGS
+	job_flags = CITY_JOB_FLAGS
 	display_order = JOB_DISPLAY_ORDER_PRIEST
 	exp_required_type_department = EXP_TYPE_CHURCH
 	departments_list = list(
@@ -42,3 +42,8 @@
 	l_hand = /obj/item/vamp/keys/church
 	back = /obj/item/storage/backpack/satchel
 	backpack_contents = list(/obj/item/card/credit=1)
+
+/datum/outfit/job/vampire/priest/pre_equip(mob/living/carbon/human/H)
+	. = ..()
+	if(H.mind)
+		H.mind.set_holy_role(HOLY_ROLE_PRIEST)
