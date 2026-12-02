@@ -34,8 +34,8 @@
 			"total_positions": 3
 		},
 		"Taxi Driver": {
-			"spawn_positions": 0,
-			"total_positions": 0
+			"spawn_positions": 1,
+			"total_positions": 1
 		},
 
 		"Brusier": {
@@ -88,9 +88,11 @@
 		},
 
 		"Truthcatcher": {
-			"spawn_positions": 0,
-			"total_positions": 0
+			"spawn_positions": 1,
+			"total_positions": 1
 		}
 	},
-	"max_npcs": 45
+	"max_npcs": 45,
+	"umbra_map_path": "map_files/Vampire/westfield_mall",
+	"umbra_map_file": "westfield_umbra.dmm"
 }
