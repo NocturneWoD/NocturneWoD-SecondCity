@@ -66,6 +66,7 @@
 	contains = list(/obj/item/stack/sheet/cloth/five),
 	list(/obj/item/stack/sheet/cloth/five),
 	list(/obj/item/stack/sheet/cloth/five),
+	list(/obj/item/stack/sheet/cloth/five),
 	list(/obj/item/stack/sheet/cloth/five)
 	crate_name = "cloth Sheets crate"
 
