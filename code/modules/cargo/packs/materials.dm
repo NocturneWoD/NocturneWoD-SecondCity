@@ -38,6 +38,27 @@
 	contains = list(/obj/item/stack/sheet/mineral/wood/fifty)
 	crate_name = "wood planks crate"
 
+/datum/supply_pack/materials/glass50
+	name = "50 Glass Sheets"
+	desc = "Create a bunch of windows."
+	cost = CARGO_CRATE_VALUE * 2
+	contains = list(/obj/item/stack/sheet/glass/fifty)
+	crate_name = "glass sheets crate"
+
+/datum/supply_pack/materials/cloth20
+	name = "20 Cloth Sheets"
+	desc = "Create a bunch of uniforms."
+	cost = CARGO_CRATE_VALUE * 2
+	contains = list(/obj/item/stack/sheet/cloth/twenty)
+	crate_name = "cloth sheets crate"
+
+/datum/supply_pack/materials/iron50
+	name = "50 Iron Sheets"
+	desc = "Create a bunch of metal structures."
+	cost = CARGO_CRATE_VALUE * 2
+	contains = list(/obj/item/stack/sheet/metal/iron/fifty)
+	crate_name = "iron sheets crate"
+
 /datum/supply_pack/materials/foamtank
 	name = "Firefighting Foam Tank Crate"
 	desc = "Contains a tank of firefighting foam. Also known as \"plasmaman's bane.\""
