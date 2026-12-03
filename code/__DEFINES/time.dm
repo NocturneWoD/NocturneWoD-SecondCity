@@ -2,7 +2,7 @@
 #define MIDNIGHT_ROLLOVER 864000
 
 /// In-universe, SS13 is set 540 years in the future from the real-world day, hence this number for determining the year-offset for the in-game year.
-#define STATION_YEAR_OFFSET -21 // NOCTURNE EDIT - ORIGINAL: #define STATION_YEAR_OFFSET -17 // DARKPACK EDIT
+#define STATION_YEAR_OFFSET -17 // NOCTURNE EDIT - ORIGINAL: #define STATION_YEAR_OFFSET -17 // DARKPACK EDIT
 
 ///Returns the time that has passed since the game started
 #define STATION_TIME_PASSED(...) (world.time - SSticker.round_start_time)
@@ -181,4 +181,4 @@ When using time2text(), please use "DDD" to find the weekday. Refrain from using
 #define TIMEZONE_ANYWHERE_ON_EARTH -12
 
 /// in the grim darkness of the thirteenth space station there is no timezones, since they break IC game times. Use this for all IC/round time values
-#define NO_TIMEZONE 0
+#define NO_TIMEZONE 12
