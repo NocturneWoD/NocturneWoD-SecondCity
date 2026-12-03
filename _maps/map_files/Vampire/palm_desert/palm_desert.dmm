@@ -802,13 +802,6 @@
 	},
 /turf/open/floor/wood/large,
 /area/vtm/palm_desert/interior/giovanni/mansion)
-"aCc" = (
-/obj/effect/turf_decal/bordur/corner{
-	dir = 4
-	},
-/obj/structure/lamppost/one,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/palm_desert/outside/industrial)
 "aCk" = (
 /obj/effect/turf_decal/bordur{
 	dir = 4
@@ -1143,6 +1136,12 @@
 "aMo" = (
 /turf/open/floor/wood/large,
 /area/vtm/palm_desert/interior/millennium)
+"aMx" = (
+/obj/machinery/light/directional/north,
+/obj/structure/hedge,
+/obj/structure/flora/bush/flowers_yw/style_random,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "aMy" = (
 /obj/structure/noticeboard/directional/north,
 /obj/item/gun/ballistic/automatic/darkpack/ak74{
@@ -1202,6 +1201,10 @@
 /obj/structure/mop_bucket/janitorialcart,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/anarch)
+"aNX" = (
+/obj/effect/decal/cleanable/blood/gibs/torso,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "aOx" = (
 /obj/item/kirbyplants/random,
 /turf/open/floor/wood/smooth/old,
@@ -1761,12 +1764,6 @@
 /obj/machinery/light/directional/east,
 /turf/open/floor/carpet/darkpack/old,
 /area/vtm/palm_desert/interior/rednews)
-"bhm" = (
-/obj/structure/chair/office/light{
-	dir = 1
-	},
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "bhx" = (
 /obj/structure/vampfence/corner/rich{
 	dir = 1;
@@ -2082,6 +2079,11 @@
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/palm_desert/outside/residential)
+"buR" = (
+/obj/structure/hedge,
+/obj/structure/flora/bush/flowers_yw/style_random,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "bvl" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/wood/smooth/old,
@@ -2342,13 +2344,6 @@
 /obj/machinery/sprinkler/area_managed,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/police)
-"bCU" = (
-/obj/structure/chair/sofa/corp/left{
-	color = "#CD5C5C";
-	dir = 1
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
 "bDN" = (
 /obj/structure/closet/crate/large,
 /turf/open/floor/wood/rough,
@@ -2404,9 +2399,17 @@
 	},
 /turf/open/floor/city/circled,
 /area/vtm/palm_desert/interior/clinic)
+"bFi" = (
+/obj/machinery/light/prince/directional/south,
+/turf/open/floor/wood/large,
+/area/vtm/interior/anarch)
 "bFp" = (
 /turf/open/floor/carpet/neon/simple/red,
 /area/vtm/palm_desert/interior/strip_mall_arcade)
+"bFJ" = (
+/obj/effect/decal/cleanable/blood/gibs/limb,
+/turf/open/floor/plating/stone,
+/area/vtm/interior/caves)
 "bFK" = (
 /obj/structure/table/wood,
 /obj/structure/sign/painting/library{
@@ -2457,6 +2460,13 @@
 /obj/machinery/light/small/directional/west,
 /turf/open/floor/plating/canal,
 /area/vtm/interior/sewer)
+"bHv" = (
+/obj/machinery/light/prince/directional/south,
+/obj/structure/chair/stool/bar{
+	dir = 8
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "bHX" = (
 /obj/effect/turf_decal/stock{
 	dir = 8;
@@ -2598,22 +2608,13 @@
 	},
 /turf/open/floor/city/toilet,
 /area/vtm/interior/ghetto)
-"bOm" = (
-/obj/structure/hedge,
-/turf/open/floor/wood/large,
-/area/vtm/interior/anarch)
 "bOD" = (
 /obj/effect/landmark/start/darkpack/citizen/club_worker,
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/anarch)
 "bOF" = (
-/obj/structure/chair/sofa/corp{
-	color = "#CD5C5C";
-	dir = 8
-	},
-/obj/machinery/light/prince/directional/east,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
+/turf/closed/wall/vampwall/painted,
+/area/vtm/interior/tzimisce_manor)
 "bOI" = (
 /obj/structure/closet/crate/coffin,
 /turf/open/floor/plating/canal,
@@ -2642,6 +2643,10 @@
 	},
 /turf/open/floor/carpet/royalblack,
 /area/vtm/palm_desert/interior/giovanni/mansion)
+"bPW" = (
+/obj/fusebox,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "bQv" = (
 /obj/machinery/light/directional/west,
 /obj/structure/rack/tall/metal_shelf,
@@ -2829,9 +2834,9 @@
 /turf/open/floor/wood/large,
 /area/vtm/palm_desert/interior/giovanni/mansion)
 "bYy" = (
-/obj/structure/hedge,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
+/obj/structure/chair/greyscale,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "bYT" = (
 /obj/effect/turf_decal/darkpack/dirt,
 /turf/open/genturf,
@@ -2865,10 +2870,6 @@
 	},
 /turf/open/floor/city/plating_stone,
 /area/vtm/palm_desert/interior/millennium)
-"bZv" = (
-/obj/structure/table/no_smooth/large/cards,
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
 "bZG" = (
 /obj/structure/bath{
 	density = 0;
@@ -3485,12 +3486,6 @@
 	},
 /turf/open/floor/wood/herring,
 /area/vtm/palm_desert/interior/giovanni/mansion)
-"cvL" = (
-/obj/structure/railing{
-	dir = 8
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
 "cwc" = (
 /obj/effect/turf_decal/siding/wood/dark/corner,
 /obj/effect/turf_decal/siding/wood/dark/corner{
@@ -3680,6 +3675,10 @@
 "cAL" = (
 /turf/closed/wall/vampwall/redbrick,
 /area/vtm/palm_desert/interior/giovanni/mansion)
+"cAN" = (
+/obj/structure/table/countertop/black,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "cAO" = (
 /obj/item/stack/sheet/mineral/gold{
 	amount = 50;
@@ -3731,10 +3730,6 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/supply)
-"cDf" = (
-/obj/effect/decal/cleanable/blood/gibs/limb,
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
 "cDq" = (
 /mob/living/carbon/human/npc/hobo,
 /turf/open/floor/plating/rough,
@@ -3906,6 +3901,10 @@
 /obj/structure/platform/lowwall/painted/window,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/gun_store)
+"cJt" = (
+/obj/structure/hedge,
+/turf/open/floor/wood/large,
+/area/vtm/interior/anarch)
 "cJv" = (
 /obj/structure/closet/cabinet,
 /turf/open/floor/carpet/darkpack/redsilver,
@@ -4381,10 +4380,6 @@
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/palm_desert/outside/commercial)
-"cXJ" = (
-/obj/machinery/light/directional/south,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
 "cXP" = (
 /obj/structure/railing,
 /obj/effect/decal/cleanable/dirt,
@@ -4654,11 +4649,13 @@
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/outside/residential)
 "dhV" = (
+/obj/effect/decal/cleanable/blood/gibs/body,
 /turf/open/floor/city/circled,
 /area/vtm/interior/tzimisce_manor)
 "diq" = (
-/turf/closed/wall/vampwall/painted,
-/area/vtm/interior/tzimisce_manor)
+/obj/structure/hedge,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "dis" = (
 /obj/structure/chair/sofa/left/maroon{
 	dir = 4
@@ -4797,10 +4794,6 @@
 /obj/machinery/light/directional/east,
 /turf/open/floor/city/circled,
 /area/vtm/interior/laundromat)
-"dnH" = (
-/obj/structure/sign/city/strip_club,
-/turf/closed/wall/vampwall/city,
-/area/vtm/interior/anarch)
 "dnI" = (
 /obj/effect/landmark/start/darkpack/hunter/soldier,
 /turf/open/floor/plating/sidewalk/poor,
@@ -4871,10 +4864,6 @@
 /obj/structure/table/countertop/teal,
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/strip_mall)
-"dqb" = (
-/obj/machinery/light/prince/directional/south,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
 "dqD" = (
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/commercial)
@@ -5097,10 +5086,6 @@
 	},
 /turf/open/floor/carpet/royalblack,
 /area/vtm/palm_desert/interior/millennium)
-"dxE" = (
-/obj/structure/chair/greyscale,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "dxL" = (
 /obj/structure/chair/office/darkpack{
 	dir = 1
@@ -5361,6 +5346,11 @@
 	},
 /turf/open/floor/plating/rough,
 /area/vtm/interior/sewer)
+"dFL" = (
+/obj/structure/hedge,
+/obj/machinery/light/prince/directional/south,
+/turf/open/floor/wood/large,
+/area/vtm/interior/anarch)
 "dFR" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/plating/sidewalk,
@@ -6546,6 +6536,13 @@
 	color = "#8080AA"
 	},
 /area/vtm/palm_desert/interior/strip_mall_arcade)
+"eqC" = (
+/obj/effect/turf_decal/bordur{
+	dir = 5
+	},
+/obj/structure/lamppost/one,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/palm_desert/outside/industrial)
 "eqE" = (
 /obj/effect/decal/wallpaper/red,
 /turf/closed/wall/vampwall/brick_old,
@@ -7258,10 +7255,6 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/commercial)
-"eSd" = (
-/obj/machinery/light/prince/directional/north,
-/turf/open/floor/light/colour_cycle/dancefloor_a,
-/area/vtm/interior/anarch)
 "eSf" = (
 /turf/open/openspace,
 /area/vtm/palm_desert/outside/commercial)
@@ -8078,6 +8071,10 @@
 	},
 /turf/open/floor/city/toilet,
 /area/vtm/palm_desert/interior/clinic)
+"fqi" = (
+/obj/structure/sign/city/strip_club,
+/turf/closed/wall/vampwall/city,
+/area/vtm/interior/anarch)
 "fqq" = (
 /obj/effect/turf_decal/siding/wood/light{
 	dir = 1
@@ -8135,10 +8132,6 @@
 /obj/effect/turf_decal/bordur,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert)
-"frX" = (
-/obj/effect/decal/cleanable/blood/gibs/body,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
 "fsz" = (
 /turf/open/floor/plating/stone,
 /area/vtm/interior/sewer)
@@ -8368,13 +8361,6 @@
 	},
 /turf/open/floor/iron/stairs,
 /area/vtm/interior/police)
-"fBb" = (
-/obj/structure/chair/sofa/corp/right{
-	dir = 4;
-	color = "#CD5C5C"
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
 "fBh" = (
 /obj/effect/mapping_helpers/door/lock,
 /obj/effect/mapping_helpers/door/lock_difficulty/eight,
@@ -8533,6 +8519,10 @@
 /obj/vampire_computer/prince,
 /turf/open/floor/plating/canalplating,
 /area/vtm/interior/sewer/nosferatu_town)
+"fHB" = (
+/obj/effect/landmark/start/darkpack/voivode/zadruga,
+/turf/open/floor/carpet/darkpack/bluegold,
+/area/vtm/interior/tzimisce_manor)
 "fHL" = (
 /obj/structure/table/wood,
 /obj/vampire_computer{
@@ -8666,6 +8656,12 @@
 	},
 /turf/open/floor/city/plating,
 /area/vtm/palm_desert/interior/salon)
+"fLK" = (
+/obj/structure/chair/wood/darkpack{
+	dir = 1
+	},
+/turf/open/floor/plating/stone,
+/area/vtm/interior/caves)
 "fLW" = (
 /obj/effect/turf_decal/darkpack/dirt{
 	dir = 10
@@ -8829,6 +8825,12 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/library)
+"fQH" = (
+/obj/structure/chair/wood/darkpack/red{
+	dir = 4
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "fQT" = (
 /obj/structure/railing{
 	dir = 6
@@ -9142,10 +9144,6 @@
 /obj/item/kirbyplants/random,
 /turf/open/floor/city/plating_mono,
 /area/vtm/palm_desert/interior/anarch)
-"fZZ" = (
-/obj/effect/decal/cleanable/blood/gibs/xeno,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
 "gad" = (
 /obj/structure/table/wood,
 /obj/machinery/microwave{
@@ -9431,13 +9429,6 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/interior/setite)
-"gmv" = (
-/obj/structure/vampdoor/woodglass,
-/obj/effect/mapping_helpers/door/access/old_clan_tzimisce,
-/obj/effect/mapping_helpers/door/lock,
-/obj/effect/mapping_helpers/door/lock_difficulty/seven,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
 "gmS" = (
 /obj/effect/turf_decal/bordur{
 	dir = 8
@@ -10260,6 +10251,13 @@
 /obj/item/kirbyplants/random,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/library)
+"gKD" = (
+/obj/structure/chair/sofa/corp/corner{
+	dir = 8;
+	color = "#CD5C5C"
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "gKF" = (
 /obj/structure/lamppost/one{
 	dir = 4
@@ -10603,10 +10601,6 @@
 	},
 /turf/open/floor/wood/large,
 /area/vtm/palm_desert/interior/giovanni/mansion)
-"haK" = (
-/obj/structure/chair/wood/darkpack,
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
 "hbb" = (
 /obj/structure/chair/wood/darkpack/red{
 	dir = 8
@@ -10667,6 +10661,12 @@
 /obj/effect/landmark/navigate_destination,
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/interior/supply)
+"hcT" = (
+/obj/machinery/light/prince/directional/north,
+/obj/structure/hedge,
+/obj/structure/flora/bush/flowers_yw/style_random,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "hcW" = (
 /obj/structure/closet/secure_closet/freezer/fridge/all_access,
 /turf/open/floor/wood/smooth/old,
@@ -10916,6 +10916,10 @@
 /obj/effect/decal/wallpaper/paper/darkred/low,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/library)
+"hly" = (
+/obj/structure/platform/lowwall/brick/window,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "hlF" = (
 /obj/structure/railing{
 	color = "#876E4B"
@@ -11006,6 +11010,13 @@
 	},
 /turf/open/floor/plating/granite/black,
 /area/vtm/palm_desert/interior/millennium)
+"hnK" = (
+/obj/effect/turf_decal/bordur/corner{
+	dir = 4
+	},
+/obj/structure/lamppost/one,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/palm_desert/outside/industrial)
 "hou" = (
 /obj/structure/chair/sofa/city_bench/metal/right{
 	dir = 4
@@ -11059,6 +11070,12 @@
 	},
 /turf/open/misc/dirt,
 /area/vtm/interior/sewer/nosferatu_town)
+"hqL" = (
+/obj/structure/pole{
+	pixel_w = -16
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "hra" = (
 /obj/effect/turf_decal/bordur{
 	dir = 1
@@ -11132,6 +11149,9 @@
 	},
 /turf/open/floor/carpet/darkpack/orangesilver,
 /area/vtm/palm_desert/interior/townhall)
+"hsV" = (
+/turf/open/floor/carpet/darkpack/bluegold,
+/area/vtm/interior/tzimisce_manor)
 "htC" = (
 /obj/structure/vampfence,
 /turf/open/floor/plating/sidewalk/poor,
@@ -11191,9 +11211,6 @@
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/library)
 "hvi" = (
-/obj/structure/sign/painting/library{
-	pixel_y = 32
-	},
 /obj/structure/chair/sofa/corp,
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/anarch)
@@ -11292,10 +11309,6 @@
 /obj/effect/decal/cleanable/cardboard,
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/outside/supply)
-"hyA" = (
-/obj/machinery/light/directional/north,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
 "hyH" = (
 /obj/structure/table/wood/fancy/royalblack,
 /obj/effect/turf_decal/siding/wideplating/dark,
@@ -11495,12 +11508,6 @@
 /obj/structure/extinguisher_cabinet/directional/east,
 /turf/open/floor/plating/rough,
 /area/vtm/palm_desert/interior/anarch)
-"hEv" = (
-/obj/structure/fake_stairs/wood/directional/north{
-	color = "#CD5C5C"
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
 "hEy" = (
 /obj/structure/chair/stool/bar/darkpack/blue,
 /obj/effect/turf_decal/trimline/blue,
@@ -11745,10 +11752,6 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/police)
-"hMC" = (
-/obj/effect/decal/cleanable/blood/gibs/torso,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
 "hMH" = (
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/palm_desert/interior/townhall)
@@ -11866,6 +11869,14 @@
 /obj/effect/landmark/npcactivity,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/commercial)
+"hRm" = (
+/obj/structure/chair/sofa/corp/corner{
+	dir = 8;
+	color = "#CD5C5C"
+	},
+/obj/machinery/light/prince/directional/south,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "hRO" = (
 /turf/open/floor/city/toilet,
 /area/vtm/interior/anarch)
@@ -12214,6 +12225,10 @@
 /obj/machinery/iv_drip,
 /turf/open/floor/city/circled,
 /area/vtm/palm_desert/interior/clinic)
+"ihh" = (
+/obj/effect/decal/cleanable/blood/gibs/down,
+/turf/open/floor/plating/stone,
+/area/vtm/interior/caves)
 "ihi" = (
 /obj/structure/transport/linear/public,
 /turf/open/floor/plating/elevatorshaft,
@@ -12570,13 +12585,6 @@
 /obj/item/chair/plastic/darkpack,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/sewer)
-"ira" = (
-/obj/structure/platform/lowwall/brick/window,
-/obj/structure/curtain/bounty{
-	color = "#ff5145"
-	},
-/turf/open/genturf,
-/area/vtm/interior/anarch)
 "ird" = (
 /obj/structure/railing{
 	dir = 1;
@@ -12980,6 +12988,10 @@
 /obj/machinery/light/prince/directional/east,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/library)
+"iEt" = (
+/obj/structure/table/countertop/black,
+/turf/open/floor/carpet/darkpack/bluegold,
+/area/vtm/interior/tzimisce_manor)
 "iEF" = (
 /obj/structure/curtain/bounty{
 	pixel_y = 15;
@@ -13359,12 +13371,6 @@
 	},
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/outside/residential)
-"iQg" = (
-/obj/structure/pole{
-	pixel_w = -16
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
 "iQK" = (
 /obj/effect/turf_decal/bordur/corner,
 /turf/open/floor/plating/roofwalk,
@@ -13438,7 +13444,7 @@
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/millennium)
 "iSI" = (
-/obj/structure/chair/sofa/corp/right{
+/obj/structure/chair/sofa/corp/left{
 	color = "#CD5C5C";
 	dir = 1
 	},
@@ -13713,10 +13719,6 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/interior/strip_mall)
-"jdC" = (
-/obj/fusebox,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
 "jdL" = (
 /obj/structure/bed/maint,
 /obj/machinery/light/small/directional/north,
@@ -14076,6 +14078,10 @@
 	},
 /turf/open/floor/city/plating_mono,
 /area/vtm/palm_desert/interior/millennium)
+"jqF" = (
+/obj/machinery/light/prince/directional/south,
+/turf/open/floor/city/toilet,
+/area/vtm/interior/anarch)
 "jrh" = (
 /obj/effect/turf_decal/siding/white{
 	dir = 1
@@ -15347,8 +15353,12 @@
 /turf/open/floor/wood/old,
 /area/vtm/palm_desert/interior/rednews)
 "kfZ" = (
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
+/obj/structure/chair/sofa/corp/left{
+	color = "#CD5C5C";
+	dir = 8
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "kge" = (
 /obj/effect/decal/wallpaper/grey,
 /turf/closed/wall/vampwall/old,
@@ -15766,12 +15776,27 @@
 /obj/item/kirbyplants/darkpack/random,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior)
+"kuE" = (
+/obj/structure/chair/sofa/corp{
+	color = "#CD5C5C";
+	dir = 8
+	},
+/obj/machinery/light/prince/directional/east,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "kvh" = (
 /obj/structure/chair/wood/darkpack{
 	dir = 4
 	},
 /turf/open/floor/plating/rough,
 /area/vtm/interior/graveyard)
+"kvw" = (
+/obj/structure/platform/lowwall/brick/window,
+/obj/structure/curtain/bounty{
+	color = "#ff5145"
+	},
+/turf/open/genturf,
+/area/vtm/interior/anarch)
 "kvU" = (
 /obj/effect/turf_decal/crosswalk{
 	dir = 8
@@ -16103,6 +16128,10 @@
 /obj/effect/turf_decal/asphaltline,
 /turf/open/floor/plating/asphalt,
 /area/vtm/palm_desert/outside/commercial)
+"kDZ" = (
+/obj/effect/landmark/start/darkpack/voivode/voivode,
+/turf/open/floor/carpet/darkpack/bluegold,
+/area/vtm/interior/tzimisce_manor)
 "kEi" = (
 /obj/structure/flora/bush/sparsegrass/style_random,
 /obj/structure/flora/bush/style_random,
@@ -16538,12 +16567,6 @@
 /obj/structure/bury_pit,
 /turf/open/misc/dirt,
 /area/vtm/interior/sabbat_lair)
-"kQD" = (
-/obj/structure/chair/sofa/corp/corner{
-	color = "#CD5C5C"
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
 "kQP" = (
 /obj/structure/curtain/cloth{
 	color = "#AA3333";
@@ -16731,10 +16754,6 @@
 "kVd" = (
 /turf/closed/wall/vampwall/rock,
 /area/vtm/interior/police)
-"kVe" = (
-/obj/effect/decal/cleanable/blood/gibs/body,
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
 "kVi" = (
 /obj/effect/turf_decal/trimline/blue/line,
 /obj/effect/turf_decal/trimline/blue/mid_joiner,
@@ -17350,6 +17369,13 @@
 	color = "#bfbfbf"
 	},
 /area/vtm/interior/police)
+"lps" = (
+/obj/structure/vampdoor/woodglass,
+/obj/effect/mapping_helpers/door/access/old_clan_tzimisce,
+/obj/effect/mapping_helpers/door/lock,
+/obj/effect/mapping_helpers/door/lock_difficulty/seven,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "lpB" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/sprinkler/area_managed,
@@ -17391,9 +17417,11 @@
 /turf/open/floor/carpet/royalblack,
 /area/vtm/palm_desert/interior/giovanni/mansion)
 "lql" = (
-/obj/structure/table/optable,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
+/obj/structure/railing{
+	dir = 8
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "lqw" = (
 /obj/effect/turf_decal/siding/white{
 	dir = 2
@@ -17420,10 +17448,6 @@
 /obj/structure/closet/secure_closet/freezer/empty/open,
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/millennium)
-"lrm" = (
-/obj/effect/landmark/start/darkpack/voivode/voivode,
-/turf/open/floor/carpet/darkpack/bluegold,
-/area/vtm/interior/tzimisce_manor)
 "lrL" = (
 /obj/structure/vampdoor/woodglass{
 	dir = 4
@@ -17451,6 +17475,12 @@
 /obj/effect/landmark/start/darkpack/hecata/squadra,
 /turf/open/floor/city/plating_stone,
 /area/vtm/palm_desert/interior/giovanni)
+"lsH" = (
+/obj/effect/turf_decal/bordur{
+	dir = 4
+	},
+/turf/closed/wall/vampwall/rock,
+/area/vtm/interior/caves)
 "lsN" = (
 /obj/effect/turf_decal/nightclub_graffiti{
 	pixel_y = 0
@@ -18358,12 +18388,6 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/anarch)
-"lUL" = (
-/obj/structure/chair/sofa/corp{
-	dir = 1
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
 "lUR" = (
 /obj/vampire_computer,
 /obj/effect/turf_decal/siding/wood/light{
@@ -18447,6 +18471,10 @@
 	},
 /turf/open/floor/city/plating_mono,
 /area/vtm/palm_desert/interior/anarch)
+"lYn" = (
+/obj/structure/table/optable,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "lYr" = (
 /obj/darkpack_car/rand{
 	dir = 4
@@ -18677,10 +18705,6 @@
 	},
 /turf/open/floor/plating/canal,
 /area/vtm/interior/sabbat_lair)
-"mff" = (
-/obj/effect/decal/cleanable/blood/gibs/bubblegum,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
 "mfl" = (
 /obj/effect/turf_decal/siding/white{
 	dir = 8
@@ -18705,6 +18729,10 @@
 /obj/machinery/sprinkler/area_managed,
 /turf/open/floor/city/plating_mono,
 /area/vtm/palm_desert/interior/millennium)
+"mgy" = (
+/obj/structure/table/no_smooth/large/cards,
+/turf/open/floor/plating/stone,
+/area/vtm/interior/caves)
 "mgB" = (
 /turf/open/floor/wood/ornate,
 /area/vtm/palm_desert/interior/townhall)
@@ -19082,6 +19110,12 @@
 /obj/effect/mapping_helpers/door/lock_difficulty/nine,
 /turf/open/floor/city/plating_mono,
 /area/vtm/palm_desert/interior/giovanni)
+"mtq" = (
+/obj/structure/fake_stairs/wood/directional/north{
+	color = "#CD5C5C"
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "mtC" = (
 /obj/effect/turf_decal/darkpack/cave/corner{
 	dir = 4
@@ -19147,6 +19181,12 @@
 	},
 /turf/open/floor/iron/stairs,
 /area/vtm/palm_desert/outside/residential)
+"muP" = (
+/obj/structure/chair/sofa/corp/left{
+	color = "#CD5C5C"
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "muR" = (
 /obj/vampgrave{
 	desc = "Gustavo. 1965 - 2001"
@@ -19287,9 +19327,12 @@
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/commercial)
 "myK" = (
-/obj/structure/chair/sofa/corp,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
+/obj/effect/turf_decal/bordur{
+	dir = 6
+	},
+/obj/structure/lamppost/one,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/palm_desert/outside/industrial)
 "mzx" = (
 /obj/structure/table/wood/fancy/royalblack,
 /obj/effect/turf_decal/siding/wideplating/dark{
@@ -19537,6 +19580,10 @@
 /obj/effect/mapping_helpers/door/lock_difficulty/four,
 /turf/open/floor/city/circled,
 /area/vtm/palm_desert/interior/gas_station)
+"mKy" = (
+/obj/effect/decal/cleanable/blood/gibs/bubblegum,
+/turf/open/floor/plating/stone,
+/area/vtm/interior/caves)
 "mKA" = (
 /obj/structure/bed/maint,
 /turf/open/floor/plating/concrete{
@@ -19588,13 +19635,6 @@
 	},
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/millennium)
-"mLL" = (
-/obj/structure/chair/sofa/corp/corner{
-	dir = 1;
-	color = "#CD5C5C"
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
 "mMa" = (
 /obj/effect/turf_decal/bordur/end{
 	dir = 8
@@ -20090,10 +20130,6 @@
 /obj/machinery/sprinkler/area_managed,
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/townhall)
-"nfl" = (
-/obj/machinery/light/prince/directional/south,
-/turf/open/floor/wood/large,
-/area/vtm/interior/anarch)
 "nfF" = (
 /obj/structure/railing/corner/end{
 	dir = 8
@@ -20646,11 +20682,10 @@
 /obj/structure/railing,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior)
-"nCn" = (
-/obj/structure/hedge,
-/obj/machinery/light/prince/directional/south,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
+"nCc" = (
+/obj/effect/decal/cleanable/blood/gibs/xeno,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "nCo" = (
 /turf/open/floor/city/circled,
 /area/vtm/palm_desert/interior/fitness)
@@ -20676,12 +20711,6 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/city/plating_stone,
 /area/vtm/palm_desert/interior/fitness)
-"nDp" = (
-/obj/machinery/light/prince/directional/north,
-/obj/structure/hedge,
-/obj/structure/flora/bush/flowers_yw/style_random,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
 "nDx" = (
 /obj/machinery/door/poddoor/shutters/topless{
 	elevator_mode = 1;
@@ -20758,6 +20787,10 @@
 /obj/effect/spawner/random/structure/closet_empty/crate/with_loot,
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/outside/supply)
+"nHe" = (
+/obj/structure/lamppost/one,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/palm_desert/outside/industrial)
 "nHs" = (
 /obj/structure/reagent_dispensers/cooking_oil,
 /turf/open/floor/plating/sidewalk/poor,
@@ -21348,6 +21381,10 @@
 	},
 /turf/open/floor/grass,
 /area/vtm/interior/church)
+"nXZ" = (
+/obj/structure/table/countertop,
+/turf/open/space/basic,
+/area/vtm/interior/anarch)
 "nYa" = (
 /obj/structure/platform/lowwall/rich/old,
 /obj/machinery/light/directional/north,
@@ -21384,6 +21421,10 @@
 /obj/structure/railing,
 /turf/open/floor/city/plating_mono,
 /area/vtm/palm_desert/interior/millennium)
+"nZV" = (
+/obj/structure/werewolf_totem/spiral,
+/turf/open/floor/plating/stone,
+/area/vtm/interior/caves)
 "nZW" = (
 /obj/structure/table,
 /obj/effect/decal/rugs,
@@ -21399,11 +21440,6 @@
 /obj/effect/decal/cleanable/cardboard,
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/interior/supply)
-"oaF" = (
-/obj/structure/hedge,
-/obj/structure/flora/bush/flowers_yw/style_random,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "oaJ" = (
 /obj/structure/railing{
 	dir = 1
@@ -21448,11 +21484,6 @@
 /obj/effect/decal/cleanable/litter,
 /turf/open/floor/city/plating,
 /area/vtm/palm_desert/interior/salon)
-"ocg" = (
-/obj/structure/table/countertop,
-/obj/machinery/light/prince/directional/north,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
 "ocj" = (
 /obj/structure/chair/sofa/corp/left{
 	dir = 4;
@@ -21506,10 +21537,6 @@
 	},
 /turf/open/floor/carpet/neon/simple/white,
 /area/vtm/palm_desert/interior/strip_mall_arcade)
-"oer" = (
-/obj/effect/decal/cleanable/blood/gibs/bubblegum,
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
 "oeH" = (
 /obj/structure/brazier,
 /turf/open/floor/wood/smooth/old,
@@ -21755,11 +21782,6 @@
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/library)
-"onv" = (
-/obj/structure/hedge,
-/obj/machinery/light/prince/directional/south,
-/turf/open/floor/wood/large,
-/area/vtm/interior/anarch)
 "onw" = (
 /obj/effect/turf_decal/stock{
 	dir = 4
@@ -21863,6 +21885,11 @@
 /obj/item/vamp/keys/clinic,
 /turf/open/floor/carpet/darkpack/orangesilver,
 /area/vtm/palm_desert/interior/clinic)
+"orq" = (
+/obj/structure/hedge,
+/obj/machinery/light/prince/directional/south,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "ort" = (
 /obj/structure/chair/plastic/darkpack{
 	dir = 8;
@@ -21884,13 +21911,6 @@
 /mob/living/carbon/human/npc/hardwarestore,
 /turf/open/floor/city/industrial/large,
 /area/vtm/interior/techshop)
-"orF" = (
-/obj/effect/turf_decal/bordur{
-	dir = 6
-	},
-/obj/structure/lamppost/one,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/palm_desert/outside/industrial)
 "orP" = (
 /obj/effect/turf_decal/siding/grey/inner_corner,
 /obj/structure/railing{
@@ -22207,10 +22227,6 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/police/court)
-"oCG" = (
-/obj/structure/bonfire/prelit/alt,
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
 "oCM" = (
 /obj/item/smartphone/payphone{
 	pixel_y = 16
@@ -22460,13 +22476,6 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/interior/gas_station)
-"oKZ" = (
-/obj/structure/chair/sofa/corp/corner{
-	dir = 8;
-	color = "#CD5C5C"
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
 "oLs" = (
 /obj/effect/decal/wallpaper/red,
 /turf/closed/wall/vampwall/redbrick{
@@ -22704,10 +22713,6 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/sewer)
-"oTl" = (
-/obj/structure/lamppost/one,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/palm_desert/outside/industrial)
 "oTN" = (
 /obj/item/storage/bag/trash{
 	pixel_x = 4;
@@ -22830,6 +22835,9 @@
 /mob/living/basic/szlachta/fister/hostile,
 /turf/open/floor/plating/stone,
 /area/vtm/interior/sewer)
+"oWY" = (
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "oXt" = (
 /obj/structure/table/wood/fancy/royalblack,
 /obj/effect/spawner/random/occult/artifact{
@@ -23518,6 +23526,12 @@
 	color = "#ffe1b5"
 	},
 /area/vtm/interior/church)
+"prn" = (
+/obj/structure/chair/sofa/corp/corner{
+	color = "#CD5C5C"
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "prp" = (
 /obj/structure/sign/flag/china{
 	pixel_y = 30
@@ -23748,19 +23762,6 @@
 /obj/structure/bookcase/random/lupine,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/caves)
-"pyn" = (
-/obj/structure/chair/wood/darkpack/red{
-	dir = 4
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
-"pyu" = (
-/obj/structure/vampdoor/wood,
-/obj/effect/mapping_helpers/door/access/pentex,
-/obj/effect/mapping_helpers/door/lock_difficulty/ten,
-/obj/effect/mapping_helpers/door/lock,
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
 "pyK" = (
 /turf/open/floor/iron/stairs{
 	dir = 4
@@ -24121,6 +24122,11 @@
 /obj/effect/turf_decal/asphaltline/alt,
 /turf/open/floor/plating/asphalt,
 /area/vtm/palm_desert/interior/clinic)
+"pKh" = (
+/obj/machinery/light/directional/north,
+/obj/structure/chair/greyscale,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "pKv" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/city/circled,
@@ -24461,13 +24467,6 @@
 	color = "#8080AA"
 	},
 /area/vtm/palm_desert/interior/strip_mall_arcade)
-"pVf" = (
-/obj/structure/vampdoor/woodglass,
-/obj/effect/mapping_helpers/door/access/old_clan_tzimisce,
-/obj/effect/mapping_helpers/door/lock,
-/obj/effect/mapping_helpers/door/lock_difficulty/seven,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "pVu" = (
 /obj/structure/coclock,
 /turf/open/floor/carpet/darkpack/bluesilver,
@@ -24540,11 +24539,6 @@
 /obj/machinery/light/prince/directional/south,
 /turf/open/floor/wood/large,
 /area/vtm/palm_desert/interior/giovanni/mansion)
-"pXL" = (
-/obj/machinery/light/directional/north,
-/obj/structure/chair/greyscale,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "pYa" = (
 /obj/structure/chair/sofa/city_bench/metal/left{
 	dir = 1
@@ -24609,10 +24603,6 @@
 /obj/effect/decal/cleanable/litter,
 /turf/open/floor/plating/asphalt,
 /area/vtm/palm_desert/outside/industrial)
-"pZZ" = (
-/obj/structure/table/countertop/black,
-/turf/open/floor/carpet/darkpack/bluegold,
-/area/vtm/interior/tzimisce_manor)
 "qaa" = (
 /obj/effect/decal/wallpaper/grey{
 	color = "#e8bdff"
@@ -24631,6 +24621,10 @@
 	},
 /turf/open/floor/city/toilet,
 /area/vtm/palm_desert/interior/clinic)
+"qak" = (
+/obj/structure/chair/wood/darkpack,
+/turf/open/floor/plating/stone,
+/area/vtm/interior/caves)
 "qaq" = (
 /obj/structure/chair/stool/bar/darkpack/blue,
 /obj/effect/decal/cleanable/dirt/dust,
@@ -24877,8 +24871,11 @@
 /turf/open/genturf,
 /area/vtm/planetgeneration/desert)
 "qkj" = (
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
+/obj/structure/chair/sofa/corp{
+	dir = 1
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "qkl" = (
 /obj/structure/table/wood,
 /obj/structure/sink/basin/directional/south,
@@ -25031,10 +25028,6 @@
 	},
 /turf/open/floor/city/factory,
 /area/vtm/palm_desert/interior/clinic)
-"qpZ" = (
-/obj/effect/decal/cleanable/blood/gibs/down,
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
 "qqd" = (
 /obj/structure/table/countertop/black,
 /obj/item/radio/entertainment/speakers/physical{
@@ -26089,10 +26082,6 @@
 /obj/item/flashlight/seclite,
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/interior/supply)
-"qOZ" = (
-/obj/structure/platform/lowwall/brick/window,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "qPR" = (
 /obj/machinery/light/small/blacklight/directional/north,
 /turf/open/floor/city/bacotell{
@@ -26127,6 +26116,10 @@
 "qQV" = (
 /turf/open/floor/city/plating,
 /area/vtm/palm_desert/interior/clinic)
+"qRl" = (
+/obj/effect/landmark/start/darkpack/voivode/bogatyr,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "qRx" = (
 /obj/machinery/light/small/directional/south,
 /turf/open/floor/carpet/darkpack/bluesilver,
@@ -26142,10 +26135,6 @@
 "qRU" = (
 /turf/open/floor/plating/rough/cave,
 /area/vtm/palm_desert)
-"qRX" = (
-/obj/effect/landmark/start/darkpack/voivode/zadruga,
-/turf/open/floor/carpet/darkpack/bluegold,
-/area/vtm/interior/tzimisce_manor)
 "qSP" = (
 /obj/effect/turf_decal/bordur,
 /turf/open/floor/plating/roofwalk,
@@ -26723,19 +26712,6 @@
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/interior/police)
-"rli" = (
-/obj/machinery/light/directional/north,
-/obj/structure/hedge,
-/obj/structure/flora/bush/flowers_yw/style_random,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
-"rlk" = (
-/obj/effect/turf_decal/bordur{
-	dir = 5
-	},
-/obj/structure/lamppost/one,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/palm_desert/outside/industrial)
 "rly" = (
 /obj/machinery/light/small/red/directional/north,
 /turf/open/floor/city/bacotell{
@@ -27122,10 +27098,6 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/library)
-"rxJ" = (
-/obj/structure/table/countertop/black,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "rye" = (
 /obj/structure/extinguisher_cabinet/directional/north,
 /turf/open/floor/city/factory,
@@ -27235,14 +27207,6 @@
 "rDW" = (
 /turf/closed/indestructible/the_matrix,
 /area/vtm/interior/sewer)
-"rDZ" = (
-/obj/structure/chair/sofa/corp{
-	color = "#CD5C5C";
-	dir = 4
-	},
-/obj/machinery/light/prince/directional/west,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
 "rEa" = (
 /turf/closed/wall/vampwall/market,
 /area/vtm/interior/police)
@@ -28065,10 +28029,6 @@
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/palm_desert/interior/townhall)
-"sjl" = (
-/obj/structure/table/countertop,
-/turf/open/space/basic,
-/area/vtm/interior/anarch)
 "sjo" = (
 /obj/structure/railing{
 	dir = 4
@@ -28332,6 +28292,14 @@
 /obj/item/food/cheese/wheel,
 /turf/open/floor/city/bacotell,
 /area/vtm/palm_desert/interior/giovanni/mansion)
+"ssr" = (
+/obj/structure/chair/sofa/corp{
+	color = "#CD5C5C";
+	dir = 4
+	},
+/obj/machinery/light/prince/directional/west,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "ssZ" = (
 /obj/structure/closet/cabinet,
 /obj/item/storage/box/syringes,
@@ -28481,6 +28449,13 @@
 	},
 /turf/open/floor/city/toilet,
 /area/vtm/interior/police)
+"szi" = (
+/obj/structure/chair/sofa/corp/right{
+	color = "#CD5C5C";
+	dir = 1
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "szn" = (
 /obj/structure/platform/lowwall/junk/window,
 /turf/open/floor/city/plating_stone,
@@ -28645,15 +28620,12 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/library)
 "sFT" = (
-/turf/closed/wall/vampwall/rock,
-/area/vtm/planetgeneration/desert)
+/obj/effect/decal/wallpaper/light,
+/turf/closed/wall/vampwall/painted,
+/area/vtm/interior/tzimisce_manor)
 "sGd" = (
-/obj/structure/chair/sofa/corp/left{
-	color = "#CD5C5C";
-	dir = 4
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "sGj" = (
 /obj/structure/stone_tile/surrounding_tile{
 	dir = 8
@@ -28691,11 +28663,9 @@
 /turf/open/floor/carpet/darkpack/old,
 /area/vtm/palm_desert/interior/anarch)
 "sGM" = (
-/obj/structure/chair/wood/darkpack{
-	dir = 1
-	},
+/obj/structure/bonfire/prelit/alt,
 /turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
+/area/vtm/interior/caves)
 "sGP" = (
 /obj/machinery/light/prince/directional/north,
 /turf/open/floor/city/plating_mono,
@@ -28707,6 +28677,12 @@
 	},
 /turf/open/floor/carpet/darkpack/old,
 /area/vtm/palm_desert/interior/fitness)
+"sHo" = (
+/obj/structure/chair/office/light{
+	dir = 1
+	},
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "sHq" = (
 /obj/effect/turf_decal/siding/wood/dark{
 	dir = 4
@@ -28934,6 +28910,13 @@
 	},
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/graveyard)
+"sSJ" = (
+/obj/structure/vampdoor/wood,
+/obj/effect/mapping_helpers/door/access/pentex,
+/obj/effect/mapping_helpers/door/lock_difficulty/ten,
+/obj/effect/mapping_helpers/door/lock,
+/turf/open/floor/plating/stone,
+/area/vtm/interior/caves)
 "sSX" = (
 /obj/structure/bonfire/prelit,
 /turf/open/floor/plating/canal,
@@ -28977,10 +28960,6 @@
 	},
 /turf/open/floor/plating/granite/black,
 /area/vtm/palm_desert/interior/millennium)
-"sUm" = (
-/obj/machinery/light/prince/directional/south,
-/turf/open/floor/city/toilet,
-/area/vtm/interior/anarch)
 "sUz" = (
 /obj/structure/vampdoor/old{
 	dir = 4
@@ -29664,9 +29643,6 @@
 	},
 /turf/open/misc/dirt,
 /area/vtm/palm_desert/outside/supply)
-"trU" = (
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/planetgeneration/desert)
 "tsT" = (
 /obj/structure/table/countertop/red,
 /obj/machinery/light/directional/north{
@@ -29719,10 +29695,6 @@
 	color = "#876E4B"
 	},
 /area/vtm/interior/church)
-"tua" = (
-/obj/effect/landmark/start/darkpack/voivode/bogatyr,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "tur" = (
 /obj/effect/turf_decal/asphaltline/alt{
 	dir = 4
@@ -29798,6 +29770,12 @@
 /obj/effect/mapping_helpers/door/lock_difficulty/eight,
 /turf/open/floor/city/factory,
 /area/vtm/palm_desert/interior/clinic)
+"txl" = (
+/obj/machinery/light/prince/directional/north,
+/obj/structure/hedge,
+/obj/structure/flora/bush/flowers_yw/style_random,
+/turf/open/floor/glass/reinforced,
+/area/vtm/interior/anarch)
 "txm" = (
 /obj/structure/table/reinforced,
 /obj/item/surgery_tray/full,
@@ -29946,13 +29924,6 @@
 	},
 /turf/open/floor/plating/stone,
 /area/vtm/interior/caves)
-"tCM" = (
-/obj/structure/chair/sofa/corp/left{
-	color = "#CD5C5C";
-	dir = 8
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
 "tCN" = (
 /obj/effect/turf_decal/bordur,
 /obj/effect/decal/cleanable/dirt,
@@ -29964,6 +29935,10 @@
 	},
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/police)
+"tDF" = (
+/obj/machinery/light/directional/north,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "tEf" = (
 /obj/machinery/light/small/dim/directional/west,
 /turf/open/floor/city/toilet,
@@ -31929,6 +31904,13 @@
 /obj/machinery/light/small/directional/east,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/xxx_store)
+"uTI" = (
+/obj/structure/vampdoor/woodglass,
+/obj/effect/mapping_helpers/door/access/old_clan_tzimisce,
+/obj/effect/mapping_helpers/door/lock,
+/obj/effect/mapping_helpers/door/lock_difficulty/seven,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "uUe" = (
 /obj/structure/platform/lowwall/brick/window,
 /obj/effect/decal/wallpaper/paper/darkgreen/low,
@@ -32094,6 +32076,13 @@
 /obj/machinery/light/small/directional/north,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/salon)
+"vbe" = (
+/obj/structure/chair/sofa/corp/right{
+	dir = 4;
+	color = "#CD5C5C"
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "vbh" = (
 /obj/machinery/sprinkler/area_managed,
 /turf/open/floor/carpet/darkpack/redsilver,
@@ -33063,6 +33052,10 @@
 /obj/effect/mapping_helpers/door/deadbolt/north,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto)
+"vHP" = (
+/obj/effect/decal/cleanable/blood/gibs/body,
+/turf/open/floor/plating/stone,
+/area/vtm/interior/caves)
 "vIj" = (
 /turf/open/misc/grass/nosmooth{
 	color = "#c2c0bc"
@@ -33124,6 +33117,11 @@
 /obj/effect/decal/wallpaper/lightpadded,
 /turf/closed/wall/vampwall/redbrick,
 /area/vtm/palm_desert/interior/giovanni/mansion)
+"vLC" = (
+/obj/structure/hedge,
+/obj/structure/flora/bush/flowers_yw/style_random,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "vLK" = (
 /obj/effect/turf_decal/weather/dirt{
 	dir = 8
@@ -33422,6 +33420,10 @@
 /obj/machinery/shower/directional/south,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/police)
+"vVb" = (
+/obj/machinery/light/prince/directional/south,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "vVd" = (
 /obj/structure/bookcase/random/nonfiction,
 /turf/open/floor/carpet/darkpack/redsilver,
@@ -33614,17 +33616,10 @@
 /obj/underplate,
 /turf/open/floor/city/industrial,
 /area/vtm/interior/sewer/nosferatu_town)
-"weB" = (
-/obj/machinery/light/prince/directional/south,
-/obj/structure/chair/stool/bar{
-	dir = 8
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
 "wfa" = (
-/obj/structure/chair/sofa/corp/right{
-	dir = 8;
-	color = "#CD5C5C"
+/obj/structure/chair/sofa/corp/left{
+	color = "#CD5C5C";
+	dir = 4
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/anarch)
@@ -33680,6 +33675,13 @@
 "wfF" = (
 /turf/open/floor/city/industrial,
 /area/vtm/palm_desert/interior/millennium)
+"wfX" = (
+/obj/structure/sign/painting/library{
+	pixel_y = 32
+	},
+/obj/structure/chair/sofa/corp,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "wgi" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/trash{
@@ -34106,20 +34108,6 @@
 	},
 /turf/open/floor/city/gummaguts,
 /area/vtm/palm_desert/interior/hotel)
-"wsP" = (
-/obj/structure/chair/sofa/corp/left{
-	color = "#CD5C5C"
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
-"wsR" = (
-/obj/structure/chair/sofa/corp/corner{
-	dir = 8;
-	color = "#CD5C5C"
-	},
-/obj/machinery/light/prince/directional/south,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
 "wtc" = (
 /obj/machinery/light/small/directional/south,
 /turf/open/floor/carpet/darkpack/greengold,
@@ -34135,10 +34123,6 @@
 /obj/machinery/light/small/dim/directional/west,
 /turf/open/floor/city/toilet,
 /area/vtm/palm_desert/interior/bathroom)
-"wty" = (
-/obj/effect/decal/wallpaper/light,
-/turf/closed/wall/vampwall/painted,
-/area/vtm/interior/tzimisce_manor)
 "wtG" = (
 /obj/machinery/light/prince/directional/south,
 /turf/open/openspace,
@@ -34511,12 +34495,6 @@
 /obj/effect/mapping_helpers/door/lock_difficulty/six,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto)
-"wGM" = (
-/obj/machinery/light/prince/directional/north,
-/obj/structure/hedge,
-/obj/structure/flora/bush/flowers_yw/style_random,
-/turf/open/floor/glass/reinforced,
-/area/vtm/interior/anarch)
 "wGO" = (
 /obj/darkpack_car/police{
 	dir = 2
@@ -34594,6 +34572,10 @@
 /obj/structure/platform/lowwall/brick/window,
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/rednews)
+"wJY" = (
+/obj/machinery/light/directional/south,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "wKj" = (
 /obj/effect/turf_decal/bordur/corner{
 	dir = 4
@@ -34678,6 +34660,13 @@
 /obj/machinery/light/directional/north,
 /turf/open/floor/carpet/darkpack/cyan,
 /area/vtm/palm_desert/interior/clinic)
+"wNB" = (
+/obj/structure/chair/sofa/corp/corner{
+	dir = 1;
+	color = "#CD5C5C"
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "wNG" = (
 /obj/structure/mop_bucket/janitorialcart,
 /obj/item/reagent_containers/cup/bucket,
@@ -34764,12 +34753,6 @@
 	},
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/graveyard)
-"wPY" = (
-/obj/effect/turf_decal/bordur{
-	dir = 4
-	},
-/turf/closed/wall/vampwall/rock,
-/area/vtm/planetgeneration/desert)
 "wQb" = (
 /turf/closed/wall/vampwall/old,
 /area/vtm/palm_desert/interior/motel)
@@ -35920,9 +35903,6 @@
 	},
 /turf/open/floor/city/plating,
 /area/vtm/palm_desert/interior/salon)
-"xEd" = (
-/turf/open/floor/carpet/darkpack/bluegold,
-/area/vtm/interior/tzimisce_manor)
 "xEe" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/city/bacotell,
@@ -36014,11 +35994,6 @@
 "xJh" = (
 /turf/closed/wall/vampwall/brick,
 /area/vtm/palm_desert/interior/rednews)
-"xJC" = (
-/obj/structure/hedge,
-/obj/structure/flora/bush/flowers_yw/style_random,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch)
 "xJK" = (
 /obj/structure/stone_tile/surrounding_tile{
 	dir = 1
@@ -36076,6 +36051,11 @@
 	},
 /turf/open/floor/city/factory,
 /area/vtm/palm_desert/interior/clinic)
+"xNa" = (
+/obj/structure/table/countertop,
+/obj/machinery/light/prince/directional/north,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "xNi" = (
 /obj/effect/decal/rugs,
 /obj/machinery/light/cold/dim/directional/north,
@@ -36206,10 +36186,6 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/anarch)
-"xRx" = (
-/obj/structure/werewolf_totem/spiral,
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
 "xRM" = (
 /obj/machinery/light/small/directional/east,
 /turf/open/floor/city/toilet,
@@ -36234,6 +36210,10 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/farm)
+"xTV" = (
+/obj/machinery/light/prince/directional/north,
+/turf/open/floor/light/colour_cycle/dancefloor_a,
+/area/vtm/interior/anarch)
 "xUf" = (
 /obj/structure/chair/comfy/darkpack/dark{
 	dir = 1
@@ -36264,6 +36244,10 @@
 	color = "#ffe1b5"
 	},
 /area/vtm/interior/church)
+"xUs" = (
+/obj/effect/decal/cleanable/blood/gibs/bubblegum,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "xUv" = (
 /obj/structure/stairs/south{
 	color = "#876E4B"
@@ -36450,6 +36434,13 @@
 /obj/structure/chair/wood/darkpack,
 /turf/open/floor/carpet/darkpack/bluesilver,
 /area/vtm/interior)
+"ybh" = (
+/obj/structure/chair/sofa/corp/right{
+	dir = 8;
+	color = "#CD5C5C"
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "ybp" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/effect/turf_decal/bordur/corner{
@@ -65982,22 +65973,22 @@ bcq
 bcq
 dqD
 ojz
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
 ncp
 ncp
 ncp
@@ -66134,22 +66125,22 @@ nLB
 bcq
 dqD
 ojz
-wty
-pXL
-kfZ
-dxE
-oaF
-dxE
-kfZ
-kfZ
-xEd
-xEd
-kfZ
-wty
-hyA
-dhV
-cXJ
-diq
+sFT
+pKh
+sGd
+bYy
+vLC
+bYy
+sGd
+sGd
+hsV
+hsV
+sGd
+sFT
+tDF
+oWY
+wJY
+bOF
 ncp
 ncp
 ncp
@@ -66286,22 +66277,22 @@ sus
 bcq
 dqD
 ojz
-qOZ
-oaF
-kfZ
-kfZ
-tua
-kfZ
-tua
-kfZ
-xEd
-qRX
-kfZ
-wty
-dhV
-dhV
-dhV
-diq
+hly
+vLC
+sGd
+sGd
+qRl
+sGd
+qRl
+sGd
+hsV
+fHB
+sGd
+sFT
+oWY
+oWY
+oWY
+bOF
 ncp
 ncp
 ncp
@@ -66438,22 +66429,22 @@ pzQ
 bcq
 dqD
 ojz
-wty
-pXL
-kfZ
-dxE
-kfZ
-dxE
-kfZ
-kfZ
-xEd
-xEd
-kfZ
-gmv
-dhV
-dhV
-dhV
-diq
+sFT
+pKh
+sGd
+bYy
+sGd
+bYy
+sGd
+sGd
+hsV
+hsV
+sGd
+lps
+oWY
+oWY
+oWY
+bOF
 ncp
 ncp
 ncp
@@ -66590,22 +66581,22 @@ iDL
 bcq
 gYM
 bgg
-diq
-diq
-wty
-rli
-kfZ
-kfZ
-kfZ
-kfZ
-xEd
-xEd
-kfZ
-wty
-dhV
-dhV
-dhV
-diq
+bOF
+bOF
+sFT
+aMx
+sGd
+sGd
+sGd
+sGd
+hsV
+hsV
+sGd
+sFT
+oWY
+oWY
+oWY
+bOF
 ncp
 ncp
 ncp
@@ -66744,20 +66735,20 @@ gYM
 gYM
 fqZ
 fqZ
-pVf
-kfZ
-xEd
-xEd
-xEd
-xEd
-xEd
-xEd
-kfZ
-wty
-dhV
-dhV
-dhV
-diq
+uTI
+sGd
+hsV
+hsV
+hsV
+hsV
+hsV
+hsV
+sGd
+sFT
+oWY
+oWY
+oWY
+bOF
 ncp
 ncp
 ncp
@@ -66896,25 +66887,25 @@ gYM
 gYM
 ahY
 ahY
-pVf
-kfZ
-xEd
-xEd
-xEd
-xEd
-lrm
-xEd
-kfZ
-wty
-dhV
-dhV
-dhV
-diq
-diq
-diq
-diq
-diq
-diq
+uTI
+sGd
+hsV
+hsV
+hsV
+hsV
+kDZ
+hsV
+sGd
+sFT
+oWY
+oWY
+oWY
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
 ncp
 ncp
 ncp
@@ -67046,27 +67037,27 @@ sQS
 bcq
 gYM
 bgg
-diq
-diq
-wty
-rli
-kfZ
-kfZ
-kfZ
-kfZ
-xEd
-pZZ
-rxJ
-wty
-hyA
+bOF
+bOF
+sFT
+aMx
+sGd
+sGd
+sGd
+sGd
+hsV
+iEt
+cAN
+sFT
+tDF
+oWY
+wJY
+bOF
+oWY
+oWY
+oWY
 dhV
-cXJ
-diq
-dhV
-dhV
-dhV
-frX
-diq
+bOF
 ncp
 ncp
 ncp
@@ -67198,27 +67189,27 @@ pzQ
 bcq
 mjO
 bgg
-wty
-pXL
-kfZ
-dxE
-kfZ
-dxE
-kfZ
-kfZ
-xEd
-pZZ
-kfZ
-dhV
-dhV
-dhV
-dhV
-gmv
-dhV
-hMC
-dhV
-dhV
-diq
+sFT
+pKh
+sGd
+bYy
+sGd
+bYy
+sGd
+sGd
+hsV
+iEt
+sGd
+oWY
+oWY
+oWY
+oWY
+lps
+oWY
+aNX
+oWY
+oWY
+bOF
 ncp
 ncp
 ncp
@@ -67350,27 +67341,27 @@ ots
 bcq
 gYM
 bgg
-qOZ
-oaF
-kfZ
-kfZ
-tua
-kfZ
-tua
-kfZ
-qRX
-pZZ
-bhm
-dhV
-dhV
-dhV
-dhV
-gmv
-dhV
-dhV
-dhV
-lql
-diq
+hly
+vLC
+sGd
+sGd
+qRl
+sGd
+qRl
+sGd
+fHB
+iEt
+sHo
+oWY
+oWY
+oWY
+oWY
+lps
+oWY
+oWY
+oWY
+lYn
+bOF
 ncp
 ncp
 ncp
@@ -67502,27 +67493,27 @@ nLB
 bcq
 gYM
 bgg
-wty
-pXL
-kfZ
-dxE
-oaF
-dxE
-kfZ
-kfZ
-xEd
-pZZ
-kfZ
-dhV
-dhV
-dhV
-cXJ
-diq
-mff
-dhV
-fZZ
-dhV
-diq
+sFT
+pKh
+sGd
+bYy
+vLC
+bYy
+sGd
+sGd
+hsV
+iEt
+sGd
+oWY
+oWY
+oWY
+wJY
+bOF
+xUs
+oWY
+nCc
+oWY
+bOF
 ncp
 ncp
 ncp
@@ -67654,27 +67645,27 @@ bcq
 bcq
 gYM
 hzR
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
-diq
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
 ncp
 ncp
 ncp
@@ -76458,7 +76449,7 @@ ahY
 gcz
 ahY
 hjP
-oTl
+nHe
 gYM
 gYM
 rRM
@@ -78130,7 +78121,7 @@ dJD
 dJD
 sLB
 asu
-orF
+myK
 ahY
 ahY
 ahY
@@ -78150,7 +78141,7 @@ ahY
 ahY
 ahY
 ahY
-rlk
+eqC
 gYM
 laP
 awc
@@ -78452,8 +78443,8 @@ eIA
 oCz
 hRO
 hRO
-sUm
-dnH
+jqF
+fqi
 asu
 gYM
 laP
@@ -78746,8 +78737,8 @@ ncp
 ncp
 kNh
 bLw
-rDZ
-mLL
+ssr
+wNB
 eIA
 eIA
 eIA
@@ -78898,7 +78889,7 @@ ncp
 ncp
 kNh
 mZM
-iQg
+hqL
 aJG
 eIA
 cSJ
@@ -78907,8 +78898,8 @@ fKq
 kDg
 kDg
 kDg
-bOm
-onv
+cJt
+dFL
 eIA
 asu
 gYM
@@ -79049,9 +79040,9 @@ ncp
 ncp
 ncp
 kNh
-wsP
+muP
 rEP
-iSI
+szi
 eIA
 cSJ
 kDg
@@ -79515,8 +79506,8 @@ kDg
 kDg
 kDg
 kDg
-bOm
-onv
+cJt
+dFL
 eIA
 asu
 gYM
@@ -79659,7 +79650,7 @@ ncp
 kNh
 wXR
 rEP
-bCU
+iSI
 kNh
 rEP
 rEP
@@ -79810,17 +79801,17 @@ ncp
 ncp
 kNh
 mZM
-iQg
+hqL
 aJG
 kNh
-jdC
-dqb
+bPW
+vVb
 kNh
 lwL
 kDg
 kDg
 kDg
-nfl
+bFi
 eIA
 asu
 gYM
@@ -79961,9 +79952,9 @@ ncp
 ncp
 ncp
 kNh
-kQD
-bOF
-oKZ
+prn
+kuE
+gKD
 kNh
 pGF
 rEP
@@ -80120,11 +80111,11 @@ kNh
 rEP
 rEP
 eIA
-ocg
+xNa
 dPG
 dPG
-sjl
-sjl
+nXZ
+nXZ
 eIA
 asu
 gYM
@@ -80265,19 +80256,19 @@ ncp
 ncp
 ncp
 kNh
-eSd
+xTV
 fKt
 gPE
 spt
 rEP
 rEP
-bYy
+diq
 kEJ
 kEJ
 kEJ
 kEJ
-weB
-ira
+bHv
+kvw
 asu
 gYM
 rpx
@@ -80429,7 +80420,7 @@ rEP
 rEP
 rEP
 rEP
-ira
+kvw
 asu
 gYM
 gYM
@@ -80448,26 +80439,26 @@ gYM
 gYM
 gYM
 gYM
-trU
-trU
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
 onC
 "}
 (138,1,2) = {"
@@ -80570,7 +80561,7 @@ ncp
 ncp
 kNh
 fKt
-hEv
+mtq
 rEP
 rEP
 rEP
@@ -80580,7 +80571,7 @@ rEP
 rEP
 rEP
 rEP
-bYy
+diq
 nKw
 sZF
 ahY
@@ -80600,26 +80591,26 @@ ahY
 ahY
 ahY
 ahY
-wPY
-wPY
-qkj
-oCG
-qkj
-qkj
-qkj
-qkj
-oCG
-sFT
-sFT
-oCG
-qkj
-qkj
-qkj
-qkj
-qkj
-oCG
-qkj
-wPY
+lsH
+lsH
+gGv
+sGM
+gGv
+gGv
+gGv
+gGv
+sGM
+shG
+shG
+sGM
+gGv
+gGv
+gGv
+gGv
+gGv
+sGM
+gGv
+lsH
 onC
 "}
 (139,1,2) = {"
@@ -80722,7 +80713,7 @@ ncp
 ncp
 kNh
 bLw
-fBb
+vbe
 rEP
 fKt
 fKt
@@ -80731,8 +80722,8 @@ rEP
 fKt
 fKt
 gPE
-sGd
-mLL
+wfa
+wNB
 nKw
 ncp
 ncp
@@ -80751,27 +80742,27 @@ ncp
 ncp
 ncp
 ncp
-sFT
-sFT
-oCG
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-oCG
-sFT
-qkj
-qkj
-qkj
-qkj
-kVe
-qkj
-qkj
-qkj
-qkj
-sFT
+shG
+shG
+sGM
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+sGM
+shG
+gGv
+gGv
+gGv
+gGv
+vHP
+gGv
+gGv
+gGv
+gGv
+shG
 onC
 "}
 (140,1,2) = {"
@@ -80903,27 +80894,27 @@ ncp
 ncp
 ncp
 ncp
-sFT
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-sFT
-sFT
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-sFT
+shG
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+shG
+shG
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+shG
 onC
 "}
 (141,1,2) = {"
@@ -81054,28 +81045,28 @@ ncp
 ncp
 ncp
 ncp
-sFT
-sFT
-qkj
-qkj
-haK
-bZv
+shG
+shG
+gGv
+gGv
+qak
+mgy
+fLK
+gGv
+gGv
 sGM
-qkj
-qkj
-oCG
-sFT
-oCG
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-sFT
+shG
+sGM
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+shG
 onC
 "}
 (142,1,2) = {"
@@ -81178,7 +81169,7 @@ ncp
 ncp
 kNh
 jnW
-tCM
+kfZ
 rEP
 fKt
 fKt
@@ -81187,8 +81178,8 @@ rEP
 fKt
 fKt
 gPE
-wfa
-oKZ
+ybh
+gKD
 nKw
 ncp
 ncp
@@ -81206,28 +81197,28 @@ ncp
 ncp
 ncp
 ncp
-sFT
-oCG
-qkj
-qkj
-haK
-qkj
+shG
 sGM
-qkj
-qkj
-qkj
-sFT
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-sFT
+gGv
+gGv
+qak
+gGv
+fLK
+gGv
+gGv
+gGv
+shG
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+shG
 onC
 "}
 (143,1,2) = {"
@@ -81329,7 +81320,7 @@ ncp
 ncp
 ncp
 kNh
-bYy
+diq
 rEP
 rEP
 fKt
@@ -81340,7 +81331,7 @@ fKt
 fKt
 gPE
 rEP
-nCn
+orq
 nKw
 ncp
 ncp
@@ -81358,28 +81349,28 @@ ncp
 ncp
 ncp
 ncp
-sFT
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-pyu
-qkj
-qkj
-qkj
-oer
-qkj
-xRx
-qkj
-qkj
-qkj
-qkj
-sFT
+shG
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+sSJ
+gGv
+gGv
+gGv
+mKy
+gGv
+nZV
+gGv
+gGv
+gGv
+gGv
+shG
 onC
 "}
 (144,1,2) = {"
@@ -81481,7 +81472,7 @@ ncp
 ncp
 ncp
 kNh
-bYy
+diq
 rEP
 bOD
 fKt
@@ -81492,7 +81483,7 @@ fKt
 fKt
 gPE
 bOD
-bYy
+diq
 nKw
 ncp
 ncp
@@ -81510,28 +81501,28 @@ ncp
 ncp
 ncp
 ncp
-pyu
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-sFT
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-oCG
-sFT
+sSJ
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+shG
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+sGM
+shG
 onC
 "}
 (145,1,2) = {"
@@ -81634,17 +81625,17 @@ ncp
 ncp
 kNh
 bLw
-fBb
+vbe
 rEP
 fKt
 fKt
-hEv
+mtq
 rEP
 fKt
 fKt
 gPE
-sGd
-mLL
+wfa
+wNB
 nKw
 ncp
 ncp
@@ -81662,28 +81653,28 @@ ncp
 ncp
 ncp
 ncp
-sFT
-qkj
-qkj
-qkj
-haK
-bZv
+shG
+gGv
+gGv
+gGv
+qak
+mgy
+fLK
+gGv
+gGv
 sGM
-qkj
-qkj
-oCG
-sFT
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-sFT
+shG
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+shG
 onC
 "}
 (146,1,2) = {"
@@ -81814,28 +81805,28 @@ ncp
 ncp
 ncp
 ncp
-sFT
-oCG
-qkj
-qkj
-haK
-qkj
+shG
 sGM
-qkj
-qkj
-qkj
-sFT
-oCG
-qkj
-qkj
-qkj
-cDf
-qkj
-qkj
-qkj
-qpZ
-qkj
-sFT
+gGv
+gGv
+qak
+gGv
+fLK
+gGv
+gGv
+gGv
+shG
+sGM
+gGv
+gGv
+gGv
+bFJ
+gGv
+gGv
+gGv
+ihh
+gGv
+shG
 onC
 "}
 (147,1,2) = {"
@@ -81930,7 +81921,7 @@ vIj
 vIj
 vgT
 sZF
-aCc
+hnK
 ncp
 ncp
 ncp
@@ -81966,28 +81957,28 @@ ncp
 ncp
 ncp
 ncp
-sFT
-sFT
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-sFT
-sFT
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-sFT
+shG
+shG
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+shG
+shG
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+shG
 onC
 "}
 (148,1,2) = {"
@@ -82090,7 +82081,7 @@ ncp
 ncp
 kNh
 jnW
-tCM
+kfZ
 rEP
 fKt
 fKt
@@ -82099,8 +82090,8 @@ fKt
 fKt
 fKt
 gPE
-wfa
-wsR
+ybh
+hRm
 eIA
 ncp
 ncp
@@ -82119,27 +82110,27 @@ ncp
 ncp
 ncp
 ncp
-sFT
-sFT
-oCG
-qkj
-qkj
-qkj
-qkj
-qkj
-qkj
-oCG
-sFT
-sFT
-oCG
-qkj
-qkj
-qkj
-qkj
-oCG
-qkj
-qkj
-sFT
+shG
+shG
+sGM
+gGv
+gGv
+gGv
+gGv
+gGv
+gGv
+sGM
+shG
+shG
+sGM
+gGv
+gGv
+gGv
+gGv
+sGM
+gGv
+gGv
+shG
 onC
 "}
 (149,1,2) = {"
@@ -82272,26 +82263,26 @@ ncp
 ncp
 ncp
 ncp
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
-sFT
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
+shG
 onC
 "}
 (150,1,2) = {"
@@ -101400,12 +101391,12 @@ eIA
 eIA
 caP
 kNh
-nDp
+hcT
 rEP
-xJC
-xJC
+buR
+buR
 rEP
-xJC
+buR
 eIA
 qhV
 qhV
@@ -101546,7 +101537,7 @@ qhV
 qhV
 qhV
 kNh
-wGM
+txl
 lJn
 lyO
 eIA
@@ -101555,7 +101546,7 @@ kNh
 pGF
 rEP
 rEP
-pyn
+fQH
 rEP
 rEP
 eIA
@@ -102154,7 +102145,7 @@ qhV
 qhV
 qhV
 kNh
-nDp
+hcT
 rEP
 rEP
 rEP
@@ -102914,7 +102905,7 @@ qhV
 qhV
 qhV
 kNh
-myK
+hvi
 giI
 pzq
 caP
@@ -102925,7 +102916,7 @@ caP
 caP
 xGZ
 giI
-lUL
+qkj
 eIA
 qhV
 qhV
@@ -103066,7 +103057,7 @@ qhV
 qhV
 qhV
 kNh
-hvi
+wfX
 giI
 pzq
 caP
@@ -103077,7 +103068,7 @@ caP
 caP
 xGZ
 giI
-lUL
+qkj
 eIA
 qhV
 qhV
@@ -103522,7 +103513,7 @@ qhV
 qhV
 qhV
 kNh
-myK
+hvi
 giI
 pzq
 caP
@@ -103533,7 +103524,7 @@ caP
 caP
 xGZ
 giI
-lUL
+qkj
 eIA
 qhV
 qhV
@@ -103674,7 +103665,7 @@ qhV
 qhV
 qhV
 kNh
-myK
+hvi
 giI
 pzq
 caP
@@ -103685,7 +103676,7 @@ caP
 caP
 xGZ
 giI
-lUL
+qkj
 eIA
 qhV
 qhV
@@ -103826,7 +103817,7 @@ qhV
 qhV
 qhV
 kNh
-myK
+hvi
 giI
 pzq
 caP
@@ -103837,7 +103828,7 @@ caP
 caP
 xGZ
 giI
-lUL
+qkj
 eIA
 qhV
 qhV
@@ -104282,7 +104273,7 @@ qhV
 qhV
 qhV
 kNh
-hvi
+wfX
 giI
 pzq
 caP
@@ -104293,7 +104284,7 @@ caP
 caP
 xGZ
 giI
-lUL
+qkj
 eIA
 qhV
 qhV
@@ -104434,7 +104425,7 @@ qhV
 qhV
 qhV
 kNh
-myK
+hvi
 giI
 pzq
 caP
@@ -104445,7 +104436,7 @@ caP
 caP
 xGZ
 giI
-lUL
+qkj
 eIA
 qhV
 qhV
@@ -104591,8 +104582,8 @@ fVC
 lJn
 cGl
 cGl
-cvL
-cvL
+lql
+lql
 cGl
 cGl
 lJn
