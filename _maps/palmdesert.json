@@ -34,8 +34,8 @@
 			"total_positions": 3
 		},
 		"Taxi Driver": {
-			"spawn_positions": 0,
-			"total_positions": 0
+			"spawn_positions": 1,
+			"total_positions": 1
 		},
 
 		"Brusier": {
