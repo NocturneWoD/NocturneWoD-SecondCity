@@ -25,6 +25,10 @@
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/palm_desert/interior/clinic)
+"abk" = (
+/obj/structure/table/optable,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "abq" = (
 /obj/machinery/light/directional/north,
 /obj/structure/chair/sofa/city_bench/metal/left,
@@ -310,14 +314,6 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/library)
-"amC" = (
-/obj/structure/chair/sofa/corp/corner{
-	color = "#CD5C5C"
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "amM" = (
 /obj/structure/vampdoor/simple{
 	dir = 4
@@ -463,12 +459,6 @@
 /obj/structure/hedge,
 /turf/open/floor/city/gummaguts,
 /area/vtm/palm_desert/interior/hotel)
-"arI" = (
-/obj/effect/turf_decal/bordur{
-	dir = 4
-	},
-/turf/closed/wall/vampwall/rock,
-/area/vtm/palm_desert/outside/industrial)
 "arR" = (
 /obj/item/shovel/vamp{
 	pixel_x = 0;
@@ -579,14 +569,6 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/library)
-"aum" = (
-/obj/structure/chair/sofa/corp/corner{
-	dir = 8
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "aux" = (
 /turf/open/openspace,
 /area/vtm/palm_desert/interior/rednews)
@@ -704,9 +686,7 @@
 /obj/effect/mapping_helpers/door/lock_difficulty/six,
 /obj/effect/mapping_helpers/door/unlock,
 /turf/open/floor/wood/large,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "ayt" = (
 /obj/structure/flora/tree/vamp{
 	icon_state = "tree8"
@@ -772,11 +752,11 @@
 /turf/open/floor/carpet/darkpack/orangesilver,
 /area/vtm/palm_desert/interior/townhall)
 "aAm" = (
-/obj/fake_platform/dred/double,
+/obj/structure/table/no_smooth/modular_desk/left{
+	dir = 4
+	},
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "aAE" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash30"
@@ -1071,9 +1051,7 @@
 	dir = 1
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "aJN" = (
 /turf/open/floor/plating/rough,
 /area/vtm/interior/graveyard)
@@ -1221,6 +1199,17 @@
 /obj/structure/mop_bucket/janitorialcart,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/anarch)
+"aOc" = (
+/obj/machinery/light/prince/directional/south,
+/obj/structure/chair/stool/bar{
+	dir = 8
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
+"aOu" = (
+/obj/effect/decal/cleanable/blood/gibs/bubblegum,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "aOx" = (
 /obj/item/kirbyplants/random,
 /turf/open/floor/wood/smooth/old,
@@ -1659,14 +1648,11 @@
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/palm_desert/interior/hotel)
 "bcn" = (
-/obj/structure/chair/sofa/corp/corner{
-	dir = 4;
-	color = "#CD5C5C"
+/obj/structure/table/no_smooth/modular_desk/left{
+	dir = 8
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "bcq" = (
 /turf/closed/wall/vampwall/rich,
 /area/vtm/palm_desert/interior/hotel)
@@ -1702,13 +1688,11 @@
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior)
 "bdo" = (
-/obj/structure/railing{
-	dir = 1
+/obj/structure/chair/sofa/corp/corner{
+	dir = 8
 	},
-/turf/open/floor/glass/reinforced,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "bdG" = (
 /obj/structure/dresser,
 /obj/item/flashlight/lamp/green{
@@ -1726,10 +1710,6 @@
 /obj/structure/chair/sofa/city_bench/metal/right/yellow{
 	dir = 8
 	},
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/palm_desert/outside/industrial)
-"beB" = (
-/obj/structure/lamppost/one,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/industrial)
 "beH" = (
@@ -1953,9 +1933,7 @@
 /obj/effect/mapping_helpers/door/lock_difficulty/eight,
 /obj/effect/mapping_helpers/door/lock,
 /turf/open/floor/glass/reinforced,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "bmN" = (
 /obj/machinery/sprinkler/area_managed,
 /turf/open/floor/city/industrial,
@@ -2005,14 +1983,6 @@
 	},
 /turf/open/misc/grass/nosmooth,
 /area/vtm/palm_desert/outside/office)
-"bpe" = (
-/obj/structure/chair/sofa/corp{
-	dir = 8
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "bpH" = (
 /obj/structure/bury_pit,
 /turf/open/misc/dirt,
@@ -2087,13 +2057,6 @@
 	},
 /turf/open/floor/city/plating_mono,
 /area/vtm/palm_desert/interior/anarch)
-"btl" = (
-/obj/structure/hedge,
-/obj/structure/flora/bush/flowers_yw/style_random,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "btG" = (
 /obj/effect/turf_decal/siding/white{
 	dir = 6
@@ -2385,6 +2348,10 @@
 /obj/structure/closet/crate/large,
 /turf/open/floor/wood/rough,
 /area/vtm/palm_desert)
+"bDQ" = (
+/obj/machinery/light/prince/directional/north,
+/turf/open/floor/light/colour_cycle/dancefloor_a,
+/area/vtm/interior/anarch)
 "bDU" = (
 /obj/effect/turf_decal/darkpack/dirt{
 	dir = 1
@@ -2457,12 +2424,6 @@
 /obj/effect/spawner/random/trash/mess,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/sewer)
-"bGh" = (
-/obj/structure/table/countertop,
-/turf/open/space/basic,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "bGi" = (
 /obj/structure/toilet{
 	dir = 4;
@@ -2588,9 +2549,7 @@
 	color = "#CD5C5C"
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "bLO" = (
 /obj/effect/turf_decal/bordur{
 	dir = 8
@@ -2638,15 +2597,12 @@
 /turf/open/floor/city/toilet,
 /area/vtm/interior/ghetto)
 "bOD" = (
+/obj/effect/landmark/start/darkpack/citizen/club_worker,
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "bOF" = (
-/obj/machinery/light/directional/north,
-/obj/structure/chair/greyscale,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
+/turf/closed/wall/vampwall/rock,
+/area/vtm/planetgeneration/desert)
 "bOI" = (
 /obj/structure/closet/crate/coffin,
 /turf/open/floor/plating/canal,
@@ -2864,9 +2820,7 @@
 "bYy" = (
 /obj/structure/hedge,
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "bYT" = (
 /obj/effect/turf_decal/darkpack/dirt,
 /turf/open/genturf,
@@ -2967,9 +2921,7 @@
 /area/vtm/palm_desert/interior/motel)
 "caP" = (
 /turf/open/openspace,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "cbX" = (
 /obj/effect/decal/cleanable/litter,
 /turf/open/floor/plating/asphalt,
@@ -3324,14 +3276,6 @@
 	},
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/rednews)
-"cor" = (
-/obj/machinery/light/prince/directional/north,
-/obj/structure/hedge,
-/obj/structure/flora/bush/flowers_yw/style_random,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "coL" = (
 /obj/machinery/jukebox/no_access{
 	density = 0;
@@ -3355,6 +3299,12 @@
 	},
 /turf/open/floor/plating/rough,
 /area/vtm/interior/sewer)
+"coX" = (
+/obj/structure/chair/wood/darkpack{
+	dir = 1
+	},
+/turf/open/floor/plating/stone,
+/area/vtm/planetgeneration/desert)
 "cqd" = (
 /obj/effect/turf_decal/siding/white{
 	dir = 4
@@ -3552,10 +3502,11 @@
 /turf/open/floor/city/circled/large,
 /area/vtm/palm_desert/interior/clinic)
 "cxf" = (
-/obj/structure/hedge,
-/obj/structure/flora/bush/flowers_yw/style_random,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
+/obj/structure/chair/sofa/corp/left{
+	dir = 1
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "cxg" = (
 /obj/machinery/light/small/blacklight/directional/west,
 /turf/open/floor/city/industrial/large,
@@ -3828,8 +3779,11 @@
 /turf/open/floor/wood/herring,
 /area/vtm/palm_desert/interior/townhall)
 "cGl" = (
-/turf/closed/wall/vampwall/rock,
-/area/vtm/planetgeneration/desert)
+/obj/structure/railing{
+	dir = 8
+	},
+/turf/open/floor/glass/reinforced,
+/area/vtm/interior/anarch)
 "cGr" = (
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/salon)
@@ -4200,9 +4154,7 @@
 	color = "#876E4B"
 	},
 /turf/open/space/basic,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "cSY" = (
 /obj/structure/chair/sofa/corp/left{
 	color = "#CD5C5C";
@@ -4482,13 +4434,6 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/library)
-"dak" = (
-/obj/structure/table/countertop,
-/obj/machinery/light/prince/directional/north,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "dao" = (
 /obj/effect/turf_decal/bordur{
 	dir = 1
@@ -4574,6 +4519,12 @@
 /obj/effect/landmark/navigate_destination,
 /turf/open/floor/city/bacotell,
 /area/vtm/palm_desert/interior/restaurant)
+"dcS" = (
+/obj/structure/chair/wood/darkpack/red{
+	dir = 4
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "ddg" = (
 /obj/effect/turf_decal/siding/wood/dark,
 /turf/open/floor/carpet/darkpack,
@@ -4667,9 +4618,7 @@
 	dir = 4
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "dgO" = (
 /obj/machinery/light/directional/north,
 /obj/machinery/oven/range,
@@ -4692,13 +4641,11 @@
 	color = "#CD5C5C"
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "diq" = (
-/obj/machinery/light/directional/south,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
+/obj/structure/table/wood/bar,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "dis" = (
 /obj/structure/chair/sofa/left/maroon{
 	dir = 4
@@ -5129,15 +5076,6 @@
 	},
 /turf/open/floor/carpet/royalblack,
 /area/vtm/palm_desert/interior/millennium)
-"dxk" = (
-/obj/structure/chair/wood/darkpack/red{
-	dir = 1
-	},
-/obj/effect/landmark/start/darkpack/primogen/toreador,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "dxL" = (
 /obj/structure/chair/office/darkpack{
 	dir = 1
@@ -5179,6 +5117,10 @@
 	},
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/strip_mall)
+"dzz" = (
+/obj/structure/table/countertop/black,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "dzY" = (
 /obj/structure/vampdoor/reinf,
 /obj/effect/mapping_helpers/door/access/clinic,
@@ -5671,12 +5613,9 @@
 /turf/open/floor/carpet/darkpack/greengold,
 /area/vtm/interior/ghetto)
 "dPG" = (
-/obj/machinery/light/prince/broken/directional/south,
-/obj/effect/landmark/start/darkpack/primogen/toreador,
-/turf/open/floor/wood/large,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/obj/structure/table/countertop,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "dQe" = (
 /obj/structure/chair/sofa/corp/left{
 	color = "#808080"
@@ -5865,9 +5804,7 @@
 	dir = 8
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "dUm" = (
 /obj/effect/spawner/random/vending/snackvend,
 /turf/open/floor/carpet/darkpack/bluegold,
@@ -6026,15 +5963,15 @@
 	icon_state = "stone8"
 	},
 /area/vtm/palm_desert/interior/anarch)
-"dYH" = (
-/obj/effect/landmark/start/darkpack/voivode/zadruga,
-/turf/open/floor/carpet/darkpack/bluegold,
-/area/vtm/interior/tzimisce_manor)
 "dZe" = (
 /obj/structure/weightmachine,
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/city/plating,
 /area/vtm/palm_desert/interior/fitness)
+"dZn" = (
+/obj/structure/sign/city/strip_club,
+/turf/closed/wall/vampwall/city,
+/area/vtm/interior/anarch)
 "dZR" = (
 /obj/structure/railing{
 	color = "#555555";
@@ -6355,10 +6292,6 @@
 	},
 /turf/open/floor/city/bacotell,
 /area/vtm/palm_desert/interior/restaurant)
-"ejT" = (
-/obj/effect/decal/cleanable/blood/gibs/torso,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
 "ekq" = (
 /obj/structure/roofstuff,
 /turf/open/floor/plating/roofwalk,
@@ -6600,15 +6533,6 @@
 /obj/effect/decal/wallpaper/red,
 /turf/closed/wall/vampwall/brick_old,
 /area/vtm/palm_desert/interior/giovanni/mansion)
-"eqG" = (
-/obj/structure/chair/sofa/corp/right{
-	color = "#CD5C5C";
-	dir = 1
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "eqP" = (
 /obj/machinery/light/directional/east,
 /obj/structure/chair/sofa/city_bench/metal/left{
@@ -6717,13 +6641,6 @@
 /obj/machinery/sprinkler/area_managed,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/police)
-"etZ" = (
-/obj/structure/vampdoor/wood,
-/obj/effect/mapping_helpers/door/access/pentex,
-/obj/effect/mapping_helpers/door/lock_difficulty/ten,
-/obj/effect/mapping_helpers/door/lock,
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
 "euf" = (
 /obj/structure/closet/crate/dumpster{
 	pixel_y = 13;
@@ -6769,10 +6686,6 @@
 /obj/item/storage/fancy/candle_box,
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/library)
-"evq" = (
-/obj/effect/landmark/start/darkpack/voivode/bogatyr,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "evx" = (
 /obj/structure/table/no_smooth/modular_desk/corner{
 	dir = 4
@@ -7038,13 +6951,8 @@
 /turf/open/floor/plating/asphalt,
 /area/vtm/palm_desert/outside/residential)
 "eIA" = (
-/obj/structure/chair/sofa/corp/right{
-	dir = 8
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/turf/closed/wall/vampwall/city,
+/area/vtm/interior/anarch)
 "eIQ" = (
 /turf/closed/wall/vampwall/wood,
 /area/vtm/interior)
@@ -7095,10 +7003,6 @@
 	color = "#ffe1b5"
 	},
 /area/vtm/interior/church)
-"eLS" = (
-/obj/structure/chair/wood/darkpack,
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
 "eLT" = (
 /obj/structure/fake_stairs/wood/directional/north{
 	tacmap_color = "#ebe5e4ee"
@@ -7373,12 +7277,11 @@
 /area/vtm/palm_desert/interior/strip_mall)
 "eTH" = (
 /obj/structure/chair/wood/darkpack/red{
-	dir = 8
+	dir = 1
 	},
+/obj/effect/landmark/start/darkpack/primogen/toreador,
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "eTL" = (
 /obj/effect/landmark/navigate_destination,
 /turf/open/floor/city/plating_stone,
@@ -7494,6 +7397,13 @@
 	},
 /turf/closed/wall/vampwall/rust,
 /area/vtm/palm_desert/interior/bathroom)
+"eZa" = (
+/obj/effect/turf_decal/bordur{
+	dir = 5
+	},
+/obj/structure/lamppost/one,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/palm_desert/outside/industrial)
 "eZb" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/plating/sidewalk/poor,
@@ -7797,9 +7707,7 @@
 	dir = 4
 	},
 /turf/open/floor/glass/reinforced,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "fiI" = (
 /obj/structure/closet/cabinet,
 /obj/item/clothing/shoes/vampire/heels,
@@ -8174,12 +8082,6 @@
 /obj/item/clothing/under/vampire/sceneleopard,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/salon)
-"fqz" = (
-/obj/machinery/jukebox,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "fqE" = (
 /turf/open/misc/dirt/rails,
 /area/vtm/palm_desert/interior/supply)
@@ -8263,10 +8165,6 @@
 /obj/machinery/light/small/directional/east,
 /turf/open/floor/city/toilet,
 /area/vtm/interior)
-"ftN" = (
-/obj/structure/table/countertop/black,
-/turf/open/floor/carpet/darkpack/bluegold,
-/area/vtm/interior/tzimisce_manor)
 "fuP" = (
 /obj/machinery/shower/directional/south,
 /obj/structure/fluff/grate/drain/rusty,
@@ -8519,10 +8417,6 @@
 	},
 /turf/open/floor/plating/canalplating,
 /area/vtm/interior/sewer/nosferatu_town)
-"fCQ" = (
-/obj/effect/decal/cleanable/blood/gibs/limb,
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
 "fDd" = (
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/interior/hunter)
@@ -8722,30 +8616,16 @@
 	color = "#AA8080"
 	},
 /area/vtm/palm_desert/interior/strip_mall_arcade)
-"fKj" = (
-/obj/structure/chair/sofa/corp{
-	color = "#CD5C5C";
-	dir = 8
-	},
-/obj/machinery/light/prince/directional/east,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "fKq" = (
 /obj/structure/vampdoor/wood,
 /obj/effect/mapping_helpers/door/access/toreador,
 /obj/effect/mapping_helpers/door/lock_difficulty/eight,
 /obj/effect/mapping_helpers/door/lock,
 /turf/open/floor/wood/large,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "fKt" = (
 /turf/open/floor/light/colour_cycle/dancefloor_a,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "fKJ" = (
 /obj/effect/decal/wallpaper/gold/low,
 /obj/structure/platform/lowwall/brick/window/reinforced,
@@ -8878,10 +8758,6 @@
 /obj/effect/spawner/random/occult/artifact,
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/interior/supply)
-"fOG" = (
-/obj/effect/decal/cleanable/blood/gibs/down,
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
 "fOJ" = (
 /obj/structure/closet/crate/dumpster{
 	pixel_y = 13;
@@ -8892,6 +8768,10 @@
 "fPf" = (
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert)
+"fPj" = (
+/obj/structure/chair/wood/darkpack,
+/turf/open/floor/plating/stone,
+/area/vtm/planetgeneration/desert)
 "fPu" = (
 /obj/structure/fake_stairs/stone{
 	dir = 1
@@ -9113,9 +8993,7 @@
 	dir = 8
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "fVS" = (
 /obj/machinery/light/directional/north,
 /obj/structure/chair/comfy/darkpack/dark,
@@ -9141,6 +9019,17 @@
 	},
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/interior/supply)
+"fWn" = (
+/obj/structure/werewolf_totem/spiral,
+/turf/open/floor/plating/stone,
+/area/vtm/planetgeneration/desert)
+"fWD" = (
+/obj/structure/chair/sofa/corp/right{
+	dir = 4;
+	color = "#CD5C5C"
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "fWQ" = (
 /obj/structure/vampdoor/old,
 /obj/effect/turf_decal/siding/white{
@@ -9307,6 +9196,9 @@
 	color = "#ffe1b5"
 	},
 /area/vtm/interior/church)
+"gcn" = (
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "gcz" = (
 /obj/structure/vampfence{
 	dir = 8
@@ -9355,14 +9247,6 @@
 	color = "#bfbfbf"
 	},
 /area/vtm/interior/sewer)
-"gff" = (
-/obj/structure/chair/wood/darkpack/red{
-	dir = 4
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "gfN" = (
 /obj/structure/table/wood,
 /obj/item/gun/ballistic/automatic/darkpack/huntrifle,
@@ -9388,9 +9272,11 @@
 	},
 /area/vtm/interior/library)
 "ghb" = (
-/obj/structure/bonfire/torch,
-/turf/open/floor/plating/stone,
-/area/vtm/palm_desert/outside/industrial)
+/obj/structure/chair/sofa/corp/left{
+	dir = 4
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "ghE" = (
 /obj/effect/decal/rugs,
 /obj/structure/sign/fallout_shelter/round/directional/north,
@@ -9409,9 +9295,7 @@
 "giI" = (
 /obj/structure/table/reinforced/rglass,
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "giS" = (
 /obj/machinery/conveyor_switch/oneway{
 	pixel_y = 25;
@@ -9551,10 +9435,6 @@
 /obj/effect/landmark/navigate_destination,
 /turf/open/floor/city/circled/large,
 /area/vtm/palm_desert/interior/xxx_store)
-"gnp" = (
-/obj/effect/decal/cleanable/blood/gibs/body,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
 "gnC" = (
 /obj/item/flashlight/flare/candle/infinite{
 	anchored = 1;
@@ -9715,13 +9595,6 @@
 /obj/structure/dresser,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/church)
-"gsq" = (
-/obj/effect/turf_decal/bordur{
-	dir = 6
-	},
-/obj/structure/lamppost/one,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/palm_desert/outside/industrial)
 "gsS" = (
 /obj/structure/chair/sofa/right/brown{
 	color = "#525252";
@@ -9927,6 +9800,12 @@
 /obj/effect/decal/wallpaper/light,
 /turf/closed/wall/vampwall/junk,
 /area/vtm/palm_desert/interior/fitness)
+"gxG" = (
+/obj/effect/turf_decal/bordur{
+	dir = 4
+	},
+/turf/closed/wall/vampwall/rock,
+/area/vtm/planetgeneration/desert)
 "gxR" = (
 /obj/structure/stone_tile/cracked,
 /turf/open/floor/plating/stone,
@@ -10186,6 +10065,10 @@
 	},
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/townhall)
+"gDP" = (
+/obj/machinery/light/prince/directional/south,
+/turf/open/floor/city/toilet,
+/area/vtm/interior/anarch)
 "gDW" = (
 /turf/open/floor/wood/rough,
 /area/vtm/palm_desert)
@@ -10209,6 +10092,13 @@
 	},
 /turf/open/floor/plating/stone,
 /area/vtm/interior/caves)
+"gFg" = (
+/obj/structure/platform/lowwall/brick/window,
+/obj/structure/curtain/bounty{
+	color = "#ff5145"
+	},
+/turf/open/genturf,
+/area/vtm/interior/anarch)
 "gFl" = (
 /obj/structure/closet/crate/bin,
 /obj/effect/spawner/random/trash/mess,
@@ -10437,6 +10327,10 @@
 "gLQ" = (
 /turf/open/floor/city/circled/large,
 /area/vtm/palm_desert/interior/clinic)
+"gLS" = (
+/obj/fusebox,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "gMH" = (
 /obj/structure/table/no_smooth/large/wood/stand/alt{
 	pixel_y = 10;
@@ -10516,11 +10410,9 @@
 /turf/open/floor/city/bacotell,
 /area/vtm/interior)
 "gPE" = (
-/obj/effect/landmark/start/darkpack/citizen/club_worker,
+/obj/fake_platform/dred/double,
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "gPJ" = (
 /obj/structure/extinguisher_cabinet/directional/north,
 /turf/open/floor/carpet/darkpack/blackgold,
@@ -10532,6 +10424,11 @@
 "gQf" = (
 /turf/open/openspace,
 /area/vtm/interior/church)
+"gQy" = (
+/obj/structure/hedge,
+/obj/structure/flora/bush/flowers_yw/style_random,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "gQz" = (
 /mob/living/basic/pet/dog/wolf/kinfolk,
 /turf/open/floor/plating/rough/cave,
@@ -10966,10 +10863,6 @@
 /obj/machinery/light/directional/north,
 /turf/open/floor/city/industrial/large,
 /area/vtm/interior/techshop)
-"hjs" = (
-/obj/effect/decal/cleanable/blood/gibs/bubblegum,
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
 "hjv" = (
 /obj/structure/lattice/grate{
 	dir = 4
@@ -11117,12 +11010,6 @@
 	},
 /turf/open/floor/plating/granite/black,
 /area/vtm/palm_desert/interior/millennium)
-"hon" = (
-/obj/machinery/light/prince/directional/south,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "hou" = (
 /obj/structure/chair/sofa/city_bench/metal/right{
 	dir = 4
@@ -11139,14 +11026,6 @@
 	},
 /turf/open/floor/carpet/darkpack/bluesilver,
 /area/vtm/interior/theatre)
-"hoN" = (
-/obj/structure/pole{
-	pixel_w = -16
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "hpb" = (
 /obj/effect/decal/wallpaper/paper/darkred,
 /turf/closed/wall/vampwall/rich,
@@ -11184,12 +11063,6 @@
 	},
 /turf/open/misc/dirt,
 /area/vtm/interior/sewer/nosferatu_town)
-"hqC" = (
-/obj/machinery/light/directional/north,
-/obj/structure/hedge,
-/obj/structure/flora/bush/flowers_yw/style_random,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "hra" = (
 /obj/effect/turf_decal/bordur{
 	dir = 1
@@ -11322,11 +11195,12 @@
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/library)
 "hvi" = (
+/obj/structure/sign/painting/library{
+	pixel_y = 32
+	},
 /obj/structure/chair/sofa/corp,
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "hvs" = (
 /obj/structure/table/optable,
 /obj/structure/vampipe{
@@ -11984,9 +11858,7 @@
 /area/vtm/palm_desert/outside/commercial)
 "hRO" = (
 /turf/open/floor/city/toilet,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "hRW" = (
 /obj/structure/roofstuff,
 /turf/open/floor/plating/sidewalk/poor,
@@ -12137,15 +12009,6 @@
 /obj/structure/closet/mini_fridge/grimy,
 /turf/open/floor/city/bacotell,
 /area/vtm/palm_desert/interior/hunter)
-"hWW" = (
-/obj/structure/chair/sofa/corp/corner{
-	dir = 1;
-	color = "#CD5C5C"
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "hXg" = (
 /obj/structure/chair/sofa/corp/left{
 	color = "#CD5C5C";
@@ -12676,9 +12539,7 @@
 "iqg" = (
 /obj/machinery/light/prince/broken/directional/north,
 /turf/open/floor/city/toilet,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "iqw" = (
 /obj/machinery/light/prince/directional/north,
 /turf/open/floor/city/bacotell{
@@ -12853,16 +12714,6 @@
 /obj/item/ammo_box/darkpack/c44,
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/clinic)
-"ivx" = (
-/obj/structure/chair/sofa/corp/corner{
-	dir = 8;
-	color = "#CD5C5C"
-	},
-/obj/machinery/light/prince/directional/south,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "ivJ" = (
 /obj/effect/decal/pallet,
 /obj/effect/abstract/cargo_landing_spot,
@@ -13564,14 +13415,12 @@
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/millennium)
 "iSI" = (
-/obj/structure/chair/sofa/corp/left{
+/obj/structure/chair/sofa/corp/right{
 	color = "#CD5C5C";
 	dir = 1
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "iSP" = (
 /obj/structure/vampdoor/simple,
 /obj/effect/turf_decal/siding/dark_blue,
@@ -13743,8 +13592,9 @@
 /turf/open/floor/city/toilet,
 /area/vtm/palm_desert/interior/hotel)
 "jac" = (
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
+/obj/structure/chair/sofa/corp/right,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "jaD" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/ash/large,
@@ -14125,9 +13975,7 @@
 	},
 /obj/machinery/light/prince/directional/north,
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "jom" = (
 /obj/effect/decal/cleanable/trash,
 /turf/open/floor/plating/sidewalk/poor,
@@ -14388,15 +14236,6 @@
 "jyL" = (
 /turf/open/misc/dirt,
 /area/vtm/interior/sewer)
-"jyY" = (
-/obj/structure/platform/lowwall/brick/window,
-/obj/structure/curtain/bounty{
-	color = "#ff5145"
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "jzw" = (
 /obj/structure/vampstatue/angel{
 	pixel_x = 0;
@@ -14977,13 +14816,13 @@
 /area/vtm/palm_desert/outside/commercial)
 "jOu" = (
 /obj/structure/table/countertop,
-/obj/machinery/chem_dispenser/drinks/fullupgrade/fastfood{
-	pixel_y = 10
+/obj/machinery/chem_dispenser/drinks/beer/fullupgrade/nocturne,
+/obj/machinery/vending/boozeomat/private{
+	pixel_x = 0;
+	pixel_y = 32
 	},
 /turf/open/floor/wood/large,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "jOI" = (
 /obj/effect/landmark/start/darkpack/chef,
 /turf/open/floor/city/bacotell,
@@ -15149,6 +14988,10 @@
 	icon_state = "stone8"
 	},
 /area/vtm/palm_desert/interior/anarch)
+"jTG" = (
+/obj/structure/lamppost/one,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/palm_desert/outside/industrial)
 "jTS" = (
 /obj/structure/curtain,
 /obj/structure/closet/crate/freezer/blood,
@@ -15342,9 +15185,7 @@
 /obj/structure/table/countertop/red,
 /obj/structure/sink/basin/directional/west,
 /turf/open/floor/city/toilet,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "kbq" = (
 /obj/structure/reagent_dispensers/water_cooler{
 	pixel_y = 6;
@@ -15483,13 +15324,11 @@
 /turf/open/floor/wood/old,
 /area/vtm/palm_desert/interior/rednews)
 "kfZ" = (
-/obj/structure/pole{
-	pixel_w = -16
+/obj/structure/chair/sofa/corp{
+	dir = 1
 	},
-/turf/open/floor/light/colour_cycle/dancefloor_a,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "kge" = (
 /obj/effect/decal/wallpaper/grey,
 /turf/closed/wall/vampwall/old,
@@ -15990,16 +15829,6 @@
 	},
 /turf/open/floor/city/plating_mono,
 /area/vtm/palm_desert/interior/anarch)
-"kxi" = (
-/obj/structure/chair/sofa/corp{
-	color = "#CD5C5C";
-	dir = 4
-	},
-/obj/machinery/light/prince/directional/west,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "kxy" = (
 /obj/structure/chair/wood/darkpack{
 	dir = 4
@@ -16113,14 +15942,6 @@
 /obj/item/storage/box/baggie/weed,
 /turf/open/floor/city/plating_mono,
 /area/vtm/interior/police)
-"kAF" = (
-/obj/structure/table/no_smooth/modular_desk/left{
-	dir = 4
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "kAU" = (
 /obj/structure/vampdoor/wood{
 	dir = 4
@@ -16129,9 +15950,7 @@
 /obj/effect/mapping_helpers/door/lock_difficulty/eight,
 /obj/effect/mapping_helpers/door/lock,
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "kAW" = (
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/church)
@@ -16220,11 +16039,8 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/strip_mall)
 "kDg" = (
-/obj/structure/hedge,
 /turf/open/floor/wood/large,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "kDn" = (
 /obj/item/vampirebook/noddist,
 /turf/open/floor/plating/canal,
@@ -16244,6 +16060,13 @@
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/palm_desert/outside/residential)
+"kDA" = (
+/obj/structure/vampdoor/woodglass,
+/obj/effect/mapping_helpers/door/access/old_clan_tzimisce,
+/obj/effect/mapping_helpers/door/lock,
+/obj/effect/mapping_helpers/door/lock_difficulty/seven,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "kDC" = (
 /obj/structure/chair/office/darkpack/green{
 	dir = 4
@@ -16319,11 +16142,11 @@
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/supply)
 "kEJ" = (
-/obj/structure/table/countertop,
+/obj/structure/chair/stool/bar{
+	dir = 8
+	},
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "kEK" = (
 /turf/open/floor/carpet/darkpack/bluesilver,
 /area/vtm/interior/theatre)
@@ -16629,9 +16452,7 @@
 	pixel_x = -3
 	},
 /turf/closed/wall/vampwall/city,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "kNs" = (
 /obj/structure/railing{
 	dir = 8
@@ -16692,10 +16513,6 @@
 /obj/effect/mapping_helpers/door/access/prince,
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/millennium)
-"kPK" = (
-/obj/machinery/light/directional/north,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
 "kPU" = (
 /obj/structure/chair/darkpack/green{
 	dir = 1;
@@ -17322,13 +17139,11 @@
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/interior/townhall)
 "lji" = (
-/obj/structure/chair/sofa/corp/left{
-	dir = 1
+/obj/structure/pole{
+	pixel_w = -16
 	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/turf/open/floor/light/colour_cycle/dancefloor_a,
+/area/vtm/interior/anarch)
 "ljj" = (
 /obj/effect/mapping_helpers/door/lock_difficulty/six,
 /obj/effect/mapping_helpers/door/lock,
@@ -17435,9 +17250,11 @@
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/sewer/nosferatu_town)
 "lmJ" = (
-/obj/structure/bonfire/torch,
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
+/obj/structure/chair/wood/darkpack/red{
+	dir = 8
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "lnM" = (
 /obj/structure/stairs/north{
 	color = "#876E4B"
@@ -17519,6 +17336,13 @@
 /obj/machinery/light/prince/directional/west,
 /turf/open/floor/carpet/darkpack/purplegold,
 /area/vtm/interior/theatre)
+"lpO" = (
+/obj/effect/turf_decal/bordur{
+	dir = 6
+	},
+/obj/structure/lamppost/one,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/palm_desert/outside/industrial)
 "lpV" = (
 /obj/structure/table/countertop/bubway,
 /turf/open/floor/city/bacotell{
@@ -17551,13 +17375,8 @@
 /turf/open/floor/carpet/royalblack,
 /area/vtm/palm_desert/interior/giovanni/mansion)
 "lql" = (
-/obj/structure/railing{
-	dir = 8
-	},
-/turf/open/floor/glass/reinforced,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/turf/open/floor/plating/stone,
+/area/vtm/planetgeneration/desert)
 "lqw" = (
 /obj/effect/turf_decal/siding/white{
 	dir = 2
@@ -17715,6 +17534,10 @@
 /obj/structure/railing,
 /turf/open/openspace,
 /area/vtm/palm_desert/interior/millennium)
+"lvW" = (
+/obj/machinery/light/prince/directional/south,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "lwe" = (
 /obj/effect/turf_decal/siding/wood/dark{
 	dir = 1
@@ -17725,10 +17548,12 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior)
 "lwL" = (
-/turf/closed/wall/vampwall/city,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/obj/structure/table/countertop,
+/obj/machinery/chem_dispenser/drinks/fullupgrade/fastfood{
+	pixel_y = 10
+	},
+/turf/open/floor/wood/large,
+/area/vtm/interior/anarch)
 "lwO" = (
 /obj/effect/decal/kopatich{
 	pixel_y = 14
@@ -17804,9 +17629,7 @@
 "lyO" = (
 /obj/machinery/light/prince/broken/directional/south,
 /turf/open/floor/glass/reinforced,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "lyQ" = (
 /obj/machinery/light/directional/west,
 /obj/structure/filingcabinet{
@@ -17879,10 +17702,6 @@
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/library)
-"lAB" = (
-/obj/effect/decal/cleanable/blood/gibs/bubblegum,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
 "lAE" = (
 /turf/open/floor/plating/rough/cave{
 	icon_state = "stone8"
@@ -17897,14 +17716,6 @@
 /obj/effect/decal/wallpaper/grey,
 /turf/closed/wall/vampwall/city,
 /area/vtm/interior)
-"lAP" = (
-/obj/structure/chair/sofa/corp{
-	dir = 1
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "lAS" = (
 /obj/effect/turf_decal/bordur{
 	dir = 4
@@ -18007,6 +17818,10 @@
 	},
 /turf/open/floor/plating/sidewalk/rich,
 /area/vtm/palm_desert/outside/office)
+"lDo" = (
+/obj/structure/table/countertop,
+/turf/open/space/basic,
+/area/vtm/interior/anarch)
 "lEa" = (
 /obj/structure/railing{
 	dir = 5;
@@ -18225,13 +18040,8 @@
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/palm_desert/interior/clinic)
 "lJn" = (
-/obj/machinery/light/prince/directional/north,
-/obj/structure/hedge,
-/obj/structure/flora/bush/flowers_yw/style_random,
 /turf/open/floor/glass/reinforced,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "lJr" = (
 /obj/effect/turf_decal/siding/wideplating/dark{
 	dir = 1
@@ -18287,6 +18097,9 @@
 "lLt" = (
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior)
+"lLz" = (
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/planetgeneration/desert)
 "lMj" = (
 /obj/structure/chair/wood/darkpack/red{
 	dir = 1
@@ -18312,15 +18125,6 @@
 	},
 /turf/open/floor/plating/sidewalk/rich,
 /area/vtm/palm_desert/outside/office)
-"lND" = (
-/obj/structure/chair/sofa/corp/left{
-	color = "#CD5C5C";
-	dir = 4
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "lNN" = (
 /obj/structure/chair/office/darkpack/red{
 	dir = 4
@@ -18715,9 +18519,7 @@
 	color = "#CD5C5C"
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "mbw" = (
 /obj/effect/decal/cleanable/litter,
 /turf/open/floor/plating/concrete,
@@ -18873,10 +18675,6 @@
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/palm_desert/outside/commercial)
-"mfF" = (
-/obj/structure/werewolf_totem/spiral,
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
 "mfR" = (
 /obj/structure/railing{
 	dir = 8
@@ -19365,10 +19163,6 @@
 	},
 /turf/open/floor/city/gummaguts,
 /area/vtm/palm_desert/interior/hotel)
-"mvQ" = (
-/obj/structure/table/no_smooth/large/cards,
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
 "mvT" = (
 /obj/machinery/light/prince/directional/east,
 /turf/open/floor/city/bacotell{
@@ -19475,13 +19269,9 @@
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/commercial)
 "myK" = (
-/obj/structure/table/no_smooth/modular_desk/left{
-	dir = 8
-	},
+/obj/structure/chair/sofa/corp,
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "mzx" = (
 /obj/structure/table/wood/fancy/royalblack,
 /obj/effect/turf_decal/siding/wideplating/dark{
@@ -19780,6 +19570,13 @@
 	},
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/millennium)
+"mLS" = (
+/obj/structure/chair/sofa/corp/corner{
+	dir = 1;
+	color = "#CD5C5C"
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "mMa" = (
 /obj/effect/turf_decal/bordur/end{
 	dir = 8
@@ -20108,13 +19905,9 @@
 /turf/open/floor/plating/rough,
 /area/vtm/palm_desert)
 "mZM" = (
-/obj/structure/chair/sofa/corp/corner{
-	dir = 1
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/obj/effect/decal/wallpaper/light,
+/turf/closed/wall/vampwall/painted,
+/area/vtm/interior/tzimisce_manor)
 "nab" = (
 /obj/structure/bed/medical/emergency,
 /obj/effect/turf_decal/siding/white{
@@ -20425,6 +20218,13 @@
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/palm_desert/interior/millennium)
+"nlZ" = (
+/obj/structure/vampdoor/wood,
+/obj/effect/mapping_helpers/door/access/pentex,
+/obj/effect/mapping_helpers/door/lock_difficulty/ten,
+/obj/effect/mapping_helpers/door/lock,
+/turf/open/floor/plating/stone,
+/area/vtm/planetgeneration/desert)
 "nmg" = (
 /obj/effect/turf_decal/darkpack/dirt{
 	dir = 6
@@ -20502,10 +20302,10 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto)
 "npR" = (
+/obj/machinery/light/prince/broken/directional/south,
+/obj/effect/landmark/start/darkpack/primogen/toreador,
 /turf/open/floor/wood/large,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "nqe" = (
 /obj/effect/decal/pallet,
 /obj/item/gun/ballistic/automatic/darkpack/uzi,
@@ -20550,6 +20350,12 @@
 	},
 /turf/open/openspace,
 /area/vtm/palm_desert/interior/millennium)
+"nrI" = (
+/obj/machinery/light/directional/north,
+/obj/structure/hedge,
+/obj/structure/flora/bush/flowers_yw/style_random,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "nrV" = (
 /obj/effect/decal/wallpaper/movie_screen{
 	color = "#ad2121"
@@ -20670,6 +20476,13 @@
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/sabbat_lair)
+"nvR" = (
+/obj/structure/chair/sofa/corp/left{
+	color = "#CD5C5C";
+	dir = 1
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "nwk" = (
 /obj/structure/table,
 /obj/item/ammo_box/darkpack/c9mm{
@@ -20709,9 +20522,7 @@
 	dir = 4
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "nwP" = (
 /obj/structure/table,
 /obj/structure/fluff/tv{
@@ -20997,11 +20808,9 @@
 /turf/open/floor/city/bacotell,
 /area/vtm/palm_desert/interior/hunter)
 "nJB" = (
-/obj/machinery/light/prince/broken/directional/north,
+/obj/machinery/light/prince/directional/north,
 /turf/open/floor/wood/large,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "nJE" = (
 /obj/structure/flatpack_cart,
 /turf/open/floor/plating/concrete,
@@ -21027,8 +20836,12 @@
 /turf/open/floor/city/toilet,
 /area/vtm/interior/ghetto)
 "nKw" = (
-/turf/open/floor/plating/stone,
-/area/vtm/palm_desert/outside/industrial)
+/obj/structure/platform/lowwall/brick/window,
+/obj/structure/curtain/bounty{
+	color = "#ff5145"
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "nKC" = (
 /obj/effect/turf_decal/darkpack/rough{
 	dir = 8
@@ -21323,6 +21136,13 @@
 	},
 /turf/open/floor/plating/rough,
 /area/vtm/palm_desert/interior/anarch)
+"nSR" = (
+/obj/structure/chair/sofa/corp/left{
+	color = "#CD5C5C";
+	dir = 4
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "nTe" = (
 /obj/structure/table/no_smooth/large/wood/stand/alt{
 	pixel_y = 10;
@@ -21715,6 +21535,12 @@
 /obj/item/gun/ballistic/automatic/darkpack/uzi,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/sewer)
+"ogI" = (
+/obj/structure/chair/sofa/corp/corner{
+	color = "#CD5C5C"
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "ogP" = (
 /obj/machinery/light/small/directional/east,
 /obj/structure/table/wood,
@@ -21884,9 +21710,7 @@
 	color = "#ff5145"
 	},
 /turf/open/floor/wood/large,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "omG" = (
 /obj/machinery/light/red/dim/directional/north,
 /turf/open/floor/carpet/neon/simple/red,
@@ -22347,9 +22171,7 @@
 	pixel_y = 4
 	},
 /turf/open/floor/city/toilet,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "oCE" = (
 /obj/effect/decal/shadow,
 /obj/effect/decal/wallpaper/stone/low{
@@ -22370,13 +22192,6 @@
 	},
 /turf/open/floor/city/bacotell,
 /area/vtm/palm_desert/interior/restaurant)
-"oDj" = (
-/obj/structure/hedge,
-/obj/machinery/light/prince/directional/south,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "oDr" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/plating/stone,
@@ -22466,6 +22281,12 @@
 /obj/machinery/light/directional/south,
 /turf/open/misc/dirt,
 /area/vtm/palm_desert/interior/supply)
+"oFZ" = (
+/obj/structure/railing{
+	dir = 8
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "oGf" = (
 /obj/item/kirbyplants/random,
 /turf/open/floor/city/plating_mono,
@@ -22599,6 +22420,14 @@
 	},
 /turf/open/floor/city/plating_mono,
 /area/vtm/palm_desert/interior/anarch)
+"oKM" = (
+/obj/structure/chair/sofa/corp/corner{
+	dir = 8;
+	color = "#CD5C5C"
+	},
+/obj/machinery/light/prince/directional/south,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "oKN" = (
 /obj/structure/stone_tile/surrounding_tile{
 	dir = 1
@@ -22689,15 +22518,6 @@
 /obj/machinery/light/prince/directional/east,
 /turf/open/floor/city/plating_stone,
 /area/vtm/palm_desert/interior/millennium)
-"oNg" = (
-/obj/machinery/light/prince/directional/south,
-/obj/structure/chair/stool/bar{
-	dir = 8
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "oNh" = (
 /obj/structure/vampdoor/wood{
 	dir = 4
@@ -22717,13 +22537,6 @@
 	},
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/rednews)
-"oNp" = (
-/obj/structure/vampdoor/woodglass,
-/obj/effect/mapping_helpers/door/access/old_clan_tzimisce,
-/obj/effect/mapping_helpers/door/lock,
-/obj/effect/mapping_helpers/door/lock_difficulty/seven,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
 "oND" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash30"
@@ -23270,6 +23083,11 @@
 /obj/effect/turf_decal/siding/wideplating/dark,
 /turf/open/floor/city/plating_mono,
 /area/vtm/palm_desert/interior/anarch)
+"peX" = (
+/obj/structure/table/countertop,
+/obj/machinery/light/prince/directional/north,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "pfg" = (
 /obj/effect/decal/wallpaper,
 /obj/effect/decal/wallpaper/papers/eight{
@@ -23550,15 +23368,6 @@
 	},
 /turf/open/water,
 /area/vtm/palm_desert/interior/millennium)
-"pmP" = (
-/obj/structure/chair/sofa/corp/right{
-	dir = 8;
-	color = "#CD5C5C"
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "pmY" = (
 /obj/structure/rack/tall/metal_shelf,
 /obj/item/storage/box/lights/mixed{
@@ -23849,15 +23658,6 @@
 /obj/structure/flora/bush/flowers_pp/style_random,
 /turf/open/misc/grass/nosmooth,
 /area/vtm/interior/church)
-"pvA" = (
-/obj/structure/platform/lowwall/brick/window,
-/obj/structure/curtain/bounty{
-	color = "#ff5145"
-	},
-/turf/open/genturf,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "pvT" = (
 /obj/structure/vampdoor/wood,
 /obj/effect/mapping_helpers/door/lock,
@@ -23941,9 +23741,7 @@
 "pzq" = (
 /obj/structure/railing,
 /turf/open/floor/glass/reinforced,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "pzC" = (
 /obj/effect/turf_decal/siding/grey{
 	dir = 1
@@ -24193,11 +23991,11 @@
 /turf/open/floor/carpet/royalblack,
 /area/vtm/palm_desert/interior/millennium)
 "pGF" = (
-/obj/structure/chair/sofa/corp/corner,
+/obj/structure/sign/painting/library{
+	pixel_y = 32
+	},
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "pGO" = (
 /obj/structure/coclock,
 /turf/open/floor/city/circled/large,
@@ -24225,12 +24023,6 @@
 /obj/effect/landmark/start/darkpack/sabbat/pack,
 /turf/open/floor/plating/canal,
 /area/vtm/interior/sabbat_lair)
-"pHn" = (
-/obj/structure/chair/office/light{
-	dir = 1
-	},
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "pHv" = (
 /obj/effect/turf_decal/siding/wood/dark,
 /obj/machinery/light/prince/directional/south,
@@ -24281,9 +24073,7 @@
 /obj/effect/mapping_helpers/door/lock_difficulty/ten,
 /obj/effect/mapping_helpers/door/lock,
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "pJN" = (
 /obj/effect/turf_decal/bordur{
 	dir = 8
@@ -24526,6 +24316,10 @@
 	},
 /turf/closed/wall/vampwall/bar,
 /area/vtm/palm_desert/interior/anarch)
+"pRP" = (
+/obj/effect/decal/cleanable/blood/gibs/body,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "pSi" = (
 /obj/structure/table/wood/fancy/royalblack,
 /obj/machinery/bitcoin_miner{
@@ -24609,6 +24403,10 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert)
+"pTr" = (
+/obj/effect/decal/cleanable/blood/gibs/xeno,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "pTN" = (
 /obj/effect/turf_decal/bordur{
 	dir = 10
@@ -24634,10 +24432,6 @@
 	color = "#8080AA"
 	},
 /area/vtm/palm_desert/interior/strip_mall_arcade)
-"pVe" = (
-/obj/effect/landmark/start/darkpack/voivode/voivode,
-/turf/open/floor/carpet/darkpack/bluegold,
-/area/vtm/interior/tzimisce_manor)
 "pVu" = (
 /obj/structure/coclock,
 /turf/open/floor/carpet/darkpack/bluesilver,
@@ -24706,10 +24500,6 @@
 /obj/structure/railing/corner,
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/outside/residential)
-"pXA" = (
-/obj/structure/table/optable,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
 "pXI" = (
 /obj/machinery/light/prince/directional/south,
 /turf/open/floor/wood/large,
@@ -24947,6 +24737,11 @@
 /obj/effect/turf_decal/siding/wood/dark,
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/church)
+"qfd" = (
+/obj/structure/hedge,
+/obj/structure/flora/bush/flowers_yw/style_random,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "qfA" = (
 /obj/structure/closet{
 	dir = 4
@@ -25042,13 +24837,8 @@
 /turf/open/genturf,
 /area/vtm/planetgeneration/desert)
 "qkj" = (
-/obj/structure/sign/painting/library{
-	pixel_y = 32
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/turf/closed/wall/vampwall/painted,
+/area/vtm/interior/tzimisce_manor)
 "qkl" = (
 /obj/structure/table/wood,
 /obj/structure/sink/basin/directional/south,
@@ -25216,6 +25006,12 @@
 /obj/machinery/sprinkler/area_managed,
 /turf/open/floor/city/plating_stone,
 /area/vtm/palm_desert/interior/millennium)
+"qqv" = (
+/obj/machinery/light/prince/directional/north,
+/obj/structure/hedge,
+/obj/structure/flora/bush/flowers_yw/style_random,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "qqI" = (
 /obj/effect/turf_decal/siding/wood/dark{
 	dir = 1
@@ -25454,15 +25250,6 @@
 "quY" = (
 /turf/open/floor/city/bacotell,
 /area/vtm/palm_desert/interior/giovanni/mansion)
-"qvj" = (
-/obj/structure/sign/painting/library{
-	pixel_y = 32
-	},
-/obj/structure/chair/sofa/corp,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "qvD" = (
 /obj/effect/turf_decal/bordur{
 	dir = 1
@@ -25956,6 +25743,12 @@
 	color = "#ffe1b5"
 	},
 /area/vtm/interior/church)
+"qIc" = (
+/obj/machinery/light/prince/directional/north,
+/obj/structure/hedge,
+/obj/structure/flora/bush/flowers_yw/style_random,
+/turf/open/floor/glass/reinforced,
+/area/vtm/interior/anarch)
 "qIz" = (
 /obj/structure/vampdoor/prison,
 /obj/effect/mapping_helpers/door/lock,
@@ -25982,6 +25775,10 @@
 /obj/item/reagent_containers/cup/silver_goblet/vaulderie_goblet,
 /turf/open/floor/plating/canal,
 /area/vtm/interior/sabbat_lair)
+"qII" = (
+/obj/effect/decal/cleanable/blood/gibs/body,
+/turf/open/floor/plating/stone,
+/area/vtm/planetgeneration/desert)
 "qIN" = (
 /obj/structure/vampdoor/glass{
 	dir = 4
@@ -26264,6 +26061,10 @@
 /obj/item/flashlight/seclite,
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/interior/supply)
+"qPu" = (
+/obj/structure/bonfire/torch,
+/turf/open/floor/plating/stone,
+/area/vtm/planetgeneration/desert)
 "qPR" = (
 /obj/machinery/light/small/blacklight/directional/north,
 /turf/open/floor/city/bacotell{
@@ -26317,11 +26118,22 @@
 /obj/effect/turf_decal/bordur,
 /turf/open/floor/plating/roofwalk,
 /area/vtm/palm_desert)
+"qSV" = (
+/obj/effect/landmark/start/darkpack/voivode/zadruga,
+/turf/open/floor/carpet/darkpack/bluegold,
+/area/vtm/interior/tzimisce_manor)
 "qTc" = (
 /obj/effect/decal/pallet,
 /obj/machinery/light/dim/directional/west,
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/interior/hunter)
+"qTp" = (
+/obj/structure/chair/sofa/corp/corner{
+	dir = 8;
+	color = "#CD5C5C"
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "qTz" = (
 /obj/structure/chair/wood/darkpack/red{
 	dir = 1
@@ -26392,6 +26204,10 @@
 /obj/structure/bookcase/random/religion,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/church)
+"qWk" = (
+/obj/structure/chair/greyscale,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "qWN" = (
 /obj/structure/guncase{
 	anchored = 1
@@ -26516,10 +26332,6 @@
 	},
 /turf/open/floor/city/bacotell,
 /area/vtm/interior)
-"raN" = (
-/obj/structure/platform/lowwall/brick/window,
-/turf/open/space/basic,
-/area/vtm/interior/tzimisce_manor)
 "raS" = (
 /obj/structure/table,
 /obj/item/radio/entertainment/speakers/physical{
@@ -26729,9 +26541,7 @@
 	pixel_y = 32
 	},
 /turf/open/floor/glass/reinforced,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "rfr" = (
 /turf/closed/wall/vampwall/brick_old,
 /area/vtm/interior/sewer)
@@ -26873,10 +26683,6 @@
 /obj/machinery/light/directional/south,
 /turf/open/misc/dirt,
 /area/vtm/palm_desert/outside/supply)
-"riV" = (
-/obj/effect/decal/cleanable/blood/gibs/body,
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
 "rjC" = (
 /obj/structure/vampdoor/wood{
 	dir = 4
@@ -26906,12 +26712,6 @@
 	color = "#AA8080"
 	},
 /area/vtm/palm_desert/interior/strip_mall_arcade)
-"rlK" = (
-/obj/machinery/light/prince/directional/north,
-/turf/open/floor/light/colour_cycle/dancefloor_a,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "rlU" = (
 /obj/effect/turf_decal/siding/wood/dark{
 	dir = 5
@@ -27045,10 +26845,6 @@
 	},
 /turf/open/floor/grass,
 /area/vtm/graveyard)
-"rss" = (
-/obj/structure/chair/greyscale,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "rsC" = (
 /obj/item/chair/wood/darkpack,
 /obj/effect/decal/carpet{
@@ -27270,6 +27066,13 @@
 	},
 /turf/open/floor/carpet/darkpack/greengold,
 /area/vtm/interior/church)
+"rxt" = (
+/obj/effect/turf_decal/bordur/corner{
+	dir = 4
+	},
+/obj/structure/lamppost/one,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/palm_desert/outside/industrial)
 "rxC" = (
 /obj/effect/turf_decal/siding/wood/dark{
 	dir = 1
@@ -27455,13 +27258,8 @@
 /turf/open/floor/city/toilet,
 /area/vtm/palm_desert/interior/millennium)
 "rEP" = (
-/obj/structure/chair/stool/bar{
-	dir = 8
-	},
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "rFa" = (
 /obj/item/kirbyplants/random,
 /obj/effect/decal/cleanable/dirt/dust,
@@ -27658,6 +27456,13 @@
 /obj/effect/decal/cleanable/litter,
 /turf/open/floor/carpet/darkpack/greengold,
 /area/vtm/interior/ghetto)
+"rMf" = (
+/obj/structure/chair/sofa/corp/corner{
+	dir = 4;
+	color = "#CD5C5C"
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "rMw" = (
 /obj/structure/table/countertop/beige,
 /obj/structure/sink/basin/directional/west,
@@ -27691,6 +27496,10 @@
 /obj/effect/landmark/npcability,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/commercial)
+"rNY" = (
+/obj/effect/decal/cleanable/blood/gibs/down,
+/turf/open/floor/plating/stone,
+/area/vtm/planetgeneration/desert)
 "rOs" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/graffiti,
@@ -27920,6 +27729,10 @@
 	},
 /turf/open/misc/grass/nosmooth,
 /area/vtm/palm_desert/outside/residential)
+"rYs" = (
+/obj/effect/decal/cleanable/blood/gibs/limb,
+/turf/open/floor/plating/stone,
+/area/vtm/planetgeneration/desert)
 "rYE" = (
 /obj/structure/table/countertop,
 /obj/machinery/microwave,
@@ -28244,12 +28057,6 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/commercial)
-"sjF" = (
-/obj/structure/chair/sofa/corp/right,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "sjS" = (
 /obj/structure/closet/crate/dumpster{
 	anchored = 1
@@ -28427,11 +28234,9 @@
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/rednews)
 "spt" = (
-/obj/structure/chair/wood/darkpack{
-	dir = 1
-	},
-/turf/open/floor/plating/stone,
-/area/vtm/planetgeneration/desert)
+/obj/machinery/jukebox,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "spQ" = (
 /obj/structure/stone_tile/surrounding/cracked,
 /obj/effect/bump_teleporter{
@@ -28523,8 +28328,11 @@
 /turf/open/floor/city/circled,
 /area/vtm/palm_desert/interior/fitness)
 "sue" = (
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
+/obj/structure/chair/sofa/corp{
+	dir = 8
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "sug" = (
 /obj/structure/table/no_smooth/modular_desk/corner{
 	dir = 1
@@ -28568,6 +28376,14 @@
 /obj/structure/flora/bush/flowers_br/style_random,
 /turf/open/floor/city/gummaguts,
 /area/vtm/palm_desert/interior/hotel)
+"suR" = (
+/obj/structure/chair/sofa/corp{
+	color = "#CD5C5C";
+	dir = 4
+	},
+/obj/machinery/light/prince/directional/west,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "svg" = (
 /obj/machinery/light/small/red/dim/directional/west,
 /turf/open/floor/carpet/darkpack/old,
@@ -28728,6 +28544,10 @@
 	color = "#ffe1b5"
 	},
 /area/vtm/interior/church)
+"sAK" = (
+/obj/machinery/light/prince/directional/south,
+/turf/open/floor/wood/large,
+/area/vtm/interior/anarch)
 "sBj" = (
 /obj/structure/table/countertop,
 /obj/effect/turf_decal/siding/wood/light,
@@ -28813,18 +28633,15 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/library)
 "sFT" = (
-/obj/structure/table/countertop,
-/obj/machinery/chem_dispenser/drinks/beer/fullupgrade/nocturne,
-/obj/machinery/vending/boozeomat/private{
-	pixel_x = 0;
-	pixel_y = 32
+/obj/structure/chair/sofa/corp/left{
+	color = "#CD5C5C";
+	dir = 8
 	},
-/turf/open/floor/wood/large,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "sGd" = (
-/turf/open/floor/carpet/darkpack/bluegold,
+/obj/effect/landmark/start/darkpack/voivode/bogatyr,
+/turf/open/floor/city/industrial,
 /area/vtm/interior/tzimisce_manor)
 "sGj" = (
 /obj/structure/stone_tile/surrounding_tile{
@@ -28863,11 +28680,8 @@
 /turf/open/floor/carpet/darkpack/old,
 /area/vtm/palm_desert/interior/anarch)
 "sGM" = (
-/obj/machinery/light/prince/broken/directional/south,
-/turf/open/floor/wood/large,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/turf/open/floor/carpet/darkpack/bluegold,
+/area/vtm/interior/tzimisce_manor)
 "sGP" = (
 /obj/machinery/light/prince/directional/north,
 /turf/open/floor/city/plating_mono,
@@ -28879,15 +28693,6 @@
 	},
 /turf/open/floor/carpet/darkpack/old,
 /area/vtm/palm_desert/interior/fitness)
-"sHj" = (
-/obj/structure/platform/lowwall/brick/window,
-/obj/structure/curtain/bounty{
-	color = "#ff5145"
-	},
-/turf/open/floor/wood/tile,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "sHq" = (
 /obj/effect/turf_decal/siding/wood/dark{
 	dir = 4
@@ -28935,6 +28740,11 @@
 /obj/machinery/light/directional/east,
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/outside/supply)
+"sJZ" = (
+/obj/machinery/light/directional/north,
+/obj/structure/chair/greyscale,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "sKk" = (
 /obj/darkpack_car/taxi,
 /turf/open/floor/plating/asphalt,
@@ -28948,6 +28758,9 @@
 	},
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/townhall)
+"sKL" = (
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "sKQ" = (
 /obj/structure/closet/crate/dumpster{
 	pixel_y = 13;
@@ -28989,6 +28802,10 @@
 /obj/effect/decal/cleanable/litter,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto)
+"sMa" = (
+/obj/machinery/light/directional/north,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "sMo" = (
 /obj/effect/turf_decal/siding/white/inner_corner{
 	dir = 8
@@ -29037,13 +28854,6 @@
 "sOp" = (
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/clinic)
-"sOO" = (
-/obj/effect/turf_decal/bordur/corner{
-	dir = 4
-	},
-/obj/structure/lamppost/one,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/palm_desert/outside/industrial)
 "sOR" = (
 /obj/effect/decal/wallpaper/grey,
 /turf/closed/wall/vampwall/rich,
@@ -29059,6 +28869,11 @@
 	},
 /turf/open/floor/plating/stone,
 /area/vtm/interior/sewer/nosferatu_town)
+"sPy" = (
+/obj/structure/hedge,
+/obj/machinery/light/prince/directional/south,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "sPz" = (
 /obj/structure/closet/crate/freezer/blood,
 /turf/open/floor/city/toilet,
@@ -29323,6 +29138,11 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/industrial)
+"tar" = (
+/obj/structure/hedge,
+/obj/machinery/light/prince/directional/south,
+/turf/open/floor/wood/large,
+/area/vtm/interior/anarch)
 "tax" = (
 /obj/machinery/light/prince/directional/north,
 /obj/structure/bookcase/random/kindred,
@@ -29360,11 +29180,9 @@
 /turf/open/floor/city/plating_mono,
 /area/vtm/interior/police)
 "tbc" = (
-/obj/machinery/light/prince/directional/south,
-/turf/open/floor/wood/large,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/obj/structure/platform/lowwall/city/window,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "tbe" = (
 /obj/structure/chair/comfy/darkpack/red,
 /turf/open/floor/wood/smooth/old,
@@ -29770,6 +29588,10 @@
 	color = "#bfbfbf"
 	},
 /area/vtm/palm_desert/interior/hunter)
+"tpk" = (
+/obj/structure/table/countertop/black,
+/turf/open/floor/carpet/darkpack/bluegold,
+/area/vtm/interior/tzimisce_manor)
 "tpy" = (
 /obj/machinery/light/small/dim/directional/north,
 /obj/structure/extinguisher_cabinet/directional/east,
@@ -29821,6 +29643,10 @@
 	dir = 4
 	},
 /area/vtm/interior/theatre)
+"tqC" = (
+/obj/effect/decal/cleanable/blood/gibs/torso,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "tqD" = (
 /obj/effect/turf_decal/siding/grey/corner,
 /obj/structure/railing/corner,
@@ -29916,15 +29742,6 @@
 /obj/effect/mapping_helpers/door/lock_difficulty/six,
 /turf/open/floor/city/bacotell,
 /area/vtm/palm_desert/interior/restaurant)
-"tuB" = (
-/obj/structure/chair/sofa/corp/right{
-	dir = 4;
-	color = "#CD5C5C"
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "tuG" = (
 /obj/structure/closet/crate/trashcart/laundry,
 /obj/item/clothing/suit/costume/striped_sweater,
@@ -30095,10 +29912,6 @@
 /obj/machinery/light/directional/west,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/commercial)
-"tBh" = (
-/obj/effect/decal/cleanable/blood/gibs/xeno,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
 "tBl" = (
 /turf/closed/wall/vampwall/brick_old,
 /area/vtm/palm_desert/interior/clinic)
@@ -30610,6 +30423,10 @@
 	},
 /turf/open/floor/carpet/darkpack/bluesilver,
 /area/vtm/interior/ghetto)
+"tTf" = (
+/obj/effect/landmark/start/darkpack/voivode/voivode,
+/turf/open/floor/carpet/darkpack/bluegold,
+/area/vtm/interior/tzimisce_manor)
 "tTk" = (
 /obj/item/paper_bin{
 	pixel_y = 5;
@@ -30866,9 +30683,7 @@
 /obj/effect/mapping_helpers/door/lock_difficulty/six,
 /obj/effect/mapping_helpers/door/deadbolt/west,
 /turf/open/floor/city/toilet,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "uaw" = (
 /obj/item/flashlight/flare/candle/infinite{
 	anchored = 1;
@@ -31064,6 +30879,10 @@
 /obj/machinery/light/small/directional/south,
 /turf/open/floor/city/bacotell,
 /area/vtm/interior)
+"ugU" = (
+/obj/structure/hedge,
+/turf/open/floor/wood/large,
+/area/vtm/interior/anarch)
 "ugY" = (
 /obj/structure/flora/bush/sparsegrass/style_random{
 	pixel_x = -2
@@ -31217,6 +31036,10 @@
 "ulq" = (
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/sewer/nosferatu_town)
+"umT" = (
+/obj/structure/table/no_smooth/large/cards,
+/turf/open/floor/plating/stone,
+/area/vtm/planetgeneration/desert)
 "unr" = (
 /obj/effect/turf_decal/siding/wideplating/dark{
 	dir = 4
@@ -31511,11 +31334,17 @@
 	},
 /area/vtm/interior/library)
 "uuU" = (
-/obj/structure/sign/city/strip_club,
-/turf/closed/wall/vampwall/city,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/obj/structure/chair/sofa/corp/right{
+	dir = 8
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
+"uuZ" = (
+/obj/structure/chair/office/light{
+	dir = 1
+	},
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "uvn" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/railing{
@@ -31648,11 +31477,9 @@
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/caves)
 "uAh" = (
-/obj/fusebox,
+/obj/structure/chair/sofa/corp/corner,
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "uAD" = (
 /obj/item/smartphone/payphone{
 	dir = 8;
@@ -31704,6 +31531,10 @@
 	},
 /turf/open/floor/grass,
 /area/vtm/graveyard)
+"uCG" = (
+/obj/effect/decal/cleanable/blood/gibs/bubblegum,
+/turf/open/floor/plating/stone,
+/area/vtm/planetgeneration/desert)
 "uDg" = (
 /obj/effect/mapping_helpers/door/access/church,
 /obj/effect/mapping_helpers/door/lock,
@@ -32563,14 +32394,13 @@
 /obj/effect/decal/wallpaper/light/low,
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/interior/townhall)
-"vmR" = (
-/obj/structure/chair/sofa/corp/left{
-	dir = 4
+"vmz" = (
+/obj/structure/chair/sofa/corp/right{
+	dir = 8;
+	color = "#CD5C5C"
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "vmT" = (
 /obj/structure/table/no_smooth/modular_desk/right{
 	dir = 8
@@ -32619,6 +32449,10 @@
 /obj/effect/mapping_helpers/door/lock_difficulty/four,
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/millennium)
+"voF" = (
+/obj/machinery/light/directional/south,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "voH" = (
 /obj/item/kirbyplants/darkpack/random{
 	pixel_y = 16;
@@ -33509,9 +33343,7 @@
 "vRq" = (
 /obj/machinery/light/prince/directional/north,
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "vRF" = (
 /obj/structure/chair/sofa/city_bench/wood{
 	dir = 4;
@@ -33814,11 +33646,12 @@
 /turf/open/floor/city/industrial,
 /area/vtm/interior/sewer/nosferatu_town)
 "wfa" = (
-/obj/structure/table/wood/bar,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/obj/structure/platform/lowwall/brick/window,
+/obj/structure/curtain/bounty{
+	color = "#ff5145"
+	},
+/turf/open/floor/wood/tile,
+/area/vtm/interior/anarch)
 "wfb" = (
 /obj/structure/closet/secure_closet/freezer/commercial,
 /obj/item/reagent_containers/blood/vitae{
@@ -33958,10 +33791,6 @@
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/caves)
-"wiR" = (
-/obj/effect/decal/wallpaper/light,
-/turf/closed/wall/vampwall/painted,
-/area/vtm/interior/tzimisce_manor)
 "wja" = (
 /obj/item/reagent_containers/cup/glass/drinkingglass/wine_glass{
 	pixel_y = 5;
@@ -34049,14 +33878,6 @@
 	},
 /turf/open/floor/city/plating_stone,
 /area/vtm/palm_desert/interior/millennium)
-"wkX" = (
-/obj/structure/railing{
-	dir = 8
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "wla" = (
 /turf/open/floor/plating/asphalt,
 /area/vtm/palm_desert/interior/millennium)
@@ -34504,13 +34325,6 @@
 	},
 /turf/open/floor/carpet/darkpack/bluesilver,
 /area/vtm/interior/ghetto)
-"wAB" = (
-/obj/effect/turf_decal/bordur{
-	dir = 5
-	},
-/obj/structure/lamppost/one,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/palm_desert/outside/industrial)
 "wAG" = (
 /obj/effect/decal/wallpaper,
 /turf/closed/wall/vampwall/rust,
@@ -34780,12 +34594,6 @@
 /obj/structure/platform/lowwall/brick/window,
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/rednews)
-"wJx" = (
-/obj/structure/platform/lowwall/city/window,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "wKj" = (
 /obj/effect/turf_decal/bordur/corner{
 	dir = 4
@@ -34856,10 +34664,6 @@
 /obj/structure/table/wood/fancy/royalblack,
 /turf/open/floor/city/church,
 /area/vtm/interior/church)
-"wMX" = (
-/obj/structure/table/countertop/black,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "wNd" = (
 /obj/machinery/light/prince/directional/north,
 /turf/open/floor/wood/smooth/old,
@@ -34904,6 +34708,10 @@
 /obj/effect/mapping_helpers/door/lock_difficulty/seven,
 /turf/open/floor/carpet/darkpack/blackgold,
 /area/vtm/palm_desert/interior/giovanni)
+"wOl" = (
+/obj/structure/platform/lowwall/brick/window,
+/turf/open/space/basic,
+/area/vtm/interior/tzimisce_manor)
 "wOz" = (
 /obj/effect/decal/kopatich{
 	pixel_x = -20;
@@ -35287,9 +35095,7 @@
 	color = "#CD5C5C"
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "wYa" = (
 /obj/structure/table,
 /obj/effect/decal/rugs,
@@ -35343,9 +35149,7 @@
 /obj/effect/mapping_helpers/door/lock_difficulty/six,
 /obj/effect/mapping_helpers/door/unlock,
 /turf/open/floor/wood/large,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/area/vtm/interior/anarch)
 "xas" = (
 /obj/machinery/light/small/dim/directional/north,
 /obj/effect/decal/cleanable/blood/gibs/old,
@@ -35358,15 +35162,6 @@
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/sewer/nosferatu_town)
-"xbk" = (
-/obj/structure/chair/sofa/corp/corner{
-	dir = 8;
-	color = "#CD5C5C"
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "xbp" = (
 /obj/structure/chair/wood/darkpack{
 	dir = 8
@@ -35549,10 +35344,11 @@
 /turf/open/floor/city/plating_stone,
 /area/vtm/palm_desert/interior/giovanni)
 "xgN" = (
-/turf/open/floor/glass/reinforced,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/obj/structure/chair/sofa/corp/corner{
+	dir = 1
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "xgP" = (
 /turf/open/misc/drought/smooth,
 /area/vtm/interior/caves)
@@ -35566,15 +35362,6 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/library)
-"xiE" = (
-/obj/structure/platform/lowwall/brick/window,
-/obj/structure/curtain/bounty{
-	color = "#ff5145"
-	},
-/turf/open/space/basic,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "xiT" = (
 /obj/structure/platform/lowwall/rich/old,
 /obj/effect/turf_decal/siding/grey{
@@ -35608,8 +35395,14 @@
 /turf/open/floor/city/bacotell,
 /area/vtm/palm_desert/interior/supply)
 "xkb" = (
-/turf/closed/wall/vampwall/painted,
-/area/vtm/interior/tzimisce_manor)
+/obj/structure/vampdoor/wood{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/door/access/toreador,
+/obj/effect/mapping_helpers/door/lock_difficulty/six,
+/obj/effect/mapping_helpers/door/lock,
+/turf/open/floor/wood/large,
+/area/vtm/interior/anarch)
 "xkj" = (
 /obj/machinery/light/small/directional/west,
 /turf/open/floor/carpet/darkpack/greengold,
@@ -35831,6 +35624,14 @@
 "xtD" = (
 /turf/open/water/vamp_sewer,
 /area/vtm/interior/sewer)
+"xtT" = (
+/obj/structure/chair/sofa/corp{
+	color = "#CD5C5C";
+	dir = 8
+	},
+/obj/machinery/light/prince/directional/east,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "xuU" = (
 /obj/structure/stairs/north,
 /turf/open/floor/plating/concrete,
@@ -36170,8 +35971,11 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/library)
 "xGZ" = (
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
+/obj/structure/railing{
+	dir = 1
+	},
+/turf/open/floor/glass/reinforced,
+/area/vtm/interior/anarch)
 "xHE" = (
 /obj/structure/rack/wide/wood_shelf,
 /turf/open/floor/city/industrial/large,
@@ -36607,6 +36411,12 @@
 /obj/structure/coclock,
 /turf/open/floor/wood/ornate,
 /area/vtm/palm_desert/interior/millennium)
+"xYA" = (
+/obj/structure/pole{
+	pixel_w = -16
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/interior/anarch)
 "xYI" = (
 /obj/structure/rack/wide/wood_shelf_big{
 	density = 0;
@@ -36636,17 +36446,6 @@
 /obj/structure/table/wood,
 /turf/open/floor/carpet/darkpack/bluesilver,
 /area/vtm/palm_desert/interior/clinic)
-"yaP" = (
-/obj/structure/vampdoor/wood{
-	dir = 4
-	},
-/obj/effect/mapping_helpers/door/access/toreador,
-/obj/effect/mapping_helpers/door/lock_difficulty/six,
-/obj/effect/mapping_helpers/door/lock,
-/turf/open/floor/wood/large,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
 "ybe" = (
 /obj/structure/chair/wood/darkpack,
 /turf/open/floor/carpet/darkpack/bluesilver,
@@ -36776,14 +36575,12 @@
 	},
 /area/vtm/interior/church)
 "yeK" = (
-/obj/structure/chair/sofa/corp/left{
-	color = "#CD5C5C";
-	dir = 8
+/obj/structure/platform/lowwall/brick/window,
+/obj/structure/curtain/bounty{
+	color = "#ff5145"
 	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/anarch{
-	name = "The Crowned Thorn"
-	})
+/turf/open/space/basic,
+/area/vtm/interior/anarch)
 "yfi" = (
 /obj/effect/turf_decal/siding/wood/dark{
 	dir = 8
@@ -36856,13 +36653,6 @@
 /obj/item/storage/pill_bottle/mannitol,
 /turf/open/floor/city/plating_mono,
 /area/vtm/palm_desert/interior/clinic)
-"ygG" = (
-/obj/structure/vampdoor/woodglass,
-/obj/effect/mapping_helpers/door/access/old_clan_tzimisce,
-/obj/effect/mapping_helpers/door/lock,
-/obj/effect/mapping_helpers/door/lock_difficulty/seven,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "ygP" = (
 /obj/structure/table/wood,
 /obj/effect/turf_decal/siding/white/inner_corner{
@@ -36984,6 +36774,13 @@
 	},
 /turf/open/floor/city/plating_mono,
 /area/vtm/palm_desert/interior/clinic)
+"ykq" = (
+/obj/structure/vampdoor/woodglass,
+/obj/effect/mapping_helpers/door/access/old_clan_tzimisce,
+/obj/effect/mapping_helpers/door/lock,
+/obj/effect/mapping_helpers/door/lock_difficulty/seven,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "ykU" = (
 /obj/structure/closet{
 	dir = 4
@@ -66199,22 +65996,22 @@ bcq
 bcq
 dqD
 ojz
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
 ncp
 ncp
 ncp
@@ -66351,22 +66148,22 @@ nLB
 bcq
 dqD
 ojz
-wiR
-bOF
-xGZ
-rss
-cxf
-rss
-xGZ
-xGZ
-sGd
-sGd
-xGZ
-wiR
-kPK
-sue
-diq
-xkb
+mZM
+sJZ
+gcn
+qWk
+gQy
+qWk
+gcn
+gcn
+sGM
+sGM
+gcn
+mZM
+sMa
+sKL
+voF
+qkj
 ncp
 ncp
 ncp
@@ -66503,22 +66300,22 @@ sus
 bcq
 dqD
 ojz
-raN
-cxf
-xGZ
-xGZ
-evq
-xGZ
-evq
-xGZ
+wOl
+gQy
+gcn
+gcn
 sGd
-dYH
-xGZ
-wiR
-sue
-sue
-sue
-xkb
+gcn
+sGd
+gcn
+sGM
+qSV
+gcn
+mZM
+sKL
+sKL
+sKL
+qkj
 ncp
 ncp
 ncp
@@ -66655,22 +66452,22 @@ pzQ
 bcq
 dqD
 ojz
-wiR
-bOF
-xGZ
-rss
-xGZ
-rss
-xGZ
-xGZ
-sGd
-sGd
-xGZ
-oNp
-sue
-sue
-sue
-xkb
+mZM
+sJZ
+gcn
+qWk
+gcn
+qWk
+gcn
+gcn
+sGM
+sGM
+gcn
+ykq
+sKL
+sKL
+sKL
+qkj
 ncp
 ncp
 ncp
@@ -66807,22 +66604,22 @@ iDL
 bcq
 gYM
 bgg
-xkb
-xkb
-wiR
-hqC
-xGZ
-xGZ
-xGZ
-xGZ
-sGd
-sGd
-xGZ
-wiR
-sue
-sue
-sue
-xkb
+qkj
+qkj
+mZM
+nrI
+gcn
+gcn
+gcn
+gcn
+sGM
+sGM
+gcn
+mZM
+sKL
+sKL
+sKL
+qkj
 ncp
 ncp
 ncp
@@ -66961,20 +66758,20 @@ gYM
 gYM
 fqZ
 fqZ
-ygG
-xGZ
-sGd
-sGd
-sGd
-sGd
-sGd
-sGd
-xGZ
-wiR
-sue
-sue
-sue
-xkb
+kDA
+gcn
+sGM
+sGM
+sGM
+sGM
+sGM
+sGM
+gcn
+mZM
+sKL
+sKL
+sKL
+qkj
 ncp
 ncp
 ncp
@@ -67113,25 +66910,25 @@ gYM
 gYM
 ahY
 ahY
-ygG
-xGZ
-sGd
-sGd
-sGd
-sGd
-pVe
-sGd
-xGZ
-wiR
-sue
-sue
-sue
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
+kDA
+gcn
+sGM
+sGM
+sGM
+sGM
+tTf
+sGM
+gcn
+mZM
+sKL
+sKL
+sKL
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
 ncp
 ncp
 ncp
@@ -67263,27 +67060,27 @@ sQS
 bcq
 gYM
 bgg
-xkb
-xkb
-wiR
-hqC
-xGZ
-xGZ
-xGZ
-xGZ
-sGd
-ftN
-wMX
-wiR
-kPK
-sue
-diq
-xkb
-sue
-sue
-sue
-gnp
-xkb
+qkj
+qkj
+mZM
+nrI
+gcn
+gcn
+gcn
+gcn
+sGM
+tpk
+dzz
+mZM
+sMa
+sKL
+voF
+qkj
+sKL
+sKL
+sKL
+pRP
+qkj
 ncp
 ncp
 ncp
@@ -67415,27 +67212,27 @@ pzQ
 bcq
 mjO
 bgg
-wiR
-bOF
-xGZ
-rss
-xGZ
-rss
-xGZ
-xGZ
-sGd
-ftN
-xGZ
-sue
-sue
-sue
-sue
-oNp
-sue
-ejT
-sue
-sue
-xkb
+mZM
+sJZ
+gcn
+qWk
+gcn
+qWk
+gcn
+gcn
+sGM
+tpk
+gcn
+sKL
+sKL
+sKL
+sKL
+ykq
+sKL
+tqC
+sKL
+sKL
+qkj
 ncp
 ncp
 ncp
@@ -67567,27 +67364,27 @@ ots
 bcq
 gYM
 bgg
-raN
-cxf
-xGZ
-xGZ
-evq
-xGZ
-evq
-xGZ
-dYH
-ftN
-pHn
-sue
-sue
-sue
-sue
-oNp
-sue
-sue
-sue
-pXA
-xkb
+wOl
+gQy
+gcn
+gcn
+sGd
+gcn
+sGd
+gcn
+qSV
+tpk
+uuZ
+sKL
+sKL
+sKL
+sKL
+ykq
+sKL
+sKL
+sKL
+abk
+qkj
 ncp
 ncp
 ncp
@@ -67719,27 +67516,27 @@ nLB
 bcq
 gYM
 bgg
-wiR
-bOF
-xGZ
-rss
-cxf
-rss
-xGZ
-xGZ
-sGd
-ftN
-xGZ
-sue
-sue
-sue
-diq
-xkb
-lAB
-sue
-tBh
-sue
-xkb
+mZM
+sJZ
+gcn
+qWk
+gQy
+qWk
+gcn
+gcn
+sGM
+tpk
+gcn
+sKL
+sKL
+sKL
+voF
+qkj
+aOu
+sKL
+pTr
+sKL
+qkj
 ncp
 ncp
 ncp
@@ -67871,27 +67668,27 @@ bcq
 bcq
 gYM
 hzR
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
+qkj
 ncp
 ncp
 ncp
@@ -76675,7 +76472,7 @@ ahY
 gcz
 ahY
 hjP
-beB
+jTG
 gYM
 gYM
 rRM
@@ -78347,7 +78144,7 @@ dJD
 dJD
 sLB
 asu
-gsq
+lpO
 ahY
 ahY
 ahY
@@ -78367,7 +78164,7 @@ ahY
 ahY
 ahY
 ahY
-wAB
+eZa
 gYM
 laP
 awc
@@ -78513,12 +78310,12 @@ ncp
 ncp
 ncp
 ncp
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
 asu
 gYM
 laP
@@ -78665,12 +78462,12 @@ ncp
 ncp
 ncp
 ncp
-lwL
+eIA
 oCz
 hRO
 hRO
-hRO
-uuU
+gDP
+dZn
 asu
 gYM
 laP
@@ -78809,20 +78606,20 @@ ncp
 ncp
 ncp
 ncp
-lwL
-lwL
-lwL
-lwL
-lwL
+eIA
+eIA
+eIA
+eIA
+eIA
 ncp
 ncp
 ncp
-lwL
+eIA
 iqg
 hRO
 hRO
 kaV
-lwL
+eIA
 asu
 gYM
 rpx
@@ -78962,19 +78759,19 @@ ncp
 ncp
 ncp
 kNh
-bcn
-kxi
-hWW
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
+rMf
+suR
+mLS
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
 tZL
-lwL
-lwL
-lwL
+eIA
+eIA
+eIA
 asu
 gYM
 rpx
@@ -79115,18 +78912,18 @@ ncp
 ncp
 kNh
 dhV
-hoN
+xYA
 aJG
-lwL
+eIA
 cSJ
-npR
+kDg
 fKq
-npR
-npR
-npR
 kDg
 kDg
-lwL
+kDg
+ugU
+tar
+eIA
 asu
 gYM
 rpx
@@ -79267,17 +79064,17 @@ ncp
 ncp
 kNh
 bLw
-bOD
-eqG
-lwL
+rEP
+iSI
+eIA
 cSJ
-npR
+kDg
 fKq
-npR
-bOD
-bOD
-bOD
-bOD
+kDg
+rEP
+rEP
+rEP
+rEP
 xal
 asu
 gYM
@@ -79417,19 +79214,19 @@ ncp
 ncp
 ncp
 ncp
-lwL
-lwL
+eIA
+eIA
 omC
-lwL
-lwL
-lwL
-lwL
+eIA
+eIA
+eIA
+eIA
 kNh
 nJB
-bOD
-bOD
-bOD
-bOD
+rEP
+rEP
+rEP
+rEP
 ayn
 asu
 gYM
@@ -79570,19 +79367,19 @@ ncp
 ncp
 ncp
 kNh
-npR
-npR
-npR
-npR
-npR
-npR
-npR
-npR
-npR
-npR
-npR
-sGM
-lwL
+kDg
+kDg
+kDg
+kDg
+kDg
+kDg
+kDg
+kDg
+kDg
+kDg
+kDg
+kDg
+eIA
 asu
 gYM
 rpx
@@ -79721,20 +79518,20 @@ ncp
 ncp
 ncp
 ncp
-lwL
-lwL
+eIA
+eIA
 omC
-lwL
+eIA
 kNh
-qkj
-npR
-npR
-npR
-npR
-npR
+pGF
 kDg
 kDg
-lwL
+kDg
+kDg
+kDg
+ugU
+tar
+eIA
 asu
 gYM
 rpx
@@ -79875,18 +79672,18 @@ ncp
 ncp
 kNh
 wXR
-bOD
-iSI
+rEP
+nvR
 kNh
-bOD
-bOD
-lwL
-lwL
-lwL
-yaP
-lwL
-lwL
-lwL
+rEP
+rEP
+eIA
+eIA
+eIA
+xkb
+eIA
+eIA
+eIA
 asu
 gYM
 rpx
@@ -80027,18 +79824,18 @@ ncp
 ncp
 kNh
 dhV
-hoN
+xYA
 aJG
 kNh
-uAh
-hon
+gLS
+lvW
 kNh
-jOu
-npR
-npR
-npR
-tbc
 lwL
+kDg
+kDg
+kDg
+sAK
+eIA
 asu
 gYM
 rpx
@@ -80178,19 +79975,19 @@ ncp
 ncp
 ncp
 kNh
-amC
-fKj
-xbk
+ogI
+xtT
+qTp
 kNh
-qkj
-bOD
+pGF
+rEP
 kNh
-sFT
+jOu
+kDg
 npR
-dPG
-npR
-npR
-lwL
+kDg
+kDg
+eIA
 asu
 gYM
 rpx
@@ -80329,20 +80126,20 @@ ncp
 ncp
 ncp
 ncp
-lwL
-lwL
-lwL
-lwL
+eIA
+eIA
+eIA
+eIA
 kNh
-bOD
-bOD
-lwL
-dak
-kEJ
-kEJ
-bGh
-bGh
-lwL
+rEP
+rEP
+eIA
+peX
+dPG
+dPG
+lDo
+lDo
+eIA
 asu
 gYM
 rpx
@@ -80482,19 +80279,19 @@ ncp
 ncp
 ncp
 kNh
-rlK
+bDQ
 fKt
-aAm
-fqz
-bOD
-bOD
+gPE
+spt
+rEP
+rEP
 bYy
-rEP
-rEP
-rEP
-rEP
-oNg
-pvA
+kEJ
+kEJ
+kEJ
+kEJ
+aOc
+gFg
 asu
 gYM
 rpx
@@ -80635,18 +80432,18 @@ ncp
 ncp
 kNh
 fKt
-kfZ
-aAm
-bOD
-bOD
-bOD
+lji
 gPE
+rEP
+rEP
+rEP
 bOD
-bOD
-bOD
-bOD
-bOD
-pvA
+rEP
+rEP
+rEP
+rEP
+rEP
+gFg
 asu
 gYM
 gYM
@@ -80665,26 +80462,26 @@ gYM
 gYM
 gYM
 gYM
-gYM
-gYM
-jEa
-jEa
-jEa
-jEa
-jEa
-jEa
-jEa
-jEa
-jEa
-jEa
-jEa
-jEa
-jEa
-jEa
-jEa
-jEa
-jEa
-jEa
+lLz
+lLz
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
 onC
 "}
 (138,1,2) = {"
@@ -80788,17 +80585,17 @@ ncp
 kNh
 fKt
 mbn
-bOD
-bOD
-bOD
-bOD
-bOD
-bOD
-bOD
-bOD
-bOD
+rEP
+rEP
+rEP
+rEP
+rEP
+rEP
+rEP
+rEP
+rEP
 bYy
-pvA
+gFg
 sZF
 ahY
 ahY
@@ -80817,26 +80614,26 @@ ahY
 ahY
 ahY
 ahY
-arI
-arI
-ghb
-nKw
-nKw
-nKw
-ghb
-nKw
-nKw
-jEa
-jEa
-nKw
-nKw
-ghb
-nKw
-nKw
-nKw
-ghb
-nKw
-arI
+gxG
+gxG
+qPu
+lql
+lql
+lql
+qPu
+lql
+lql
+bOF
+bOF
+lql
+lql
+qPu
+lql
+lql
+lql
+qPu
+lql
+gxG
 onC
 "}
 (139,1,2) = {"
@@ -80938,19 +80735,19 @@ ncp
 ncp
 ncp
 kNh
-bcn
-tuB
-bOD
+rMf
+fWD
+rEP
 fKt
 fKt
-aAm
-bOD
+gPE
+rEP
 fKt
 fKt
-aAm
-lND
-hWW
-xiE
+gPE
+nSR
+mLS
+yeK
 ncp
 ncp
 ncp
@@ -80968,27 +80765,27 @@ ncp
 ncp
 ncp
 ncp
-cGl
-cGl
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-cGl
-jac
-jac
-jac
-jac
-riV
-jac
-jac
-jac
-jac
-cGl
+bOF
+bOF
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+bOF
+lql
+lql
+lql
+lql
+qII
+lql
+lql
+lql
+lql
+bOF
 onC
 "}
 (140,1,2) = {"
@@ -81091,18 +80888,18 @@ ncp
 ncp
 kNh
 dhV
-wfa
-bOD
-kfZ
+diq
+rEP
+lji
 fKt
-aAm
-bOD
+gPE
+rEP
 fKt
-kfZ
-aAm
-wfa
+lji
+gPE
+diq
 aJG
-xiE
+yeK
 ncp
 ncp
 ncp
@@ -81120,27 +80917,27 @@ ncp
 ncp
 ncp
 ncp
-cGl
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-cGl
-cGl
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-cGl
+bOF
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+bOF
+bOF
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+bOF
 onC
 "}
 (141,1,2) = {"
@@ -81243,18 +81040,18 @@ ncp
 ncp
 kNh
 dhV
-wfa
+diq
+rEP
+fKt
+fKt
+gPE
 bOD
 fKt
 fKt
-aAm
 gPE
-fKt
-fKt
-aAm
-wfa
+diq
 aJG
-jyY
+nKw
 ncp
 ncp
 ncp
@@ -81271,28 +81068,28 @@ ncp
 ncp
 ncp
 ncp
-cGl
-cGl
-jac
-jac
-eLS
-mvQ
-spt
-jac
-jac
-lmJ
-cGl
-lmJ
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-lmJ
-cGl
+bOF
+bOF
+lql
+lql
+fPj
+umT
+coX
+lql
+lql
+qPu
+bOF
+qPu
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+qPu
+bOF
 onC
 "}
 (142,1,2) = {"
@@ -81395,18 +81192,18 @@ ncp
 ncp
 kNh
 jnW
-yeK
-bOD
+sFT
+rEP
 fKt
 fKt
-aAm
-bOD
+gPE
+rEP
 fKt
 fKt
-aAm
-pmP
-xbk
-jyY
+gPE
+vmz
+qTp
+nKw
 ncp
 ncp
 ncp
@@ -81423,28 +81220,28 @@ ncp
 ncp
 ncp
 ncp
-cGl
-lmJ
-jac
-jac
-eLS
-jac
-spt
-jac
-jac
-jac
-cGl
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-cGl
+bOF
+qPu
+lql
+lql
+fPj
+lql
+coX
+lql
+lql
+lql
+bOF
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+bOF
 onC
 "}
 (143,1,2) = {"
@@ -81547,18 +81344,18 @@ ncp
 ncp
 kNh
 bYy
-bOD
-bOD
+rEP
+rEP
 fKt
 fKt
-aAm
-bOD
+gPE
+rEP
 fKt
 fKt
-aAm
-bOD
-oDj
-jyY
+gPE
+rEP
+sPy
+nKw
 ncp
 ncp
 ncp
@@ -81575,28 +81372,28 @@ ncp
 ncp
 ncp
 ncp
-cGl
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-etZ
-jac
-jac
-jac
-hjs
-jac
-mfF
-jac
-jac
-jac
-jac
-cGl
+bOF
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+nlZ
+lql
+lql
+lql
+uCG
+lql
+fWn
+lql
+lql
+lql
+lql
+bOF
 onC
 "}
 (144,1,2) = {"
@@ -81699,18 +81496,18 @@ ncp
 ncp
 kNh
 bYy
-bOD
-gPE
-fKt
-fKt
-aAm
+rEP
 bOD
 fKt
 fKt
-aAm
 gPE
+rEP
+fKt
+fKt
+gPE
+bOD
 bYy
-sHj
+wfa
 ncp
 ncp
 ncp
@@ -81727,28 +81524,28 @@ ncp
 ncp
 ncp
 ncp
-etZ
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-cGl
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-cGl
+nlZ
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+bOF
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+bOF
 onC
 "}
 (145,1,2) = {"
@@ -81850,19 +81647,19 @@ ncp
 ncp
 ncp
 kNh
-bcn
-tuB
-bOD
+rMf
+fWD
+rEP
 fKt
 fKt
 mbn
-bOD
+rEP
 fKt
 fKt
-aAm
-lND
-hWW
-sHj
+gPE
+nSR
+mLS
+wfa
 ncp
 ncp
 ncp
@@ -81879,28 +81676,28 @@ ncp
 ncp
 ncp
 ncp
-cGl
-jac
-jac
-jac
-eLS
-mvQ
-spt
-jac
-jac
-jac
-cGl
-lmJ
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-cGl
+bOF
+lql
+lql
+lql
+fPj
+umT
+coX
+lql
+lql
+lql
+bOF
+qPu
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+bOF
 onC
 "}
 (146,1,2) = {"
@@ -82003,18 +81800,18 @@ ncp
 ncp
 kNh
 dhV
-wfa
-bOD
+diq
+rEP
 fKt
 fKt
 fKt
 fKt
 fKt
 fKt
-aAm
-wfa
+gPE
+diq
 aJG
-sHj
+wfa
 ncp
 ncp
 ncp
@@ -82031,28 +81828,28 @@ ncp
 ncp
 ncp
 ncp
-cGl
-lmJ
-jac
-jac
-eLS
-jac
-spt
-jac
-jac
-lmJ
-cGl
-jac
-jac
-jac
-jac
-fCQ
-jac
-jac
-jac
-fOG
-lmJ
-cGl
+bOF
+qPu
+lql
+lql
+fPj
+lql
+coX
+lql
+lql
+qPu
+bOF
+lql
+lql
+lql
+lql
+rYs
+lql
+lql
+lql
+rNY
+qPu
+bOF
 onC
 "}
 (147,1,2) = {"
@@ -82147,7 +81944,7 @@ vIj
 vIj
 vgT
 sZF
-sOO
+rxt
 ncp
 ncp
 ncp
@@ -82155,18 +81952,18 @@ ncp
 ncp
 kNh
 dhV
-wfa
-bOD
+diq
+rEP
 fKt
-kfZ
+lji
 fKt
 fKt
-kfZ
+lji
 fKt
-aAm
-wfa
+gPE
+diq
 aJG
-sHj
+wfa
 ncp
 ncp
 ncp
@@ -82183,28 +81980,28 @@ ncp
 ncp
 ncp
 ncp
-cGl
-cGl
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-cGl
-cGl
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-cGl
+bOF
+bOF
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+bOF
+bOF
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+lql
+bOF
 onC
 "}
 (148,1,2) = {"
@@ -82307,18 +82104,18 @@ ncp
 ncp
 kNh
 jnW
-yeK
-bOD
+sFT
+rEP
 fKt
 fKt
 fKt
 fKt
 fKt
 fKt
-aAm
-pmP
-ivx
-lwL
+gPE
+vmz
+oKM
+eIA
 ncp
 ncp
 ncp
@@ -82336,27 +82133,27 @@ ncp
 ncp
 ncp
 ncp
-cGl
-cGl
-jac
-lmJ
-jac
-jac
-jac
-lmJ
-jac
-jac
-cGl
-cGl
-jac
-jac
-lmJ
-jac
-jac
-jac
-lmJ
-jac
-cGl
+bOF
+bOF
+lql
+qPu
+lql
+lql
+lql
+qPu
+lql
+lql
+bOF
+bOF
+lql
+lql
+qPu
+lql
+lql
+lql
+qPu
+lql
+bOF
 onC
 "}
 (149,1,2) = {"
@@ -82457,20 +82254,20 @@ ncp
 ncp
 ncp
 ncp
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
 ncp
 ncp
 ncp
@@ -82489,26 +82286,26 @@ ncp
 ncp
 ncp
 ncp
-cGl
-cGl
-cGl
-cGl
-cGl
-cGl
-cGl
-cGl
-cGl
-cGl
-cGl
-cGl
-cGl
-cGl
-cGl
-cGl
-cGl
-cGl
-cGl
-cGl
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
 onC
 "}
 (150,1,2) = {"
@@ -101464,13 +101261,13 @@ qhV
 qhV
 qhV
 qhV
-lwL
-wJx
-lwL
-lwL
-lwL
-lwL
-wJx
+eIA
+tbc
+eIA
+eIA
+eIA
+eIA
+tbc
 qCO
 qhV
 qhV
@@ -101610,20 +101407,20 @@ qhV
 qhV
 qhV
 qhV
-lwL
-lwL
-lwL
-lwL
-lwL
+eIA
+eIA
+eIA
+eIA
+eIA
 caP
 kNh
-cor
-bOD
-btl
-btl
-bOD
-btl
-lwL
+qqv
+rEP
+qfd
+qfd
+rEP
+qfd
+eIA
 qhV
 qhV
 aWh
@@ -101763,19 +101560,19 @@ qhV
 qhV
 qhV
 kNh
+qIc
 lJn
-xgN
 lyO
-lwL
-lwL
+eIA
+eIA
 kNh
-qkj
-bOD
-bOD
-gff
-bOD
-bOD
-lwL
+pGF
+rEP
+rEP
+dcS
+rEP
+rEP
+eIA
 qhV
 qhV
 dRE
@@ -101916,18 +101713,18 @@ qhV
 qhV
 kNh
 rff
-xgN
-xgN
-bOD
+lJn
+lJn
+rEP
 caP
 kNh
-bOD
-myK
+rEP
+bcn
 dTU
 dTU
-kAF
-bOD
-lwL
+aAm
+rEP
+eIA
 qhV
 qhV
 dRE
@@ -102067,19 +101864,19 @@ qhV
 qhV
 qhV
 kNh
-xgN
-xgN
-xgN
-bOD
+lJn
+lJn
+lJn
+rEP
 caP
 kNh
-qkj
-bOD
-bOD
-bOD
-bOD
-bOD
-wJx
+pGF
+rEP
+rEP
+rEP
+rEP
+rEP
+tbc
 qhV
 qhV
 dRE
@@ -102220,18 +102017,18 @@ qhV
 qhV
 kNh
 rff
-xgN
+lJn
 lyO
-lwL
-lwL
+eIA
+eIA
 kNh
 vRq
+lmJ
+lmJ
+lmJ
+lmJ
 eTH
-eTH
-eTH
-eTH
-dxk
-wJx
+tbc
 qhV
 qhV
 dRE
@@ -102371,19 +102168,19 @@ qhV
 qhV
 qhV
 kNh
-cor
-bOD
-bOD
-bOD
-bOD
+qqv
+rEP
+rEP
+rEP
+rEP
 pJv
-bOD
-bOD
-bOD
-bOD
-bOD
-bOD
-lwL
+rEP
+rEP
+rEP
+rEP
+rEP
+rEP
+eIA
 qhV
 qhV
 dRE
@@ -102522,20 +102319,20 @@ qhV
 qhV
 qhV
 qhV
-lwL
-lwL
+eIA
+eIA
 bmz
-lwL
+eIA
 kAU
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
 qhV
 qhV
 dRE
@@ -102675,19 +102472,19 @@ qhV
 qhV
 qhV
 kNh
-bOD
-bOD
-bOD
-bOD
-bOD
-bOD
-bOD
-bOD
-bOD
-bOD
-bOD
-bOD
-lwL
+rEP
+rEP
+rEP
+rEP
+rEP
+rEP
+rEP
+rEP
+rEP
+rEP
+rEP
+rEP
+eIA
 qhV
 qhV
 dRE
@@ -102827,19 +102624,19 @@ qhV
 qhV
 qhV
 kNh
-qkj
-bOD
-bOD
-bOD
-bOD
-bOD
-bOD
-bOD
-bOD
-bOD
-bOD
-bOD
-lwL
+pGF
+rEP
+rEP
+rEP
+rEP
+rEP
+rEP
+rEP
+rEP
+rEP
+rEP
+rEP
+eIA
 qhV
 qhV
 dRE
@@ -102981,17 +102778,17 @@ qhV
 kNh
 nwH
 dgF
+lJn
+fiw
+fiw
+fiw
+fiw
+fiw
+fiw
+lJn
+ghb
 xgN
-fiw
-fiw
-fiw
-fiw
-fiw
-fiw
-xgN
-vmR
-mZM
-lwL
+eIA
 qhV
 qhV
 dRE
@@ -103131,7 +102928,7 @@ qhV
 qhV
 qhV
 kNh
-hvi
+myK
 giI
 pzq
 caP
@@ -103140,10 +102937,10 @@ caP
 caP
 caP
 caP
-bdo
+xGZ
 giI
-lAP
-lwL
+kfZ
+eIA
 qhV
 qhV
 dRE
@@ -103283,7 +103080,7 @@ qhV
 qhV
 qhV
 kNh
-qvj
+hvi
 giI
 pzq
 caP
@@ -103292,10 +103089,10 @@ caP
 caP
 caP
 caP
-bdo
+xGZ
 giI
-lAP
-lwL
+kfZ
+eIA
 qhV
 qhV
 oEp
@@ -103328,11 +103125,11 @@ ijZ
 ijZ
 jrV
 qCO
-qCO
-qCO
-qCO
-qCO
-qCO
+kKo
+kKo
+kKo
+kKo
+kKo
 qCO
 onC
 "}
@@ -103435,7 +103232,7 @@ qhV
 qhV
 qhV
 kNh
-pGF
+uAh
 fVC
 pzq
 caP
@@ -103444,10 +103241,10 @@ caP
 caP
 caP
 caP
+xGZ
+uuU
 bdo
 eIA
-aum
-lwL
 qhV
 qhV
 qhV
@@ -103468,24 +103265,24 @@ qhV
 qhV
 qhV
 qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
 onC
 "}
 (138,1,3) = {"
@@ -103596,10 +103393,10 @@ caP
 caP
 caP
 caP
-bdo
-vmR
-mZM
-lwL
+xGZ
+ghb
+xgN
+eIA
 qhV
 qhV
 qhV
@@ -103618,26 +103415,26 @@ qhV
 qhV
 qhV
 qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
 onC
 "}
 (139,1,3) = {"
@@ -103739,7 +103536,7 @@ qhV
 qhV
 qhV
 kNh
-hvi
+myK
 giI
 pzq
 caP
@@ -103748,10 +103545,10 @@ caP
 caP
 caP
 caP
-bdo
+xGZ
 giI
-lAP
-lwL
+kfZ
+eIA
 qhV
 qhV
 qhV
@@ -103769,27 +103566,27 @@ qhV
 qhV
 qhV
 qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
 onC
 "}
 (140,1,3) = {"
@@ -103891,7 +103688,7 @@ qhV
 qhV
 qhV
 kNh
-hvi
+myK
 giI
 pzq
 caP
@@ -103900,10 +103697,10 @@ caP
 caP
 caP
 caP
-bdo
+xGZ
 giI
-lAP
-lwL
+kfZ
+eIA
 qhV
 qhV
 qhV
@@ -103921,27 +103718,27 @@ qhV
 qhV
 qhV
 qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
 onC
 "}
 (141,1,3) = {"
@@ -104043,7 +103840,7 @@ qhV
 qhV
 qhV
 kNh
-hvi
+myK
 giI
 pzq
 caP
@@ -104052,10 +103849,10 @@ caP
 caP
 caP
 caP
-bdo
+xGZ
 giI
-lAP
-lwL
+kfZ
+eIA
 qhV
 qhV
 qhV
@@ -104072,28 +103869,28 @@ qhV
 qhV
 qhV
 qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
 onC
 "}
 (142,1,3) = {"
@@ -104195,7 +103992,7 @@ qhV
 qhV
 qhV
 kNh
-pGF
+uAh
 fVC
 pzq
 caP
@@ -104204,10 +104001,10 @@ caP
 caP
 caP
 caP
+xGZ
+uuU
 bdo
 eIA
-aum
-lwL
 qhV
 qhV
 qhV
@@ -104224,28 +104021,28 @@ qhV
 qhV
 qhV
 qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
 onC
 "}
 (143,1,3) = {"
@@ -104356,10 +104153,10 @@ caP
 caP
 caP
 caP
-bdo
-vmR
-mZM
-lwL
+xGZ
+ghb
+xgN
+eIA
 qhV
 qhV
 qhV
@@ -104376,28 +104173,28 @@ qhV
 qhV
 qhV
 qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
 onC
 "}
 (144,1,3) = {"
@@ -104499,7 +104296,7 @@ qhV
 qhV
 qhV
 kNh
-qvj
+hvi
 giI
 pzq
 caP
@@ -104508,10 +104305,10 @@ caP
 caP
 caP
 caP
-bdo
+xGZ
 giI
-lAP
-lwL
+kfZ
+eIA
 qhV
 qhV
 qhV
@@ -104528,28 +104325,28 @@ qhV
 qhV
 qhV
 qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
 onC
 "}
 (145,1,3) = {"
@@ -104651,7 +104448,7 @@ qhV
 qhV
 qhV
 kNh
-hvi
+myK
 giI
 pzq
 caP
@@ -104660,10 +104457,10 @@ caP
 caP
 caP
 caP
-bdo
+xGZ
 giI
-lAP
-lwL
+kfZ
+eIA
 qhV
 qhV
 qhV
@@ -104680,28 +104477,28 @@ qhV
 qhV
 qhV
 qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
 onC
 "}
 (146,1,3) = {"
@@ -104803,19 +104600,19 @@ qhV
 qhV
 qhV
 kNh
-pGF
+uAh
 fVC
-xgN
-lql
-lql
-wkX
-wkX
-lql
-lql
-xgN
+lJn
+cGl
+cGl
+oFZ
+oFZ
+cGl
+cGl
+lJn
+uuU
+bdo
 eIA
-aum
-lwL
 qhV
 qhV
 qhV
@@ -104832,28 +104629,28 @@ qhV
 qhV
 qhV
 qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
 onC
 "}
 (147,1,3) = {"
@@ -104955,19 +104752,19 @@ qhV
 qhV
 qhV
 kNh
-qkj
-bOD
-sjF
+pGF
+rEP
+jac
 giI
 giI
-lji
-sjF
+cxf
+jac
 giI
 giI
-lji
-bOD
-bOD
-lwL
+cxf
+rEP
+rEP
+eIA
 qhV
 qhV
 qhV
@@ -104984,28 +104781,28 @@ qhV
 qhV
 qhV
 qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
 onC
 "}
 (148,1,3) = {"
@@ -105107,19 +104904,19 @@ qhV
 qhV
 qhV
 kNh
-bOD
-bOD
-pGF
-bpe
-bpe
-aum
-pGF
-bpe
-bpe
-aum
-bOD
-bOD
-lwL
+rEP
+rEP
+uAh
+sue
+sue
+bdo
+uAh
+sue
+sue
+bdo
+rEP
+rEP
+eIA
 qhV
 qhV
 qhV
@@ -105137,27 +104934,27 @@ qhV
 qhV
 qhV
 qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
 onC
 "}
 (149,1,3) = {"
@@ -105258,20 +105055,20 @@ qhV
 qhV
 qhV
 qhV
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
-lwL
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
 qhV
 qhV
 qhV
@@ -105290,26 +105087,26 @@ qhV
 qhV
 qhV
 qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
-qhV
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
+kKo
 onC
 "}
 (150,1,3) = {"
