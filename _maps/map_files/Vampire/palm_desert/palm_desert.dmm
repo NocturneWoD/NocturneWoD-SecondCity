@@ -99,6 +99,12 @@
 "adX" = (
 /turf/open/floor/iron/stairs,
 /area/vtm/interior/sewer)
+"aeg" = (
+/obj/machinery/light/prince/directional/south,
+/turf/open/floor/wood/large,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "aeC" = (
 /obj/structure/chair/wood/darkpack/red,
 /obj/machinery/light/warm/dim/directional/east,
@@ -677,12 +683,12 @@
 	},
 /area/vtm/palm_desert/interior/anarch)
 "ayn" = (
-/obj/effect/mapping_helpers/door/access/toreador,
 /obj/effect/mapping_helpers/door/lock_difficulty/six,
 /obj/effect/mapping_helpers/door/unlock,
 /obj/structure/vampdoor/wood{
 	name = "Crowned Rose"
 	},
+/obj/effect/mapping_helpers/door/access/strip,
 /turf/open/floor/wood/large,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
@@ -752,9 +758,9 @@
 /turf/open/floor/carpet/darkpack/orangesilver,
 /area/vtm/palm_desert/interior/townhall)
 "aAm" = (
-/obj/structure/chair/sofa/corp/right{
-	dir = 4;
-	color = "#CD5C5C"
+/obj/structure/chair/sofa/corp/left{
+	color = "#CD5C5C";
+	dir = 8
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/westfield_mall/interior/camarilla{
@@ -852,6 +858,10 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/palm_desert/outside/residential)
+"aDs" = (
+/obj/structure/table/countertop/black,
+/turf/open/floor/carpet/darkpack/bluegold,
+/area/vtm/interior/tzimisce_manor)
 "aDV" = (
 /obj/structure/roadsign/parking,
 /turf/open/floor/plating/sidewalk/poor,
@@ -1389,6 +1399,13 @@
 /obj/machinery/light/directional/north,
 /turf/open/floor/city/circled/large,
 /area/vtm/palm_desert/interior/fitness)
+"aTY" = (
+/obj/effect/turf_decal/bordur{
+	dir = 5
+	},
+/obj/structure/lamppost/one,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/palm_desert/outside/industrial)
 "aUc" = (
 /obj/structure/table/countertop/fastfood,
 /obj/underplate{
@@ -1471,15 +1488,6 @@
 	icon_state = "stone8"
 	},
 /area/vtm/palm_desert/interior/anarch)
-"aXn" = (
-/obj/structure/chair/sofa/corp/left{
-	color = "#CD5C5C";
-	dir = 8
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "aXF" = (
 /obj/effect/turf_decal/siding/white,
 /obj/structure/vampdoor/wood,
@@ -1694,9 +1702,6 @@
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior)
 "bdo" = (
-/obj/structure/railing{
-	dir = 1
-	},
 /turf/open/floor/glass/reinforced,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
@@ -1906,15 +1911,6 @@
 /obj/structure/stairs/west,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior)
-"blA" = (
-/obj/structure/chair/sofa/corp/right{
-	color = "#CD5C5C";
-	dir = 1
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "blM" = (
 /obj/structure/platform/lowwall/brick_old/window,
 /turf/open/floor/wood/smooth/old,
@@ -1946,9 +1942,9 @@
 /obj/structure/vampdoor/wood{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/door/access/primogen_toreador,
 /obj/effect/mapping_helpers/door/lock_difficulty/eight,
 /obj/effect/mapping_helpers/door/lock,
+/obj/effect/mapping_helpers/door/access/strip,
 /turf/open/floor/glass/reinforced,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
@@ -2283,12 +2279,6 @@
 /obj/machinery/light/prince/directional/west,
 /turf/open/floor/city/plating_stone,
 /area/vtm/palm_desert/interior/millennium)
-"bAz" = (
-/obj/machinery/light/prince/directional/south,
-/turf/open/floor/wood/large,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "bAF" = (
 /obj/machinery/light/small/directional/east,
 /obj/structure/chair/sofa/corp/left{
@@ -2392,16 +2382,6 @@
 /obj/structure/filingcabinet/chestdrawer,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/motel)
-"bEq" = (
-/obj/structure/chair/sofa/corp/corner{
-	dir = 8;
-	color = "#CD5C5C"
-	},
-/obj/machinery/light/prince/directional/south,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "bEz" = (
 /turf/open/floor/carpet/darkpack/blackgold,
 /area/vtm/interior)
@@ -2487,14 +2467,6 @@
 /obj/machinery/light/small/directional/west,
 /turf/open/floor/plating/canal,
 /area/vtm/interior/sewer)
-"bHE" = (
-/obj/machinery/light/prince/directional/north,
-/obj/structure/hedge,
-/obj/structure/flora/bush/flowers_yw/style_random,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "bHX" = (
 /obj/effect/turf_decal/stock{
 	dir = 8;
@@ -2509,12 +2481,6 @@
 /obj/machinery/shower/directional/south,
 /turf/open/floor/plating/canal,
 /area/vtm/palm_desert/interior/motel)
-"bIl" = (
-/obj/structure/table/countertop,
-/turf/open/floor/wood/large,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "bIM" = (
 /obj/effect/decal/wallpaper/papers/six,
 /turf/closed/wall/vampwall/bar,
@@ -2568,16 +2534,10 @@
 	},
 /turf/open/genturf,
 /area/vtm/planetgeneration/desert)
-"bKN" = (
-/obj/structure/chair/sofa/corp{
-	color = "#CD5C5C";
-	dir = 8
-	},
-/obj/machinery/light/prince/directional/east,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
+"bKq" = (
+/obj/structure/chair/wood/darkpack,
+/turf/open/floor/plating/stone,
+/area/vtm/interior/caves)
 "bKT" = (
 /obj/structure/railing,
 /obj/structure/railing{
@@ -2654,13 +2614,9 @@
 /turf/open/floor/city/toilet,
 /area/vtm/interior/ghetto)
 "bOD" = (
-/obj/structure/chair/sofa/corp{
-	dir = 1
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
+/obj/structure/chair/greyscale,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "bOF" = (
 /turf/open/floor/light/colour_cycle/dancefloor_a,
 /area/vtm/westfield_mall/interior/camarilla{
@@ -2769,6 +2725,10 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/industrial)
+"bTq" = (
+/obj/effect/landmark/start/darkpack/voivode/bogatyr,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "bTD" = (
 /obj/structure/chair/comfy/darkpack/dark{
 	dir = 4
@@ -2968,6 +2928,17 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/motel)
+"caH" = (
+/obj/structure/vampdoor/wood{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/door/access/toreador,
+/obj/effect/mapping_helpers/door/lock_difficulty/six,
+/obj/effect/mapping_helpers/door/lock,
+/turf/open/floor/wood/large,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "caJ" = (
 /obj/machinery/conveyor{
 	dir = 4;
@@ -2985,10 +2956,9 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/motel)
 "caP" = (
-/turf/open/openspace,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
+/obj/structure/bonfire/prelit/alt,
+/turf/open/floor/plating/stone,
+/area/vtm/interior/caves)
 "cbX" = (
 /obj/effect/decal/cleanable/litter,
 /turf/open/floor/plating/asphalt,
@@ -3036,14 +3006,6 @@
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/palm_desert/interior/anarch)
-"cdU" = (
-/obj/structure/chair/sofa/corp/right{
-	dir = 8
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "cej" = (
 /turf/open/floor/wood/ornate,
 /area/vtm/palm_desert/interior/giovanni/mansion)
@@ -3529,14 +3491,6 @@
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/library)
-"cvs" = (
-/obj/structure/chair/wood/darkpack/red{
-	dir = 4
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "cvu" = (
 /obj/effect/decal/wallpaper/paper/darkred,
 /turf/closed/wall/vampwall/redbrick,
@@ -3579,12 +3533,11 @@
 /turf/open/floor/city/circled/large,
 /area/vtm/palm_desert/interior/clinic)
 "cxf" = (
-/obj/structure/vampdoor/wood,
-/obj/effect/mapping_helpers/door/access/pentex,
-/obj/effect/mapping_helpers/door/lock_difficulty/ten,
-/obj/effect/mapping_helpers/door/lock,
-/turf/open/floor/plating/stone,
-/area/vtm/interior/caves)
+/obj/machinery/light/prince/directional/south,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "cxg" = (
 /obj/machinery/light/small/blacklight/directional/west,
 /turf/open/floor/city/industrial/large,
@@ -3740,12 +3693,6 @@
 	},
 /turf/open/floor/iron/stairs,
 /area/vtm/palm_desert/interior/farm)
-"cAs" = (
-/obj/machinery/light/prince/directional/south,
-/turf/open/floor/city/toilet,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "cAL" = (
 /turf/closed/wall/vampwall/redbrick,
 /area/vtm/palm_desert/interior/giovanni/mansion)
@@ -3863,15 +3810,8 @@
 /turf/open/floor/wood/herring,
 /area/vtm/palm_desert/interior/townhall)
 "cGl" = (
-/obj/machinery/light/prince/directional/south,
-/obj/machinery/atm{
-	dir = 8;
-	pixel_x = 10
-	},
-/turf/open/floor/wood/large,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "cGr" = (
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/salon)
@@ -4018,10 +3958,6 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/industrial)
-"cLf" = (
-/obj/machinery/light/directional/north,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
 "cLn" = (
 /obj/effect/turf_decal/trimline/blue/line{
 	dir = 8
@@ -4596,11 +4532,25 @@
 	},
 /turf/open/misc/grass/nosmooth,
 /area/vtm/palm_desert/outside/office)
+"dcm" = (
+/obj/structure/table/no_smooth/modular_desk/left{
+	dir = 8
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "dcw" = (
 /turf/open/floor/iron/stairs{
 	dir = 8
 	},
 /area/vtm/interior/church)
+"dcE" = (
+/obj/machinery/light/directional/north,
+/obj/structure/hedge,
+/obj/structure/flora/bush/flowers_yw/style_random,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "dcF" = (
 /obj/effect/decal/wallpaper/light,
 /turf/closed/wall/vampwall/city,
@@ -4727,15 +4677,14 @@
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/outside/residential)
 "dhV" = (
-/obj/structure/chair/sofa/corp{
-	color = "#CD5C5C"
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
+/obj/structure/hedge,
+/obj/machinery/light/prince/directional/south,
+/turf/open/floor/wood/large,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
 	})
 "diq" = (
-/obj/structure/table/wood/bar,
+/obj/fake_platform/dred/double,
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
@@ -4764,10 +4713,6 @@
 /obj/effect/mapping_helpers/door/lock_difficulty/five,
 /turf/open/floor/city/gummaguts,
 /area/vtm/palm_desert/interior/hotel)
-"djn" = (
-/obj/effect/decal/cleanable/blood/gibs/bubblegum,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
 "djp" = (
 /obj/structure/platform/lowwall/junk/window,
 /obj/effect/decal/wallpaper/red/low,
@@ -4959,21 +4904,6 @@
 /obj/structure/closet/crate/bin,
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/interior/strip_mall)
-"drp" = (
-/obj/structure/hedge,
-/obj/structure/flora/bush/flowers_yw/style_random,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
-"drJ" = (
-/obj/structure/table/no_smooth/modular_desk/left{
-	dir = 4
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "drP" = (
 /obj/structure/lamppost/sidewalk,
 /turf/open/floor/plating/sidewalk/rich,
@@ -5093,10 +5023,6 @@
 "dvu" = (
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/farm)
-"dvy" = (
-/obj/effect/decal/cleanable/blood/gibs/bubblegum,
-/turf/open/floor/plating/stone,
-/area/vtm/interior/caves)
 "dvA" = (
 /obj/structure/table/no_smooth/modular_desk/left,
 /obj/item/paper_bin{
@@ -5581,17 +5507,6 @@
 /obj/item/pen/charcoal,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/caves)
-"dKa" = (
-/obj/structure/vampdoor/wood{
-	dir = 4
-	},
-/obj/effect/mapping_helpers/door/access/toreador,
-/obj/effect/mapping_helpers/door/lock_difficulty/six,
-/obj/effect/mapping_helpers/door/lock,
-/turf/open/floor/wood/large,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "dKd" = (
 /obj/effect/decal/cleanable/blood/old,
 /obj/item/food/meat/slab,
@@ -5726,6 +5641,14 @@
 	},
 /turf/open/water/vamp_sewer/border,
 /area/vtm/interior/sewer)
+"dPa" = (
+/obj/structure/fake_stairs/wood/directional/north{
+	color = "#CD5C5C"
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "dPe" = (
 /obj/structure/sign/painting/library{
 	pixel_y = 32
@@ -5907,11 +5830,6 @@
 	},
 /turf/open/floor/carpet/darkpack/old,
 /area/vtm/palm_desert/interior/fitness)
-"dSR" = (
-/obj/machinery/light/directional/north,
-/obj/structure/chair/greyscale,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "dSV" = (
 /obj/structure/chair/sofa/city_bench/wood{
 	dir = 4;
@@ -5930,6 +5848,13 @@
 	color = "#ffe1b5"
 	},
 /area/vtm/interior/church)
+"dTv" = (
+/obj/effect/turf_decal/bordur{
+	dir = 6
+	},
+/obj/structure/lamppost/one,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/palm_desert/outside/industrial)
 "dTU" = (
 /obj/structure/table/no_smooth/modular_desk{
 	dir = 8
@@ -6101,6 +6026,16 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/city/plating,
 /area/vtm/palm_desert/interior/fitness)
+"dZr" = (
+/obj/structure/chair/sofa/corp{
+	color = "#CD5C5C";
+	dir = 4
+	},
+/obj/machinery/light/prince/directional/west,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "dZR" = (
 /obj/structure/railing{
 	color = "#555555";
@@ -6943,20 +6878,6 @@
 	color = "#ffe1b5"
 	},
 /area/vtm/interior/church)
-"eCh" = (
-/obj/structure/vampdoor/woodglass,
-/obj/effect/mapping_helpers/door/access/old_clan_tzimisce,
-/obj/effect/mapping_helpers/door/lock,
-/obj/effect/mapping_helpers/door/lock_difficulty/seven,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
-"eCk" = (
-/obj/effect/turf_decal/bordur{
-	dir = 5
-	},
-/obj/structure/lamppost/one,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/palm_desert/outside/industrial)
 "eDc" = (
 /obj/structure/platform/lowwall/rich/window,
 /turf/open/floor/city/gummaguts,
@@ -7094,11 +7015,7 @@
 /turf/open/floor/plating/asphalt,
 /area/vtm/palm_desert/outside/residential)
 "eIA" = (
-/obj/structure/sign/painting/library{
-	pixel_y = 32
-	},
-/obj/structure/chair/sofa/corp,
-/turf/open/floor/carpet/darkpack/redsilver,
+/turf/closed/wall/vampwall/city,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
 	})
@@ -7246,14 +7163,6 @@
 	},
 /turf/open/floor/carpet/darkpack/bluesilver,
 /area/vtm/palm_desert/interior/clinic)
-"eOn" = (
-/obj/structure/chair/sofa/corp/corner{
-	color = "#CD5C5C"
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "eOJ" = (
 /obj/machinery/light/small/directional/east,
 /turf/open/floor/plating/canal,
@@ -7433,12 +7342,14 @@
 /turf/closed/wall/vampwall/brick_old,
 /area/vtm/palm_desert/interior/strip_mall)
 "eTH" = (
-/obj/structure/vampdoor/woodglass,
-/obj/effect/mapping_helpers/door/access/old_clan_tzimisce,
-/obj/effect/mapping_helpers/door/lock,
-/obj/effect/mapping_helpers/door/lock_difficulty/seven,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
+/obj/machinery/jukebox/no_access{
+	density = 0;
+	pixel_y = 19
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "eTL" = (
 /obj/effect/landmark/navigate_destination,
 /turf/open/floor/city/plating_stone,
@@ -7447,12 +7358,6 @@
 /obj/machinery/light/directional/west,
 /turf/open/floor/carpet/darkpack/old,
 /area/vtm/palm_desert/interior/fitness)
-"eUj" = (
-/obj/structure/sign/city/strip_club,
-/turf/closed/wall/vampwall/city,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "eUp" = (
 /obj/structure/chair/sofa/city_bench/wood/left{
 	dir = 4;
@@ -7473,10 +7378,6 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/anarch)
-"eVb" = (
-/obj/effect/decal/cleanable/blood/gibs/limb,
-/turf/open/floor/plating/stone,
-/area/vtm/interior/caves)
 "eVd" = (
 /obj/structure/fluff/tv{
 	pixel_y = 13;
@@ -7863,10 +7764,10 @@
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/outside/residential)
 "fiw" = (
-/obj/structure/chair/sofa/corp/left{
+/obj/structure/railing{
 	dir = 4
 	},
-/turf/open/floor/carpet/darkpack/redsilver,
+/turf/open/floor/glass/reinforced,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
 	})
@@ -8368,12 +8269,6 @@
 /obj/structure/fermenting_barrel,
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/interior/giovanni/mansion)
-"fvD" = (
-/obj/structure/chair/office/light{
-	dir = 1
-	},
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "fvI" = (
 /turf/open/floor/city/industrial,
 /area/vtm/palm_desert/interior/supply)
@@ -8786,9 +8681,9 @@
 /area/vtm/palm_desert/interior/strip_mall_arcade)
 "fKq" = (
 /obj/structure/vampdoor/wood,
-/obj/effect/mapping_helpers/door/access/toreador,
 /obj/effect/mapping_helpers/door/lock_difficulty/eight,
 /obj/effect/mapping_helpers/door/lock,
+/obj/effect/mapping_helpers/door/access/strip,
 /turf/open/floor/wood/large,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
@@ -8814,6 +8709,10 @@
 	},
 /turf/open/floor/city/plating,
 /area/vtm/palm_desert/interior/salon)
+"fLJ" = (
+/obj/effect/decal/cleanable/blood/gibs/xeno,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "fLW" = (
 /obj/effect/turf_decal/darkpack/dirt{
 	dir = 10
@@ -8831,10 +8730,6 @@
 	},
 /turf/open/floor/city/plating,
 /area/vtm/palm_desert/interior/clinic)
-"fMs" = (
-/obj/effect/decal/wallpaper/light,
-/turf/closed/wall/vampwall/painted,
-/area/vtm/interior/tzimisce_manor)
 "fMC" = (
 /obj/structure/vampipe{
 	pixel_y = 32
@@ -9408,6 +9303,10 @@
 	color = "#bfbfbf"
 	},
 /area/vtm/interior/sewer)
+"gfD" = (
+/obj/effect/decal/cleanable/blood/gibs/body,
+/turf/open/floor/plating/stone,
+/area/vtm/interior/caves)
 "gfN" = (
 /obj/structure/table/wood,
 /obj/item/gun/ballistic/automatic/darkpack/huntrifle,
@@ -9433,13 +9332,12 @@
 	},
 /area/vtm/interior/library)
 "ghb" = (
-/obj/structure/railing{
-	dir = 4
-	},
-/turf/open/floor/glass/reinforced,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
+"ghp" = (
+/obj/structure/table/optable,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "ghE" = (
 /obj/effect/decal/rugs,
 /obj/structure/sign/fallout_shelter/round/directional/north,
@@ -9652,6 +9550,10 @@
 "gpM" = (
 /turf/closed/wall/vampwall/junk,
 /area/vtm/interior/ghetto)
+"gpP" = (
+/obj/structure/table/no_smooth/large/cards,
+/turf/open/floor/plating/stone,
+/area/vtm/interior/caves)
 "gpZ" = (
 /obj/structure/toilet{
 	pixel_y = 16
@@ -10546,6 +10448,12 @@
 	},
 /turf/open/floor/carpet/darkpack/cyan,
 /area/vtm/palm_desert/interior/clinic)
+"gPd" = (
+/obj/structure/chair/wood/darkpack{
+	dir = 1
+	},
+/turf/open/floor/plating/stone,
+/area/vtm/interior/caves)
 "gPt" = (
 /obj/structure/table/countertop/teal,
 /obj/machinery/microwave{
@@ -10554,7 +10462,7 @@
 /turf/open/floor/city/bacotell,
 /area/vtm/interior)
 "gPE" = (
-/turf/closed/wall/vampwall/city,
+/turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
 	})
@@ -10832,6 +10740,13 @@
 	},
 /turf/open/floor/city/bacotell,
 /area/vtm/palm_desert/interior/restaurant)
+"hds" = (
+/obj/structure/hedge,
+/obj/structure/flora/bush/flowers_yw/style_random,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "hdA" = (
 /obj/structure/mirror,
 /obj/effect/decal/wallpaper/low,
@@ -10919,6 +10834,13 @@
 	},
 /turf/open/floor/plating/sidewalk/rich,
 /area/vtm/palm_desert/outside/office)
+"hfb" = (
+/obj/structure/table/countertop,
+/obj/item/storage/ashtray,
+/turf/open/floor/wood/large,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "hfd" = (
 /obj/effect/turf_decal/darkpack/dirt,
 /turf/open/misc/grass/nosmooth,
@@ -10955,10 +10877,6 @@
 "hha" = (
 /turf/open/floor/carpet/darkpack/cyan,
 /area/vtm/palm_desert/interior/clinic)
-"hhc" = (
-/obj/structure/table/countertop/black,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "hhh" = (
 /obj/structure/chair/wood/darkpack/red{
 	dir = 1
@@ -11028,6 +10946,11 @@
 "hjU" = (
 /turf/open/floor/iron/stairs,
 /area/vtm/palm_desert/outside/supply)
+"hjX" = (
+/obj/machinery/light/directional/north,
+/obj/structure/chair/greyscale,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "hkj" = (
 /obj/effect/decal/cleanable/litter,
 /turf/open/floor/plating/sidewalk,
@@ -11154,14 +11077,6 @@
 	},
 /turf/open/floor/plating/granite/black,
 /area/vtm/palm_desert/interior/millennium)
-"hnY" = (
-/obj/structure/chair/sofa/corp/corner{
-	dir = 8
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "hou" = (
 /obj/structure/chair/sofa/city_bench/metal/right{
 	dir = 4
@@ -11347,9 +11262,10 @@
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/library)
 "hvi" = (
-/obj/structure/chair/sofa/corp{
-	dir = 8
+/obj/structure/sign/painting/library{
+	pixel_y = 32
 	},
+/obj/structure/chair/sofa/corp,
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
@@ -11486,6 +11402,15 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior)
+"hzC" = (
+/obj/machinery/light/prince/directional/south,
+/obj/structure/chair/stool/bar{
+	dir = 8
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "hzN" = (
 /obj/structure/closet/cabinet,
 /turf/open/floor/wood/smooth,
@@ -11835,6 +11760,12 @@
 	},
 /turf/open/floor/city/plating,
 /area/vtm/palm_desert/interior/salon)
+"hKA" = (
+/obj/effect/turf_decal/bordur{
+	dir = 4
+	},
+/turf/closed/wall/vampwall/rock,
+/area/vtm/interior/caves)
 "hKQ" = (
 /obj/structure/aquarium/prefilled{
 	pixel_x = 0;
@@ -11875,6 +11806,13 @@
 	color = "#ffe1b5"
 	},
 /area/vtm/interior/church)
+"hMl" = (
+/obj/structure/table/countertop,
+/obj/machinery/light/prince/directional/north,
+/turf/open/floor/wood/large,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "hMs" = (
 /turf/open/floor/city/plating_mono,
 /area/vtm/palm_desert/interior/clinic)
@@ -12197,6 +12135,10 @@
 	},
 /turf/open/genturf,
 /area/vtm/planetgeneration/desert)
+"hXZ" = (
+/obj/structure/werewolf_totem/spiral,
+/turf/open/floor/plating/stone,
+/area/vtm/interior/caves)
 "hYB" = (
 /turf/open/floor/city/circled,
 /area/vtm/palm_desert/interior/gas_station)
@@ -12316,6 +12258,14 @@
 	},
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/strip_mall)
+"ifR" = (
+/obj/structure/chair/sofa/corp{
+	dir = 8
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "igb" = (
 /obj/effect/decal/rugs,
 /obj/effect/decal/cleanable/dirt/dust,
@@ -13146,6 +13096,14 @@
 /obj/effect/turf_decal/darkpack/dirt/corner,
 /turf/open/genturf,
 /area/vtm/planetgeneration/desert)
+"iGk" = (
+/obj/structure/chair/sofa/corp/right{
+	dir = 8
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "iGm" = (
 /obj/structure/table/no_smooth/modular_desk{
 	dir = 8
@@ -13572,9 +13530,9 @@
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/millennium)
 "iSI" = (
-/obj/structure/chair/sofa/corp/corner{
-	dir = 1;
-	color = "#CD5C5C"
+/obj/structure/chair/sofa/corp/left{
+	color = "#CD5C5C";
+	dir = 1
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/westfield_mall/interior/camarilla{
@@ -13751,7 +13709,11 @@
 /turf/open/floor/city/toilet,
 /area/vtm/palm_desert/interior/hotel)
 "jac" = (
-/turf/closed/wall/vampwall/painted,
+/obj/structure/vampdoor/woodglass,
+/obj/effect/mapping_helpers/door/access/old_clan_tzimisce,
+/obj/effect/mapping_helpers/door/lock,
+/obj/effect/mapping_helpers/door/lock_difficulty/seven,
+/turf/open/floor/city/circled,
 /area/vtm/interior/tzimisce_manor)
 "jaD" = (
 /obj/effect/decal/cleanable/dirt,
@@ -14042,10 +14004,6 @@
 /obj/structure/table/no_smooth/wood/low,
 /turf/open/floor/carpet/darkpack/greengold,
 /area/vtm/interior/ghetto)
-"jkP" = (
-/obj/structure/platform/lowwall/brick/window,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "jkT" = (
 /obj/structure/chair/sofa/city_bench/metal/right{
 	dir = 4
@@ -14202,6 +14160,15 @@
 	},
 /turf/open/floor/city/industrial,
 /area/vtm/palm_desert/interior/supply)
+"jqk" = (
+/obj/structure/chair/sofa/corp/right{
+	color = "#CD5C5C";
+	dir = 1
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "jqu" = (
 /obj/machinery/light/small/directional/north,
 /turf/open/floor/plating/canalplating,
@@ -15167,6 +15134,12 @@
 /obj/effect/decal/cleanable/trash,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/palm_desert/outside/residential)
+"jUq" = (
+/obj/machinery/light/prince/directional/south,
+/turf/open/floor/city/toilet,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "jUx" = (
 /obj/structure/platform/lowwall/junk/window,
 /turf/open/floor/wood/smooth/old,
@@ -15197,10 +15170,6 @@
 	},
 /turf/cordon/secret,
 /area/misc/cordon)
-"jVJ" = (
-/obj/structure/werewolf_totem/spiral,
-/turf/open/floor/plating/stone,
-/area/vtm/interior/caves)
 "jVM" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash8"
@@ -15349,12 +15318,6 @@
 /obj/structure/table/countertop/red,
 /obj/structure/sink/basin/directional/west,
 /turf/open/floor/city/toilet,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
-"kba" = (
-/obj/structure/platform/lowwall/city/window,
-/turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
 	})
@@ -15920,13 +15883,6 @@
 /obj/item/kirbyplants/darkpack/random,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior)
-"kuG" = (
-/obj/structure/table/countertop,
-/obj/item/storage/ashtray,
-/turf/open/floor/wood/large,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "kvh" = (
 /obj/structure/chair/wood/darkpack{
 	dir = 4
@@ -16095,6 +16051,13 @@
 	},
 /turf/open/floor/wood/herring,
 /area/vtm/palm_desert/interior/giovanni/mansion)
+"kAh" = (
+/obj/structure/table/wood/bar,
+/obj/item/storage/ashtray,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "kAt" = (
 /obj/effect/turf_decal/bordur,
 /obj/structure/roadsign/parking,
@@ -16127,9 +16090,9 @@
 /obj/structure/vampdoor/wood{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/door/access/primogen_toreador,
 /obj/effect/mapping_helpers/door/lock_difficulty/eight,
 /obj/effect/mapping_helpers/door/lock,
+/obj/effect/mapping_helpers/door/access/strip,
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
@@ -16222,8 +16185,10 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/strip_mall)
 "kDg" = (
-/obj/structure/hedge,
-/turf/open/floor/wood/large,
+/obj/structure/pole{
+	pixel_w = -16
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
 	})
@@ -16322,7 +16287,6 @@
 /area/vtm/palm_desert/outside/supply)
 "kEJ" = (
 /obj/structure/table/countertop,
-/obj/machinery/light/prince/directional/north,
 /turf/open/floor/wood/large,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
@@ -16479,6 +16443,15 @@
 /obj/effect/landmark/npcability,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/industrial)
+"kIx" = (
+/obj/structure/chair/sofa/corp/left{
+	color = "#CD5C5C";
+	dir = 4
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "kIG" = (
 /obj/structure/chair/darkpack/red{
 	dir = 4
@@ -16629,10 +16602,7 @@
 /area/vtm/interior/library)
 "kNh" = (
 /obj/structure/platform/lowwall/brick/window,
-/obj/structure/curtain/bounty{
-	color = "#ff5145"
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
+/turf/open/floor/wood/large,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
 	})
@@ -17050,18 +17020,6 @@
 "kZi" = (
 /turf/closed/wall/vampwall/painted,
 /area/vtm/palm_desert/interior/gun_store)
-"kZm" = (
-/obj/structure/fake_stairs/wood/directional/north{
-	color = "#CD5C5C"
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
-"kZV" = (
-/obj/effect/decal/cleanable/blood/gibs/body,
-/turf/open/floor/plating/stone,
-/area/vtm/interior/caves)
 "laa" = (
 /obj/machinery/photocopier/prebuilt,
 /turf/open/floor/wood/smooth/old,
@@ -17077,10 +17035,6 @@
 /obj/effect/decal/wallpaper/paper,
 /turf/closed/wall/vampwall/brick_old,
 /area/vtm/palm_desert/interior/supply)
-"laQ" = (
-/obj/effect/decal/cleanable/blood/gibs/down,
-/turf/open/floor/plating/stone,
-/area/vtm/interior/caves)
 "lbq" = (
 /obj/structure/platform/lowwall/rich,
 /obj/structure/table/wood,
@@ -17090,6 +17044,10 @@
 	},
 /turf/open/floor/city/gummaguts,
 /area/vtm/palm_desert/interior/hotel)
+"lbz" = (
+/obj/machinery/light/directional/south,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "lcc" = (
 /obj/structure/platform/lowwall/junk/window,
 /turf/open/floor/city/plating,
@@ -17297,12 +17255,6 @@
 /obj/effect/turf_decal/loading_area/white,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/commercial)
-"lix" = (
-/obj/machinery/light/directional/north,
-/obj/structure/hedge,
-/obj/structure/flora/bush/flowers_yw/style_random,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "liH" = (
 /obj/item/flashlight/flare/candle/infinite{
 	anchored = 1;
@@ -17344,12 +17296,13 @@
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/interior/townhall)
 "lji" = (
-/obj/effect/turf_decal/bordur/corner{
-	dir = 4
+/obj/structure/chair/sofa/corp/corner{
+	dir = 1
 	},
-/obj/structure/lamppost/one,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/palm_desert/outside/industrial)
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "ljj" = (
 /obj/effect/mapping_helpers/door/lock_difficulty/six,
 /obj/effect/mapping_helpers/door/lock,
@@ -17576,7 +17529,7 @@
 /turf/open/floor/carpet/royalblack,
 /area/vtm/palm_desert/interior/giovanni/mansion)
 "lql" = (
-/turf/open/floor/city/industrial,
+/turf/open/floor/carpet/darkpack/bluegold,
 /area/vtm/interior/tzimisce_manor)
 "lqw" = (
 /obj/effect/turf_decal/siding/white{
@@ -17637,6 +17590,10 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/commercial)
+"lsO" = (
+/obj/effect/decal/cleanable/blood/gibs/bubblegum,
+/turf/open/floor/plating/stone,
+/area/vtm/interior/caves)
 "lsU" = (
 /obj/structure/railing{
 	color = "#876E4B";
@@ -17745,11 +17702,12 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior)
 "lwL" = (
-/obj/structure/platform/lowwall/brick/window,
-/turf/open/floor/wood/large,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
+/obj/structure/vampdoor/wood,
+/obj/effect/mapping_helpers/door/access/pentex,
+/obj/effect/mapping_helpers/door/lock_difficulty/ten,
+/obj/effect/mapping_helpers/door/lock,
+/turf/open/floor/plating/stone,
+/area/vtm/interior/caves)
 "lwO" = (
 /obj/effect/decal/kopatich{
 	pixel_y = 14
@@ -18234,6 +18192,9 @@
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/palm_desert/interior/clinic)
 "lJn" = (
+/obj/machinery/light/prince/directional/north,
+/obj/structure/hedge,
+/obj/structure/flora/bush/flowers_yw/style_random,
 /turf/open/floor/glass/reinforced,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
@@ -18472,14 +18433,6 @@
 	},
 /turf/open/floor/city/toilet,
 /area/vtm/interior)
-"lTw" = (
-/obj/structure/table/no_smooth/modular_desk/left{
-	dir = 8
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "lTJ" = (
 /obj/effect/turf_decal/bordur,
 /turf/open/floor/plating/sidewalk/poor,
@@ -18709,15 +18662,6 @@
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/library)
-"maO" = (
-/obj/structure/platform/lowwall/brick/window,
-/obj/structure/curtain/bounty{
-	color = "#ff5145"
-	},
-/turf/open/genturf,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "mbj" = (
 /obj/structure/chair/comfy/darkpack/dark{
 	dir = 8
@@ -18725,6 +18669,9 @@
 /turf/open/floor/wood/ornate,
 /area/vtm/palm_desert/interior/giovanni/mansion)
 "mbn" = (
+/obj/structure/chair/sofa/corp{
+	color = "#CD5C5C"
+	},
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
@@ -19378,6 +19325,12 @@
 	color = "#ffe1b5"
 	},
 /area/vtm/interior/church)
+"mvW" = (
+/obj/fusebox,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "mwk" = (
 /obj/structure/vampstatue/angel,
 /turf/open/floor/city/saint,
@@ -19478,11 +19431,9 @@
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/commercial)
 "myK" = (
-/obj/structure/chair/sofa/corp,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
+/obj/effect/landmark/start/darkpack/voivode/zadruga,
+/turf/open/floor/carpet/darkpack/bluegold,
+/area/vtm/interior/tzimisce_manor)
 "mzx" = (
 /obj/structure/table/wood/fancy/royalblack,
 /obj/effect/turf_decal/siding/wideplating/dark{
@@ -19977,14 +19928,6 @@
 	},
 /turf/open/floor/city/circled,
 /area/vtm/palm_desert/interior/clinic)
-"mTY" = (
-/obj/structure/railing{
-	dir = 8
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "mUk" = (
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/outside/residential)
@@ -20117,9 +20060,13 @@
 /turf/open/floor/plating/rough,
 /area/vtm/palm_desert)
 "mZM" = (
-/obj/structure/bonfire/prelit/alt,
-/turf/open/floor/plating/stone,
-/area/vtm/interior/caves)
+/obj/structure/chair/wood/darkpack/red{
+	dir = 4
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "nab" = (
 /obj/structure/bed/medical/emergency,
 /obj/effect/turf_decal/siding/white{
@@ -20296,14 +20243,6 @@
 	icon_state = "stone8"
 	},
 /area/vtm/palm_desert/interior/anarch)
-"nfT" = (
-/obj/machinery/light/prince/directional/north,
-/obj/structure/hedge,
-/obj/structure/flora/bush/flowers_yw/style_random,
-/turf/open/floor/glass/reinforced,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "ngC" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/city/circled/large,
@@ -20515,8 +20454,10 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto)
 "npR" = (
-/turf/open/floor/carpet/darkpack/bluegold,
-/area/vtm/interior/tzimisce_manor)
+/turf/open/floor/wood/large,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "nqe" = (
 /obj/effect/decal/pallet,
 /obj/item/gun/ballistic/automatic/darkpack/uzi,
@@ -20938,6 +20879,12 @@
 /obj/structure/platform/lowwall/brick/window,
 /turf/closed/wall/vampwall/city,
 /area/vtm/interior)
+"nGy" = (
+/obj/structure/chair/office/light{
+	dir = 1
+	},
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "nGF" = (
 /obj/effect/decal/pallet,
 /obj/effect/spawner/random/structure/closet_empty/crate/with_loot,
@@ -21038,8 +20985,9 @@
 /turf/open/floor/city/toilet,
 /area/vtm/interior/ghetto)
 "nKw" = (
-/obj/structure/chair/stool/bar{
-	dir = 8
+/obj/structure/platform/lowwall/brick/window,
+/obj/structure/curtain/bounty{
+	color = "#ff5145"
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/westfield_mall/interior/camarilla{
@@ -21121,6 +21069,13 @@
 /obj/effect/landmark/start/darkpack/camarilla/towerwork,
 /turf/open/floor/city/plating_stone,
 /area/vtm/palm_desert/interior/millennium)
+"nMi" = (
+/obj/effect/turf_decal/bordur/corner{
+	dir = 4
+	},
+/obj/structure/lamppost/one,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/palm_desert/outside/industrial)
 "nMH" = (
 /obj/effect/turf_decal/bordur{
 	dir = 9
@@ -21231,6 +21186,10 @@
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/palm_desert/interior/anarch)
+"nPV" = (
+/obj/effect/decal/wallpaper/light,
+/turf/closed/wall/vampwall/painted,
+/area/vtm/interior/tzimisce_manor)
 "nQB" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/vampipe{
@@ -21252,12 +21211,6 @@
 /obj/machinery/light/directional/north,
 /turf/open/floor/wood/old,
 /area/vtm/palm_desert/interior/clinic)
-"nQG" = (
-/obj/fusebox,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "nQU" = (
 /obj/structure/table/no_smooth/modular_desk{
 	dir = 1
@@ -21417,13 +21370,6 @@
 /obj/machinery/computer/security/telescreen/entertainment/directional/north,
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/interior/townhall)
-"nUq" = (
-/obj/effect/turf_decal/bordur{
-	dir = 6
-	},
-/obj/structure/lamppost/one,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/palm_desert/outside/industrial)
 "nUu" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash7"
@@ -22324,12 +22270,6 @@
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/palm_desert/outside/residential)
-"ozX" = (
-/obj/machinery/light/prince/directional/south,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "oAb" = (
 /obj/structure/hedge,
 /obj/structure/flora/bush/flowers_yw/style_random,
@@ -22786,6 +22726,14 @@
 /obj/machinery/iv_drip,
 /turf/open/floor/city/toilet,
 /area/vtm/palm_desert/interior/hunter)
+"oPb" = (
+/obj/structure/chair/sofa/corp/left{
+	dir = 4
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "oPI" = (
 /obj/effect/turf_decal/floor_graffiti{
 	icon_state = "graffiti_floor2"
@@ -23000,10 +22948,6 @@
 /mob/living/basic/szlachta/fister/hostile,
 /turf/open/floor/plating/stone,
 /area/vtm/interior/sewer)
-"oXj" = (
-/obj/structure/table/countertop/black,
-/turf/open/floor/carpet/darkpack/bluegold,
-/area/vtm/interior/tzimisce_manor)
 "oXt" = (
 /obj/structure/table/wood/fancy/royalblack,
 /obj/effect/spawner/random/occult/artifact{
@@ -23177,10 +23121,6 @@
 /obj/structure/closet/cabinet,
 /turf/open/floor/carpet/darkpack/bluesilver,
 /area/vtm/interior/ghetto)
-"pca" = (
-/obj/effect/landmark/start/darkpack/voivode/voivode,
-/turf/open/floor/carpet/darkpack/bluegold,
-/area/vtm/interior/tzimisce_manor)
 "pci" = (
 /obj/effect/turf_decal/siding/wood/dark{
 	pixel_y = 4;
@@ -23218,14 +23158,13 @@
 /obj/item/storage/medkit/darkpack/brute,
 /turf/open/floor/city/plating_mono,
 /area/vtm/palm_desert/interior/clinic)
-"pcJ" = (
-/obj/structure/pole{
-	pixel_w = -16
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
+"pcL" = (
+/obj/structure/vampdoor/woodglass,
+/obj/effect/mapping_helpers/door/access/old_clan_tzimisce,
+/obj/effect/mapping_helpers/door/lock,
+/obj/effect/mapping_helpers/door/lock_difficulty/seven,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "pcU" = (
 /obj/structure/table/countertop/red,
 /obj/structure/curtain/bounty{
@@ -23279,13 +23218,6 @@
 /obj/item/vamp/keys/clinic,
 /turf/open/floor/carpet/darkpack/orangesilver,
 /area/vtm/palm_desert/interior/clinic)
-"pdJ" = (
-/obj/structure/table/wood/bar,
-/obj/item/storage/ashtray,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "peg" = (
 /obj/effect/turf_decal/bordur{
 	dir = 1
@@ -23365,10 +23297,6 @@
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/palm_desert/interior/restaurant)
-"pgo" = (
-/obj/effect/landmark/start/darkpack/voivode/bogatyr,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "pgC" = (
 /obj/item/paper_bin{
 	pixel_y = 6
@@ -23656,15 +23584,6 @@
 	},
 /turf/open/floor/grass,
 /area/vtm/graveyard)
-"ppj" = (
-/obj/structure/chair/sofa/corp/left{
-	color = "#CD5C5C";
-	dir = 1
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "ppo" = (
 /obj/structure/chair/comfy/darkpack/blue{
 	dir = 4
@@ -23939,10 +23858,6 @@
 /obj/machinery/light/small/directional/south,
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/ghetto)
-"pxE" = (
-/obj/machinery/light/directional/south,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
 "pxU" = (
 /obj/structure/toilet{
 	pixel_y = 16
@@ -23963,14 +23878,6 @@
 	dir = 4
 	},
 /area/vtm/palm_desert/outside/residential)
-"pyZ" = (
-/obj/structure/hedge,
-/obj/structure/flora/bush/flowers_yw/style_random,
-/obj/machinery/light/prince/directional/south,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "pza" = (
 /obj/effect/mapping_helpers/door/access/chantry,
 /obj/effect/mapping_helpers/door/lock,
@@ -23981,10 +23888,8 @@
 	},
 /area/vtm/interior/library)
 "pzq" = (
-/obj/structure/chair/sofa/corp/corner{
-	dir = 1
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
+/obj/structure/railing,
+/turf/open/floor/glass/reinforced,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
 	})
@@ -24237,7 +24142,9 @@
 /turf/open/floor/carpet/royalblack,
 /area/vtm/palm_desert/interior/millennium)
 "pGF" = (
-/obj/structure/chair/sofa/corp/corner,
+/obj/structure/sign/painting/library{
+	pixel_y = 32
+	},
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
@@ -24315,9 +24222,9 @@
 /area/vtm/interior)
 "pJv" = (
 /obj/structure/vampdoor/wood,
-/obj/effect/mapping_helpers/door/access/primogen_toreador,
 /obj/effect/mapping_helpers/door/lock_difficulty/ten,
 /obj/effect/mapping_helpers/door/lock,
+/obj/effect/mapping_helpers/door/access/strip,
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
@@ -24733,6 +24640,12 @@
 	},
 /turf/open/floor/city/plating_mono,
 /area/vtm/palm_desert/interior/anarch)
+"pWY" = (
+/obj/structure/table/wood/bar,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "pXx" = (
 /obj/structure/railing/corner{
 	dir = 8
@@ -25024,13 +24937,6 @@
 "qho" = (
 /turf/open/floor/city/industrial,
 /area/vtm/interior/sewer/nosferatu_town)
-"qhQ" = (
-/obj/structure/hedge,
-/obj/machinery/light/prince/directional/south,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "qhV" = (
 /turf/open/openspace,
 /area/vtm/palm_desert)
@@ -25079,9 +24985,9 @@
 /turf/open/genturf,
 /area/vtm/planetgeneration/desert)
 "qkj" = (
-/obj/structure/sign/painting/library{
-	pixel_y = 32
-	},
+/obj/machinery/light/prince/directional/north,
+/obj/structure/hedge,
+/obj/structure/flora/bush/flowers_yw/style_random,
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
@@ -25868,12 +25774,6 @@
 /obj/effect/decal/wallpaper/paper,
 /turf/closed/wall/vampwall/old,
 /area/vtm/palm_desert/interior/motel)
-"qES" = (
-/obj/structure/chair/wood/darkpack{
-	dir = 1
-	},
-/turf/open/floor/plating/stone,
-/area/vtm/interior/caves)
 "qEY" = (
 /obj/effect/landmark/navigate_destination,
 /turf/open/floor/wood/smooth/old,
@@ -26716,16 +26616,6 @@
 /obj/effect/decal/cleanable/wrapping,
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/palm_desert/interior/restaurant)
-"rey" = (
-/obj/structure/chair/sofa/corp{
-	color = "#CD5C5C";
-	dir = 4
-	},
-/obj/machinery/light/prince/directional/west,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "reA" = (
 /obj/effect/decal/cleanable/blood/old,
 /turf/open/floor/carpet/neon/simple/blue,
@@ -27007,15 +26897,6 @@
 /obj/effect/decal/cleanable/litter,
 /turf/open/floor/city/bacotell,
 /area/vtm/palm_desert/interior/restaurant)
-"roi" = (
-/obj/structure/chair/sofa/corp/left{
-	color = "#CD5C5C";
-	dir = 4
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "roy" = (
 /obj/structure/chair/wood/darkpack/red{
 	dir = 1
@@ -27342,6 +27223,14 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/palm_desert/outside/residential)
+"rza" = (
+/obj/structure/chair/sofa/corp/corner{
+	color = "#CD5C5C"
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "rzh" = (
 /obj/effect/turf_decal/trimline/white/warning{
 	dir = 9
@@ -27490,7 +27379,9 @@
 /turf/open/floor/city/toilet,
 /area/vtm/palm_desert/interior/millennium)
 "rEP" = (
-/obj/fake_platform/dred/double,
+/obj/structure/chair/stool/bar{
+	dir = 8
+	},
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
@@ -27570,6 +27461,10 @@
 	color = "#ffe1b5"
 	},
 /area/vtm/interior/church)
+"rHg" = (
+/obj/effect/decal/cleanable/blood/gibs/torso,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "rHw" = (
 /obj/structure/chair/sofa/booth_seat/right{
 	dir = 4
@@ -27651,15 +27546,6 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto)
-"rKo" = (
-/obj/structure/chair/wood/darkpack/red{
-	dir = 1
-	},
-/obj/effect/landmark/start/darkpack/primogen/toreador,
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "rKq" = (
 /turf/open/floor/plating/rough,
 /area/vtm/interior/caves)
@@ -27700,6 +27586,10 @@
 /obj/effect/decal/cleanable/litter,
 /turf/open/floor/carpet/darkpack/greengold,
 /area/vtm/interior/ghetto)
+"rMs" = (
+/obj/effect/decal/cleanable/blood/gibs/body,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "rMw" = (
 /obj/structure/table/countertop/beige,
 /obj/structure/sink/basin/directional/west,
@@ -28032,6 +27922,10 @@
 /obj/machinery/light/directional/north,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/police)
+"sbe" = (
+/obj/effect/decal/cleanable/blood/gibs/limb,
+/turf/open/floor/plating/stone,
+/area/vtm/interior/caves)
 "sbp" = (
 /obj/structure/vampipe{
 	pixel_y = 32
@@ -28330,6 +28224,16 @@
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/palm_desert/interior/anarch)
+"skz" = (
+/obj/structure/chair/sofa/corp{
+	color = "#CD5C5C";
+	dir = 8
+	},
+/obj/machinery/light/prince/directional/east,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "skA" = (
 /obj/structure/rack/tall/wood_shelf,
 /turf/open/floor/wood/smooth/old,
@@ -28541,10 +28445,6 @@
 /obj/item/food/cheese/wheel,
 /turf/open/floor/city/bacotell,
 /area/vtm/palm_desert/interior/giovanni/mansion)
-"ssG" = (
-/obj/structure/lamppost/one,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/palm_desert/outside/industrial)
 "ssZ" = (
 /obj/structure/closet/cabinet,
 /obj/item/storage/box/syringes,
@@ -28565,11 +28465,7 @@
 /turf/open/floor/city/circled,
 /area/vtm/palm_desert/interior/fitness)
 "sue" = (
-/obj/machinery/jukebox/no_access{
-	density = 0;
-	pixel_y = 19
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
+/turf/open/openspace,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
 	})
@@ -28674,6 +28570,15 @@
 /obj/machinery/light/small/red/directional/south,
 /turf/open/floor/plating/rough,
 /area/vtm/palm_desert/interior/anarch)
+"sxN" = (
+/obj/structure/chair/sofa/corp/corner{
+	dir = 1;
+	color = "#CD5C5C"
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "sxR" = (
 /obj/structure/chair/wood/darkpack{
 	dir = 1
@@ -28872,9 +28777,13 @@
 	name = "The Crowned Rose"
 	})
 "sGd" = (
-/obj/structure/chair/greyscale,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
+/obj/structure/chair/sofa/corp{
+	dir = 1
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "sGj" = (
 /obj/structure/stone_tile/surrounding_tile{
 	dir = 8
@@ -28912,7 +28821,7 @@
 /turf/open/floor/carpet/darkpack/old,
 /area/vtm/palm_desert/interior/anarch)
 "sGM" = (
-/obj/structure/chair/sofa/corp/right,
+/obj/structure/platform/lowwall/city/window,
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
@@ -28988,10 +28897,6 @@
 	},
 /turf/open/floor/wood/smooth,
 /area/vtm/palm_desert/interior/townhall)
-"sKD" = (
-/obj/structure/chair/wood/darkpack,
-/turf/open/floor/plating/stone,
-/area/vtm/interior/caves)
 "sKQ" = (
 /obj/structure/closet/crate/dumpster{
 	pixel_y = 13;
@@ -29029,6 +28934,10 @@
 	},
 /turf/open/misc/grass/nosmooth,
 /area/vtm/palm_desert/outside/residential)
+"sLD" = (
+/obj/structure/table/countertop/black,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "sLS" = (
 /obj/effect/decal/cleanable/litter,
 /turf/open/floor/wood/smooth/old,
@@ -29354,6 +29263,12 @@
 	color = "#ffe1b5"
 	},
 /area/vtm/interior/church)
+"sZv" = (
+/obj/structure/chair/sofa/corp/right,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "sZF" = (
 /obj/effect/turf_decal/bordur/corner{
 	dir = 1
@@ -29397,8 +29312,7 @@
 /turf/open/floor/city/plating_mono,
 /area/vtm/interior/police)
 "tbc" = (
-/obj/structure/table/optable,
-/turf/open/floor/city/circled,
+/turf/closed/wall/vampwall/painted,
 /area/vtm/interior/tzimisce_manor)
 "tbe" = (
 /obj/structure/chair/comfy/darkpack/red,
@@ -29460,6 +29374,14 @@
 /obj/effect/decal/wallpaper/paper/green,
 /turf/closed/wall/vampwall/brick,
 /area/vtm/interior)
+"tdD" = (
+/obj/structure/table/no_smooth/modular_desk/left{
+	dir = 4
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "tdP" = (
 /obj/structure/lamppost/sidewalk,
 /turf/open/floor/plating/sidewalk/poor,
@@ -29657,6 +29579,10 @@
 	},
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/police/court)
+"tiO" = (
+/obj/machinery/light/directional/north,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "tiP" = (
 /obj/structure/stone_tile/surrounding_tile{
 	dir = 8
@@ -30012,14 +29938,6 @@
 /obj/effect/mapping_helpers/door/lock_difficulty/eight,
 /turf/open/floor/city/factory,
 /area/vtm/palm_desert/interior/clinic)
-"txk" = (
-/obj/structure/chair/sofa/corp/left{
-	dir = 1
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "txm" = (
 /obj/structure/table/reinforced,
 /obj/item/surgery_tray/full,
@@ -30046,6 +29964,11 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/anarch)
+"tyh" = (
+/obj/structure/hedge,
+/obj/structure/flora/bush/flowers_yw/style_random,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "tyk" = (
 /obj/structure/platform/lowwall/brick_old/window,
 /turf/open/floor/plating/concrete,
@@ -30298,6 +30221,14 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/police)
+"tKg" = (
+/obj/structure/hedge,
+/obj/structure/flora/bush/flowers_yw/style_random,
+/obj/machinery/light/prince/directional/south,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "tKk" = (
 /obj/structure/chair/sofa/left/maroon{
 	dir = 1
@@ -30329,13 +30260,6 @@
 /obj/effect/landmark/npcability,
 /turf/open/floor/plating/asphalt,
 /area/vtm/palm_desert/outside/residential)
-"tKO" = (
-/obj/structure/hedge,
-/obj/machinery/light/prince/directional/south,
-/turf/open/floor/wood/large,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "tKW" = (
 /obj/structure/chair/sofa/corp/right{
 	dir = 1;
@@ -30785,6 +30709,16 @@
 /obj/effect/turf_decal/siding/wood/light,
 /turf/open/floor/carpet/royalblack,
 /area/vtm/palm_desert/interior/giovanni/mansion)
+"tXD" = (
+/obj/structure/chair/sofa/corp/corner{
+	dir = 8;
+	color = "#CD5C5C"
+	},
+/obj/machinery/light/prince/directional/south,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "tXN" = (
 /obj/structure/table,
 /obj/item/newspaper,
@@ -30819,6 +30753,10 @@
 /obj/effect/decal/wallpaper/light,
 /turf/closed/wall/vampwall/painted,
 /area/vtm/palm_desert/interior/clinic)
+"tYn" = (
+/obj/effect/decal/cleanable/blood/gibs/bubblegum,
+/turf/open/floor/city/circled,
+/area/vtm/interior/tzimisce_manor)
 "tYq" = (
 /obj/effect/turf_decal/bordur{
 	dir = 4
@@ -31171,6 +31109,16 @@
 /obj/item/storage/fancy/donut_box,
 /turf/open/floor/city/plating_mono,
 /area/vtm/palm_desert/interior/anarch)
+"uiW" = (
+/obj/machinery/light/prince/directional/south,
+/obj/machinery/atm{
+	dir = 8;
+	pixel_x = 10
+	},
+/turf/open/floor/wood/large,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "ujt" = (
 /obj/structure/table,
 /obj/underplate,
@@ -31191,6 +31139,12 @@
 /obj/effect/mapping_helpers/door/lock_difficulty/six,
 /turf/open/floor/city/plating,
 /area/vtm/palm_desert/interior/salon)
+"ujK" = (
+/obj/machinery/light/prince/directional/north,
+/turf/open/floor/light/colour_cycle/dancefloor_a,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "ujU" = (
 /obj/structure/chair/wood/darkpack/red{
 	dir = 1
@@ -31395,6 +31349,12 @@
 /obj/structure/sign/warning/directional/north,
 /turf/open/floor/plating/canalplating,
 /area/vtm/palm_desert)
+"uqH" = (
+/obj/structure/hedge,
+/turf/open/floor/wood/large,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "uqJ" = (
 /obj/machinery/light/directional/east,
 /obj/structure/hedge,
@@ -31548,8 +31508,10 @@
 	},
 /area/vtm/interior/library)
 "uuU" = (
-/obj/machinery/light/prince/directional/north,
-/turf/open/floor/light/colour_cycle/dancefloor_a,
+/obj/structure/chair/sofa/corp/corner{
+	dir = 8
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
 	})
@@ -31675,6 +31637,14 @@
 	color = "#ffe1b5"
 	},
 /area/vtm/interior/library)
+"uzU" = (
+/obj/structure/railing{
+	dir = 8
+	},
+/turf/open/floor/glass/reinforced,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "uzZ" = (
 /obj/structure/vampdoor/wood{
 	dir = 4
@@ -31685,8 +31655,8 @@
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/caves)
 "uAh" = (
-/obj/structure/railing,
-/turf/open/floor/glass/reinforced,
+/obj/structure/chair/sofa/corp,
+/turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
 	})
@@ -31779,6 +31749,10 @@
 	},
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/outside/residential)
+"uDX" = (
+/obj/effect/landmark/start/darkpack/voivode/voivode,
+/turf/open/floor/carpet/darkpack/bluegold,
+/area/vtm/interior/tzimisce_manor)
 "uDZ" = (
 /obj/structure/curtain/cloth{
 	color = "#525252"
@@ -31940,10 +31914,6 @@
 	},
 /turf/open/misc/grass/nosmooth,
 /area/vtm/palm_desert/outside/office)
-"uKd" = (
-/obj/effect/decal/cleanable/blood/gibs/torso,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
 "uKe" = (
 /obj/structure/chair/sofa/corp/left{
 	dir = 1;
@@ -32202,6 +32172,10 @@
 	},
 /turf/open/floor/city/plating,
 /area/vtm/palm_desert/interior/giovanni)
+"uWL" = (
+/obj/structure/platform/lowwall/brick/window,
+/turf/open/floor/city/industrial,
+/area/vtm/interior/tzimisce_manor)
 "uXh" = (
 /obj/effect/landmark/navigate_destination,
 /turf/open/floor/city/gummaguts,
@@ -32871,6 +32845,14 @@
 "vub" = (
 /turf/open/floor/carpet/darkpack/bluesilver,
 /area/vtm/interior)
+"vuf" = (
+/obj/structure/railing{
+	dir = 8
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "vul" = (
 /obj/structure/closet/crate/coffin,
 /obj/item/vampirebook/noddist,
@@ -32917,6 +32899,15 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/commercial)
+"vuV" = (
+/obj/structure/chair/wood/darkpack/red{
+	dir = 1
+	},
+/obj/effect/landmark/start/darkpack/primogen/toreador,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "vvf" = (
 /obj/structure/bookcase/random/kindred,
 /obj/structure/sign/painting/library{
@@ -33388,6 +33379,10 @@
 	name = "dark pit"
 	},
 /area/vtm/palm_desert/interior/clinic)
+"vMN" = (
+/obj/structure/lamppost/one,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/palm_desert/outside/industrial)
 "vMO" = (
 /obj/effect/turf_decal/trimline/yellow/warning{
 	dir = 6
@@ -33631,6 +33626,12 @@
 /obj/effect/decal/wallpaper/papers/six,
 /turf/closed/wall/vampwall/bar,
 /area/vtm/palm_desert/interior/anarch)
+"vUl" = (
+/obj/structure/sign/city/strip_club,
+/turf/closed/wall/vampwall/city,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "vUs" = (
 /obj/effect/decal/wallpaper/stone/low{
 	pixel_y = 24
@@ -33665,6 +33666,15 @@
 /obj/machinery/light/small/directional/east,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/shop)
+"vVz" = (
+/obj/structure/chair/sofa/corp/right{
+	dir = 4;
+	color = "#CD5C5C"
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "vVG" = (
 /obj/structure/fluff/tv{
 	pixel_y = 13
@@ -34288,15 +34298,6 @@
 /obj/effect/turf_decal/darkpack/dirt,
 /turf/open/misc/grass/nosmooth,
 /area/vtm/interior/church)
-"wrs" = (
-/obj/machinery/light/prince/directional/south,
-/obj/structure/chair/stool/bar{
-	dir = 8
-	},
-/turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "wrt" = (
 /obj/structure/platform/lowwall/painted/window,
 /obj/effect/decal/wallpaper/light/low,
@@ -34553,6 +34554,10 @@
 /obj/machinery/vending/snack/blue,
 /turf/open/floor/wood/old,
 /area/vtm/palm_desert/interior/fitness)
+"wBe" = (
+/obj/effect/decal/cleanable/blood/gibs/down,
+/turf/open/floor/plating/stone,
+/area/vtm/interior/caves)
 "wBl" = (
 /obj/structure/table/reinforced,
 /obj/item/wirecutters/pliers,
@@ -34890,14 +34895,6 @@
 /obj/machinery/light/directional/north,
 /turf/open/floor/carpet/darkpack/cyan,
 /area/vtm/palm_desert/interior/clinic)
-"wNt" = (
-/obj/structure/railing{
-	dir = 8
-	},
-/turf/open/floor/glass/reinforced,
-/area/vtm/westfield_mall/interior/camarilla{
-	name = "The Crowned Rose"
-	})
 "wNG" = (
 /obj/structure/mop_bucket/janitorialcart,
 /obj/item/reagent_containers/cup/bucket,
@@ -35165,6 +35162,13 @@
 	dir = 1
 	},
 /area/vtm/palm_desert/interior/supply)
+"wUc" = (
+/obj/structure/hedge,
+/obj/machinery/light/prince/directional/south,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "wUl" = (
 /obj/machinery/vending/cola,
 /turf/open/floor/wood/smooth/old,
@@ -35360,12 +35364,12 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/library)
 "xal" = (
-/obj/effect/mapping_helpers/door/access/toreador,
 /obj/structure/vampdoor/wood{
 	name = "Crowned Rose"
 	},
 /obj/effect/mapping_helpers/door/lock_difficulty/six,
 /obj/effect/mapping_helpers/door/unlock,
+/obj/effect/mapping_helpers/door/access/strip,
 /turf/open/floor/wood/large,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
@@ -35471,12 +35475,6 @@
 /obj/item/ritual_tome/arcane,
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/library)
-"xen" = (
-/obj/effect/turf_decal/bordur{
-	dir = 4
-	},
-/turf/closed/wall/vampwall/rock,
-/area/vtm/interior/caves)
 "xep" = (
 /obj/structure/table/countertop/black,
 /obj/item/surgery_tray/full,
@@ -35570,11 +35568,10 @@
 /turf/open/floor/city/plating_stone,
 /area/vtm/palm_desert/interior/giovanni)
 "xgN" = (
-/obj/structure/chair/sofa/corp/corner{
-	dir = 8;
-	color = "#CD5C5C"
+/obj/structure/railing{
+	dir = 1
 	},
-/turf/open/floor/carpet/darkpack/redsilver,
+/turf/open/floor/glass/reinforced,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
 	})
@@ -35624,7 +35621,11 @@
 /turf/open/floor/city/bacotell,
 /area/vtm/palm_desert/interior/supply)
 "xkb" = (
-/turf/open/floor/wood/large,
+/obj/structure/chair/sofa/corp/corner{
+	dir = 8;
+	color = "#CD5C5C"
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/westfield_mall/interior/camarilla{
 	name = "The Crowned Rose"
 	})
@@ -36053,6 +36054,15 @@
 /obj/effect/mapping_helpers/door/deadbolt/east,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior)
+"xBP" = (
+/obj/structure/platform/lowwall/brick/window,
+/obj/structure/curtain/bounty{
+	color = "#ff5145"
+	},
+/turf/open/genturf,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "xBW" = (
 /obj/structure/railing{
 	dir = 1
@@ -36178,10 +36188,6 @@
 /obj/structure/table/wood/bar,
 /turf/open/floor/eighties,
 /area/vtm/palm_desert/interior/strip_mall_arcade)
-"xFK" = (
-/obj/effect/landmark/start/darkpack/voivode/zadruga,
-/turf/open/floor/carpet/darkpack/bluegold,
-/area/vtm/interior/tzimisce_manor)
 "xGe" = (
 /obj/effect/decal/wallpaper/paper/fancy/red/low,
 /obj/effect/turf_decal/siding/wood/dark,
@@ -36192,8 +36198,11 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/library)
 "xGZ" = (
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
+/obj/structure/chair/sofa/corp/corner,
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "xHE" = (
 /obj/structure/rack/wide/wood_shelf,
 /turf/open/floor/city/industrial/large,
@@ -36334,11 +36343,6 @@
 	},
 /turf/open/floor/city/plating_stone,
 /area/vtm/palm_desert/interior/giovanni)
-"xOS" = (
-/obj/structure/hedge,
-/obj/structure/flora/bush/flowers_yw/style_random,
-/turf/open/floor/city/industrial,
-/area/vtm/interior/tzimisce_manor)
 "xPD" = (
 /obj/effect/turf_decal/darkpack/dirt{
 	dir = 1
@@ -36349,10 +36353,6 @@
 /obj/structure/platform/lowwall/brick/window,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/library)
-"xPT" = (
-/obj/structure/table/no_smooth/large/cards,
-/turf/open/floor/plating/stone,
-/area/vtm/interior/caves)
 "xPZ" = (
 /obj/structure/stone_tile/block{
 	dir = 4
@@ -36493,10 +36493,6 @@
 	color = "#ffe1b5"
 	},
 /area/vtm/interior/church)
-"xUH" = (
-/obj/effect/decal/cleanable/blood/gibs/body,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
 "xUV" = (
 /obj/structure/retail/black_market{
 	pixel_y = 12;
@@ -36579,10 +36575,6 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/industrial)
-"xWA" = (
-/obj/effect/decal/cleanable/blood/gibs/xeno,
-/turf/open/floor/city/circled,
-/area/vtm/interior/tzimisce_manor)
 "xWF" = (
 /turf/open/openspace,
 /area/vtm/interior/caves)
@@ -37042,6 +37034,14 @@
 "ylw" = (
 /turf/closed/wall/vampwall/city,
 /area/vtm/interior/theatre)
+"ylI" = (
+/obj/structure/chair/sofa/corp/left{
+	dir = 1
+	},
+/turf/open/floor/carpet/darkpack/redsilver,
+/area/vtm/westfield_mall/interior/camarilla{
+	name = "The Crowned Rose"
+	})
 "ylR" = (
 /obj/structure/railing,
 /turf/open/water,
@@ -66211,22 +66211,22 @@ bcq
 bcq
 dqD
 ojz
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
 ncp
 ncp
 ncp
@@ -66363,22 +66363,22 @@ nLB
 bcq
 dqD
 ojz
-fMs
-dSR
+nPV
+hjX
+ghb
+bOD
+tyh
+bOD
+ghb
+ghb
 lql
-sGd
-xOS
-sGd
 lql
-lql
-npR
-npR
-lql
-fMs
-cLf
-xGZ
-pxE
-jac
+ghb
+nPV
+tiO
+cGl
+lbz
+tbc
 ncp
 ncp
 ncp
@@ -66515,22 +66515,22 @@ sus
 bcq
 dqD
 ojz
-jkP
-xOS
+uWL
+tyh
+ghb
+ghb
+bTq
+ghb
+bTq
+ghb
 lql
-lql
-pgo
-lql
-pgo
-lql
-npR
-xFK
-lql
-fMs
-xGZ
-xGZ
-xGZ
-jac
+myK
+ghb
+nPV
+cGl
+cGl
+cGl
+tbc
 ncp
 ncp
 ncp
@@ -66667,22 +66667,22 @@ pzQ
 bcq
 dqD
 ojz
-fMs
-dSR
+nPV
+hjX
+ghb
+bOD
+ghb
+bOD
+ghb
+ghb
 lql
-sGd
 lql
-sGd
-lql
-lql
-npR
-npR
-lql
-eTH
-xGZ
-xGZ
-xGZ
+ghb
 jac
+cGl
+cGl
+cGl
+tbc
 ncp
 ncp
 ncp
@@ -66819,22 +66819,22 @@ iDL
 bcq
 gYM
 bgg
-jac
-jac
-fMs
-lix
+tbc
+tbc
+nPV
+dcE
+ghb
+ghb
+ghb
+ghb
 lql
 lql
-lql
-lql
-npR
-npR
-lql
-fMs
-xGZ
-xGZ
-xGZ
-jac
+ghb
+nPV
+cGl
+cGl
+cGl
+tbc
 ncp
 ncp
 ncp
@@ -66973,20 +66973,20 @@ gYM
 gYM
 fqZ
 fqZ
-eCh
+pcL
+ghb
 lql
-npR
-npR
-npR
-npR
-npR
-npR
 lql
-fMs
-xGZ
-xGZ
-xGZ
-jac
+lql
+lql
+lql
+lql
+ghb
+nPV
+cGl
+cGl
+cGl
+tbc
 ncp
 ncp
 ncp
@@ -67125,25 +67125,25 @@ gYM
 gYM
 ahY
 ahY
-eCh
+pcL
+ghb
 lql
-npR
-npR
-npR
-npR
-pca
-npR
 lql
-fMs
-xGZ
-xGZ
-xGZ
-jac
-jac
-jac
-jac
-jac
-jac
+lql
+lql
+uDX
+lql
+ghb
+nPV
+cGl
+cGl
+cGl
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
 ncp
 ncp
 ncp
@@ -67275,27 +67275,27 @@ sQS
 bcq
 gYM
 bgg
-jac
-jac
-fMs
-lix
+tbc
+tbc
+nPV
+dcE
+ghb
+ghb
+ghb
+ghb
 lql
-lql
-lql
-lql
-npR
-oXj
-hhc
-fMs
-cLf
-xGZ
-pxE
-jac
-xGZ
-xGZ
-xGZ
-xUH
-jac
+aDs
+sLD
+nPV
+tiO
+cGl
+lbz
+tbc
+cGl
+cGl
+cGl
+rMs
+tbc
 ncp
 ncp
 ncp
@@ -67427,27 +67427,27 @@ pzQ
 bcq
 mjO
 bgg
-fMs
-dSR
+nPV
+hjX
+ghb
+bOD
+ghb
+bOD
+ghb
+ghb
 lql
-sGd
-lql
-sGd
-lql
-lql
-npR
-oXj
-lql
-xGZ
-xGZ
-xGZ
-xGZ
-eTH
-xGZ
-uKd
-xGZ
-xGZ
+aDs
+ghb
+cGl
+cGl
+cGl
+cGl
 jac
+cGl
+rHg
+cGl
+cGl
+tbc
 ncp
 ncp
 ncp
@@ -67579,27 +67579,27 @@ ots
 bcq
 gYM
 bgg
-jkP
-xOS
-lql
-lql
-pgo
-lql
-pgo
-lql
-xFK
-oXj
-fvD
-xGZ
-xGZ
-xGZ
-xGZ
-eTH
-xGZ
-xGZ
-xGZ
-tbc
+uWL
+tyh
+ghb
+ghb
+bTq
+ghb
+bTq
+ghb
+myK
+aDs
+nGy
+cGl
+cGl
+cGl
+cGl
 jac
+cGl
+cGl
+cGl
+ghp
+tbc
 ncp
 ncp
 ncp
@@ -67731,27 +67731,27 @@ nLB
 bcq
 gYM
 bgg
-fMs
-dSR
+nPV
+hjX
+ghb
+bOD
+tyh
+bOD
+ghb
+ghb
 lql
-sGd
-xOS
-sGd
-lql
-lql
-npR
-oXj
-lql
-xGZ
-xGZ
-xGZ
-pxE
-jac
-djn
-xGZ
-xWA
-xGZ
-jac
+aDs
+ghb
+cGl
+cGl
+cGl
+lbz
+tbc
+tYn
+cGl
+fLJ
+cGl
+tbc
 ncp
 ncp
 ncp
@@ -67883,27 +67883,27 @@ bcq
 bcq
 gYM
 hzR
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
-jac
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
+tbc
 ncp
 ncp
 ncp
@@ -76687,7 +76687,7 @@ ahY
 gcz
 ahY
 hjP
-ssG
+vMN
 gYM
 gYM
 rRM
@@ -78359,7 +78359,7 @@ dJD
 dJD
 sLB
 asu
-nUq
+dTv
 ahY
 ahY
 ahY
@@ -78379,7 +78379,7 @@ ahY
 ahY
 ahY
 ahY
-eCk
+aTY
 gYM
 laP
 awc
@@ -78525,12 +78525,12 @@ ncp
 ncp
 ncp
 ncp
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
 asu
 gYM
 laP
@@ -78677,12 +78677,12 @@ ncp
 ncp
 ncp
 ncp
-gPE
+eIA
 oCz
 hRO
 hRO
-cAs
-eUj
+jUq
+vUl
 asu
 gYM
 laP
@@ -78821,20 +78821,20 @@ ncp
 ncp
 ncp
 ncp
-gPE
-gPE
-gPE
-gPE
-gPE
+eIA
+eIA
+eIA
+eIA
+eIA
 ncp
 ncp
 ncp
-gPE
+eIA
 iqg
 hRO
 hRO
 kaV
-gPE
+eIA
 asu
 gYM
 rpx
@@ -78975,18 +78975,18 @@ ncp
 ncp
 spt
 bcn
-rey
-iSI
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
+dZr
+sxN
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
 tZL
-gPE
-gPE
-gPE
+eIA
+eIA
+eIA
 asu
 gYM
 rpx
@@ -79126,19 +79126,19 @@ ncp
 ncp
 ncp
 spt
-dhV
-pcJ
-aJG
-gPE
-cSJ
-xkb
-fKq
-xkb
-xkb
-xkb
+mbn
 kDg
-tKO
-gPE
+aJG
+eIA
+cSJ
+npR
+fKq
+npR
+npR
+npR
+uqH
+dhV
+eIA
 asu
 gYM
 rpx
@@ -79279,17 +79279,17 @@ ncp
 ncp
 spt
 bLw
-mbn
-blA
 gPE
+jqk
+eIA
 cSJ
-xkb
+npR
 fKq
-xkb
-mbn
-mbn
-mbn
-mbn
+npR
+gPE
+gPE
+gPE
+gPE
 xal
 asu
 gYM
@@ -79429,19 +79429,19 @@ ncp
 ncp
 ncp
 ncp
-gPE
-gPE
+eIA
+eIA
 omC
-gPE
-gPE
-gPE
-gPE
+eIA
+eIA
+eIA
+eIA
 spt
 nJB
-mbn
-mbn
-mbn
-mbn
+gPE
+gPE
+gPE
+gPE
 ayn
 asu
 gYM
@@ -79582,19 +79582,19 @@ ncp
 ncp
 ncp
 spt
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-xkb
-gPE
+npR
+npR
+npR
+npR
+npR
+npR
+npR
+npR
+npR
+npR
+npR
+npR
+eIA
 asu
 gYM
 rpx
@@ -79733,20 +79733,20 @@ ncp
 ncp
 ncp
 ncp
-gPE
-gPE
+eIA
+eIA
 omC
-gPE
+eIA
 spt
-qkj
-xkb
-xkb
-xkb
-xkb
-xkb
-kDg
-cGl
-gPE
+pGF
+npR
+npR
+npR
+npR
+npR
+uqH
+uiW
+eIA
 asu
 gYM
 rpx
@@ -79887,18 +79887,18 @@ ncp
 ncp
 spt
 wXR
-mbn
-ppj
-spt
-mbn
-mbn
-lwL
-lwL
-lwL
-dKa
-lwL
-lwL
 gPE
+iSI
+spt
+gPE
+gPE
+kNh
+kNh
+kNh
+caH
+kNh
+kNh
+eIA
 asu
 gYM
 rpx
@@ -80038,19 +80038,19 @@ ncp
 ncp
 ncp
 spt
-dhV
-pcJ
+mbn
+kDg
 aJG
 spt
-nQG
-ozX
-lwL
+mvW
+cxf
+kNh
 jOu
-xkb
-xkb
-xkb
-bAz
-gPE
+npR
+npR
+npR
+aeg
+eIA
 asu
 gYM
 rpx
@@ -80190,19 +80190,19 @@ ncp
 ncp
 ncp
 spt
-eOn
-bKN
-xgN
+rza
+skz
+xkb
 spt
-qkj
-mbn
+pGF
+gPE
 spt
 sFT
-xkb
+npR
 dPG
-xkb
-xkb
-gPE
+npR
+npR
+eIA
 asu
 gYM
 rpx
@@ -80341,20 +80341,20 @@ ncp
 ncp
 ncp
 ncp
-gPE
-gPE
-gPE
-gPE
+eIA
+eIA
+eIA
+eIA
 spt
-mbn
-mbn
-lwL
-kEJ
-kuG
-bIl
-kuG
-bIl
 gPE
+gPE
+kNh
+hMl
+hfb
+kEJ
+hfb
+kEJ
+eIA
 asu
 gYM
 rpx
@@ -80494,19 +80494,19 @@ ncp
 ncp
 ncp
 spt
-uuU
+ujK
 bOF
-rEP
-sue
-mbn
-mbn
+diq
+eTH
+gPE
+gPE
 bYy
-nKw
-nKw
-nKw
-nKw
-wrs
-maO
+rEP
+rEP
+rEP
+rEP
+hzC
+xBP
 asu
 gYM
 rpx
@@ -80648,17 +80648,17 @@ ncp
 spt
 bOF
 kfZ
-rEP
-mbn
-mbn
-mbn
+diq
+gPE
+gPE
+gPE
 fKt
-mbn
-mbn
-mbn
-mbn
-mbn
-maO
+gPE
+gPE
+gPE
+gPE
+gPE
+xBP
 asu
 gYM
 gYM
@@ -80799,18 +80799,18 @@ ncp
 ncp
 spt
 bOF
-kZm
-mbn
-mbn
-mbn
-mbn
-mbn
-mbn
-mbn
-mbn
-mbn
+dPa
+gPE
+gPE
+gPE
+gPE
+gPE
+gPE
+gPE
+gPE
+gPE
 bYy
-kNh
+nKw
 sZF
 ahY
 ahY
@@ -80829,26 +80829,26 @@ ahY
 ahY
 ahY
 ahY
-xen
-xen
+hKA
+hKA
 gGv
-mZM
-gGv
-gGv
+caP
 gGv
 gGv
-mZM
+gGv
+gGv
+caP
 shG
 shG
-mZM
+caP
 gGv
 gGv
 gGv
 gGv
 gGv
-mZM
+caP
 gGv
-xen
+hKA
 onC
 "}
 (139,1,2) = {"
@@ -80951,18 +80951,18 @@ ncp
 ncp
 spt
 bcn
-aAm
-mbn
+vVz
+gPE
 bOF
 bOF
-rEP
-mbn
+diq
+gPE
 bOF
 bOF
-rEP
-roi
-iSI
-kNh
+diq
+kIx
+sxN
+nKw
 ncp
 ncp
 ncp
@@ -80982,20 +80982,20 @@ ncp
 ncp
 shG
 shG
-mZM
+caP
 gGv
 gGv
 gGv
 gGv
 gGv
 gGv
-mZM
+caP
 shG
 gGv
 gGv
 gGv
 gGv
-kZV
+gfD
 gGv
 gGv
 gGv
@@ -81102,19 +81102,19 @@ ncp
 ncp
 ncp
 spt
-dhV
+mbn
+pWY
+gPE
+kfZ
+bOF
 diq
-mbn
-kfZ
-bOF
-rEP
-mbn
+gPE
 bOF
 kfZ
-rEP
-pdJ
+diq
+kAh
 aJG
-kNh
+nKw
 ncp
 ncp
 ncp
@@ -81254,19 +81254,19 @@ ncp
 ncp
 ncp
 spt
-dhV
-pdJ
 mbn
+kAh
+gPE
 bOF
 bOF
-rEP
+diq
 fKt
 bOF
 bOF
-rEP
 diq
+pWY
 aJG
-kNh
+nKw
 ncp
 ncp
 ncp
@@ -81287,14 +81287,14 @@ shG
 shG
 gGv
 gGv
-sKD
-xPT
-qES
+bKq
+gpP
+gPd
 gGv
 gGv
-mZM
+caP
 shG
-mZM
+caP
 gGv
 gGv
 gGv
@@ -81407,18 +81407,18 @@ ncp
 ncp
 spt
 jnW
-aXn
-mbn
+aAm
+gPE
 bOF
 bOF
-rEP
-mbn
+diq
+gPE
 bOF
 bOF
-rEP
+diq
 wfa
-xgN
-kNh
+xkb
+nKw
 ncp
 ncp
 ncp
@@ -81436,12 +81436,12 @@ ncp
 ncp
 ncp
 shG
-mZM
+caP
 gGv
 gGv
-sKD
+bKq
 gGv
-qES
+gPd
 gGv
 gGv
 gGv
@@ -81559,18 +81559,18 @@ ncp
 ncp
 spt
 bYy
-mbn
-mbn
+gPE
+gPE
 bOF
 bOF
-rEP
-mbn
+diq
+gPE
 bOF
 bOF
-rEP
-mbn
-qhQ
-kNh
+diq
+gPE
+wUc
+nKw
 ncp
 ncp
 ncp
@@ -81597,13 +81597,13 @@ gGv
 gGv
 gGv
 gGv
-cxf
+lwL
 gGv
 gGv
 gGv
-dvy
+lsO
 gGv
-jVJ
+hXZ
 gGv
 gGv
 gGv
@@ -81711,18 +81711,18 @@ ncp
 ncp
 spt
 bYy
-mbn
+gPE
 fKt
 bOF
 bOF
-rEP
-mbn
+diq
+gPE
 bOF
 bOF
-rEP
+diq
 fKt
 bYy
-kNh
+nKw
 ncp
 ncp
 ncp
@@ -81739,7 +81739,7 @@ ncp
 ncp
 ncp
 ncp
-cxf
+lwL
 gGv
 gGv
 gGv
@@ -81759,7 +81759,7 @@ gGv
 gGv
 gGv
 gGv
-mZM
+caP
 shG
 onC
 "}
@@ -81863,18 +81863,18 @@ ncp
 ncp
 spt
 bcn
-aAm
-mbn
+vVz
+gPE
 bOF
 bOF
-kZm
-mbn
+dPa
+gPE
 bOF
 bOF
-rEP
-roi
-iSI
-kNh
+diq
+kIx
+sxN
+nKw
 ncp
 ncp
 ncp
@@ -81895,12 +81895,12 @@ shG
 gGv
 gGv
 gGv
-sKD
-xPT
-qES
+bKq
+gpP
+gPd
 gGv
 gGv
-mZM
+caP
 shG
 gGv
 gGv
@@ -82014,19 +82014,19 @@ ncp
 ncp
 ncp
 spt
-dhV
-diq
 mbn
+pWY
+gPE
 bOF
 bOF
 bOF
 bOF
 bOF
 bOF
-rEP
-pdJ
+diq
+kAh
 aJG
-kNh
+nKw
 ncp
 ncp
 ncp
@@ -82044,25 +82044,25 @@ ncp
 ncp
 ncp
 shG
-mZM
+caP
 gGv
 gGv
-sKD
+bKq
 gGv
-qES
+gPd
 gGv
 gGv
 gGv
 shG
-mZM
+caP
 gGv
 gGv
 gGv
-eVb
+sbe
 gGv
 gGv
 gGv
-laQ
+wBe
 gGv
 shG
 onC
@@ -82159,26 +82159,26 @@ vIj
 vIj
 vgT
 sZF
-lji
+nMi
 ncp
 ncp
 ncp
 ncp
 ncp
 spt
-dhV
-pdJ
 mbn
+kAh
+gPE
 bOF
 kfZ
 bOF
 bOF
 kfZ
 bOF
-rEP
 diq
+pWY
 aJG
-kNh
+nKw
 ncp
 ncp
 ncp
@@ -82319,18 +82319,18 @@ ncp
 ncp
 spt
 jnW
-aXn
-mbn
-bOF
-bOF
-bOF
-bOF
-bOF
-bOF
-rEP
-wfa
-bEq
+aAm
 gPE
+bOF
+bOF
+bOF
+bOF
+bOF
+bOF
+diq
+wfa
+tXD
+eIA
 ncp
 ncp
 ncp
@@ -82350,22 +82350,22 @@ ncp
 ncp
 shG
 shG
-mZM
+caP
 gGv
 gGv
 gGv
 gGv
 gGv
 gGv
-mZM
+caP
 shG
 shG
-mZM
+caP
 gGv
 gGv
 gGv
 gGv
-mZM
+caP
 gGv
 gGv
 shG
@@ -82469,20 +82469,20 @@ ncp
 ncp
 ncp
 ncp
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
 ncp
 ncp
 ncp
@@ -101476,13 +101476,13 @@ qhV
 qhV
 qhV
 qhV
-gPE
-kba
-gPE
-gPE
-gPE
-gPE
-kba
+eIA
+sGM
+eIA
+eIA
+eIA
+eIA
+sGM
 qCO
 qhV
 qhV
@@ -101622,20 +101622,20 @@ qhV
 qhV
 qhV
 qhV
-gPE
-gPE
-gPE
-gPE
-gPE
-caP
+eIA
+eIA
+eIA
+eIA
+eIA
+sue
 spt
-bHE
-mbn
-drp
-drp
-mbn
-pyZ
+qkj
 gPE
+hds
+hds
+gPE
+tKg
+eIA
 qhV
 qhV
 aWh
@@ -101775,19 +101775,19 @@ qhV
 qhV
 qhV
 spt
-nfT
 lJn
+bdo
 lyO
-gPE
-gPE
+eIA
+eIA
 spt
-qkj
-mbn
-mbn
-cvs
-mbn
-mbn
+pGF
 gPE
+gPE
+mZM
+gPE
+gPE
+eIA
 qhV
 qhV
 dRE
@@ -101928,18 +101928,18 @@ qhV
 qhV
 spt
 rff
-lJn
-lJn
-mbn
-caP
-spt
-mbn
-lTw
-dTU
-dTU
-drJ
-mbn
+bdo
+bdo
 gPE
+sue
+spt
+gPE
+dcm
+dTU
+dTU
+tdD
+gPE
+eIA
 qhV
 qhV
 dRE
@@ -102079,19 +102079,19 @@ qhV
 qhV
 qhV
 spt
-lJn
-lJn
-lJn
-mbn
-caP
+bdo
+bdo
+bdo
+gPE
+sue
 spt
-qkj
-mbn
-mbn
-mbn
-mbn
-mbn
-kba
+pGF
+gPE
+gPE
+gPE
+gPE
+gPE
+sGM
 qhV
 qhV
 dRE
@@ -102232,18 +102232,18 @@ qhV
 qhV
 spt
 rff
-lJn
+bdo
 lyO
-gPE
-gPE
+eIA
+eIA
 spt
 vRq
 lmJ
 lmJ
 lmJ
 lmJ
-rKo
-kba
+vuV
+sGM
 qhV
 qhV
 dRE
@@ -102383,19 +102383,19 @@ qhV
 qhV
 qhV
 spt
-bHE
-mbn
-mbn
-mbn
-mbn
-pJv
-mbn
-mbn
-mbn
-mbn
-mbn
-ozX
+qkj
 gPE
+gPE
+gPE
+gPE
+pJv
+gPE
+gPE
+gPE
+gPE
+gPE
+cxf
+eIA
 qhV
 qhV
 dRE
@@ -102534,20 +102534,20 @@ qhV
 qhV
 qhV
 qhV
-gPE
-gPE
+eIA
+eIA
 bmz
-gPE
+eIA
 kAU
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
 qhV
 qhV
 dRE
@@ -102687,19 +102687,19 @@ qhV
 qhV
 qhV
 spt
-mbn
-mbn
-mbn
-mbn
-mbn
-mbn
-mbn
-mbn
-mbn
-mbn
-mbn
-mbn
 gPE
+gPE
+gPE
+gPE
+gPE
+gPE
+gPE
+gPE
+gPE
+gPE
+gPE
+gPE
+eIA
 qhV
 qhV
 dRE
@@ -102839,19 +102839,19 @@ qhV
 qhV
 qhV
 spt
-qkj
-mbn
-mbn
-mbn
-mbn
-mbn
-mbn
-mbn
-mbn
-mbn
-mbn
-mbn
+pGF
 gPE
+gPE
+gPE
+gPE
+gPE
+gPE
+gPE
+gPE
+gPE
+gPE
+gPE
+eIA
 qhV
 qhV
 dRE
@@ -102993,17 +102993,17 @@ qhV
 spt
 nwH
 dgF
-lJn
-ghb
-ghb
-ghb
-ghb
-ghb
-ghb
-lJn
+bdo
 fiw
-pzq
-gPE
+fiw
+fiw
+fiw
+fiw
+fiw
+bdo
+oPb
+lji
+eIA
 qhV
 qhV
 dRE
@@ -103143,19 +103143,19 @@ qhV
 qhV
 qhV
 spt
-myK
-giI
 uAh
-caP
-caP
-caP
-caP
-caP
-caP
-bdo
 giI
-bOD
-gPE
+pzq
+sue
+sue
+sue
+sue
+sue
+sue
+xgN
+giI
+sGd
+eIA
 qhV
 qhV
 dRE
@@ -103295,19 +103295,19 @@ qhV
 qhV
 qhV
 spt
+hvi
+giI
+pzq
+sue
+sue
+sue
+sue
+sue
+sue
+xgN
+giI
+sGd
 eIA
-giI
-uAh
-caP
-caP
-caP
-caP
-caP
-caP
-bdo
-giI
-bOD
-gPE
 qhV
 qhV
 oEp
@@ -103447,19 +103447,19 @@ qhV
 qhV
 qhV
 spt
-pGF
+xGZ
 fVC
-uAh
-caP
-caP
-caP
-caP
-caP
-caP
-bdo
-cdU
-hnY
-gPE
+pzq
+sue
+sue
+sue
+sue
+sue
+sue
+xgN
+iGk
+uuU
+eIA
 qhV
 qhV
 qhV
@@ -103601,17 +103601,17 @@ qhV
 spt
 nwH
 dgF
-uAh
-caP
-caP
-caP
-caP
-caP
-caP
-bdo
-fiw
 pzq
-gPE
+sue
+sue
+sue
+sue
+sue
+sue
+xgN
+oPb
+lji
+eIA
 qhV
 qhV
 qhV
@@ -103751,19 +103751,19 @@ qhV
 qhV
 qhV
 spt
-myK
-giI
 uAh
-caP
-caP
-caP
-caP
-caP
-caP
-bdo
 giI
-bOD
-gPE
+pzq
+sue
+sue
+sue
+sue
+sue
+sue
+xgN
+giI
+sGd
+eIA
 qhV
 qhV
 qhV
@@ -103903,19 +103903,19 @@ qhV
 qhV
 qhV
 spt
-myK
-giI
 uAh
-caP
-caP
-caP
-caP
-caP
-caP
-bdo
 giI
-bOD
-gPE
+pzq
+sue
+sue
+sue
+sue
+sue
+sue
+xgN
+giI
+sGd
+eIA
 qhV
 qhV
 qhV
@@ -104055,19 +104055,19 @@ qhV
 qhV
 qhV
 spt
-myK
-giI
 uAh
-caP
-caP
-caP
-caP
-caP
-caP
-bdo
 giI
-bOD
-gPE
+pzq
+sue
+sue
+sue
+sue
+sue
+sue
+xgN
+giI
+sGd
+eIA
 qhV
 qhV
 qhV
@@ -104207,19 +104207,19 @@ qhV
 qhV
 qhV
 spt
-pGF
+xGZ
 fVC
-uAh
-caP
-caP
-caP
-caP
-caP
-caP
-bdo
-cdU
-hnY
-gPE
+pzq
+sue
+sue
+sue
+sue
+sue
+sue
+xgN
+iGk
+uuU
+eIA
 qhV
 qhV
 qhV
@@ -104361,17 +104361,17 @@ qhV
 spt
 nwH
 dgF
-uAh
-caP
-caP
-caP
-caP
-caP
-caP
-bdo
-fiw
 pzq
-gPE
+sue
+sue
+sue
+sue
+sue
+sue
+xgN
+oPb
+lji
+eIA
 qhV
 qhV
 qhV
@@ -104511,19 +104511,19 @@ qhV
 qhV
 qhV
 spt
+hvi
+giI
+pzq
+sue
+sue
+sue
+sue
+sue
+sue
+xgN
+giI
+sGd
 eIA
-giI
-uAh
-caP
-caP
-caP
-caP
-caP
-caP
-bdo
-giI
-bOD
-gPE
 qhV
 qhV
 qhV
@@ -104663,19 +104663,19 @@ qhV
 qhV
 qhV
 spt
-myK
-giI
 uAh
-caP
-caP
-caP
-caP
-caP
-caP
-bdo
 giI
-bOD
-gPE
+pzq
+sue
+sue
+sue
+sue
+sue
+sue
+xgN
+giI
+sGd
+eIA
 qhV
 qhV
 qhV
@@ -104815,19 +104815,19 @@ qhV
 qhV
 qhV
 spt
-pGF
+xGZ
 fVC
-lJn
-wNt
-wNt
-mTY
-mTY
-wNt
-wNt
-lJn
-cdU
-hnY
-gPE
+bdo
+uzU
+uzU
+vuf
+vuf
+uzU
+uzU
+bdo
+iGk
+uuU
+eIA
 qhV
 qhV
 qhV
@@ -104967,19 +104967,19 @@ qhV
 qhV
 qhV
 spt
-qkj
-mbn
-sGM
-giI
-giI
-txk
-sGM
-giI
-giI
-txk
-mbn
-mbn
+pGF
 gPE
+sZv
+giI
+giI
+ylI
+sZv
+giI
+giI
+ylI
+gPE
+gPE
+eIA
 qhV
 qhV
 qhV
@@ -105119,19 +105119,19 @@ qhV
 qhV
 qhV
 spt
-mbn
-mbn
-pGF
-hvi
-hvi
-hnY
-pGF
-hvi
-hvi
-hnY
-mbn
-mbn
 gPE
+gPE
+xGZ
+ifR
+ifR
+uuU
+xGZ
+ifR
+ifR
+uuU
+gPE
+gPE
+eIA
 qhV
 qhV
 qhV
@@ -105270,20 +105270,20 @@ qhV
 qhV
 qhV
 qhV
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
-gPE
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
+eIA
 qhV
 qhV
 qhV
