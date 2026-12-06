@@ -46,10 +46,13 @@
 	crate_name = "glass sheets crate"
 
 /datum/supply_pack/materials/cloth20
-	name = "20 Cloth Sheets"
-	desc = "Create a bunch of uniforms."
+	name = "Cloth Bundle Crate"
+	desc = "Contains a bundle of cloth sheets."
 	cost = CARGO_CRATE_VALUE * 3
-	contains = list(/obj/item/stack/sheet/cloth/twenty)
+	contains = list(/obj/item/stack/sheet/cloth/five,
+		/obj/item/stack/sheet/cloth/five,
+		/obj/item/stack/sheet/cloth/five,
+		/obj/item/stack/sheet/cloth/five,)
 	crate_name = "cloth sheets crate"
 
 /datum/supply_pack/materials/iron50
