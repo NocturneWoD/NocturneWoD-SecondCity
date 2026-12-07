@@ -68,7 +68,7 @@
 /datum/supply_pack/materials/iron50
 	name = "50 Iron Sheets"
 	desc = "Create a bunch of metal structures."
-	cost = CARGO_CRATE_VALUE * 5
+	cost = CARGO_CRATE_VALUE * 6
 	contains = list(/obj/item/stack/sheet/iron/fifty)
 	crate_name = "iron sheets crate"
 
