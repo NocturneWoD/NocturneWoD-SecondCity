@@ -5499,14 +5499,6 @@
 /obj/item/pen/charcoal,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/caves)
-"dJY" = (
-/obj/structure/table/countertop,
-/obj/item/storage/box/drinkingglasses{
-	pixel_x = 5;
-	pixel_y = 11
-	},
-/turf/open/floor/wood/parquet,
-/area/vtm/interior/strip)
 "dKd" = (
 /obj/effect/decal/cleanable/blood/old,
 /obj/item/food/meat/slab,
@@ -8694,6 +8686,7 @@
 /obj/effect/mapping_helpers/door/lock_difficulty/eight,
 /obj/effect/mapping_helpers/door/lock,
 /obj/effect/mapping_helpers/door/access/strip,
+/obj/effect/mapping_helpers/door/access/primogen_toreador,
 /turf/open/floor/wood/large,
 /area/vtm/interior/strip)
 "fKt" = (
@@ -13694,6 +13687,14 @@
 	},
 /turf/open/floor/plating/sidewalk/rich,
 /area/vtm/palm_desert/outside/office)
+"jbV" = (
+/obj/structure/table/countertop,
+/obj/item/storage/box/drinkingglasses{
+	pixel_x = 5;
+	pixel_y = 11
+	},
+/turf/open/floor/wood/parquet,
+/area/vtm/interior/strip)
 "jck" = (
 /obj/effect/decal/wallpaper/grey,
 /turf/closed/wall/vampwall/rust,
@@ -26737,9 +26738,10 @@
 /obj/structure/vampdoor/wood{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/door/access/toreador,
 /obj/effect/mapping_helpers/door/lock_difficulty/six,
 /obj/effect/mapping_helpers/door/lock,
+/obj/effect/mapping_helpers/door/access/primogen_toreador,
+/obj/effect/mapping_helpers/door/access/strip,
 /turf/open/floor/wood/parquet,
 /area/vtm/interior/strip)
 "rkd" = (
@@ -35196,6 +35198,7 @@
 /obj/effect/mapping_helpers/door/unlock,
 /obj/effect/mapping_helpers/door/access/strip,
 /obj/structure/vampdoor/wood,
+/obj/effect/mapping_helpers/door/access/primogen_toreador,
 /turf/open/floor/wood/large,
 /area/vtm/interior/strip)
 "xas" = (
@@ -78488,7 +78491,7 @@ rEP
 whc
 uix
 nsZ
-dJY
+jbV
 nsZ
 kEJ
 lql
