@@ -322,3 +322,11 @@
 	cost = CARGO_CRATE_VALUE * 2
 	contains = list(/obj/item/storage/box/mousetraps = 3)
 	crate_name = "mousetraps crate"
+
+/datum/supply_pack/service/jukebox
+	name = "Jukebox Crate"
+	desc = "A fully assembled jukebox, ready to play all your favorite tunes."
+	cost = CARGO_CRATE_VALUE * 10
+	contains = list(/obj/machinery/jukebox/no_access)
+	crate_name = "jukebox crate"
+	crate_type = /obj/structure/closet/crate/large

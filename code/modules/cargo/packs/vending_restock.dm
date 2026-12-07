@@ -1,6 +1,18 @@
 /datum/supply_pack/vending
 	group = "Vending Restocks"
 
+/datum/supply_pack/service/emptycrate
+	name = "Vending Machine Building Kit"
+	desc = "It's a crate containing the necessary components to build vending machines."
+	cost = CARGO_CRATE_VALUE * 8
+	contains = list(/obj/item/stack/sheet/iron/fifty,
+	/obj/item/stack/cable_coil/thirty,
+	/obj/item/circuitboard/machine/vendor,
+	/obj/item/circuitboard/machine/vendor,
+	/obj/item/circuitboard/machine/vendor,
+	/obj/item/circuitboard/machine/vendor,)
+	crate_name = "crate"
+
 /datum/supply_pack/vending/bartending
 	name = "Booze-o-mat and Coffee Supply Crate"
 	desc = "Bring on the booze and coffee vending machine refills."
