@@ -1942,8 +1942,7 @@
 	dir = 4
 	},
 /obj/effect/mapping_helpers/door/lock_difficulty/eight,
-/obj/effect/mapping_helpers/door/lock,
-/obj/effect/mapping_helpers/door/access/primogen_toreador,
+/obj/effect/mapping_helpers/door/unlock,
 /turf/open/floor/glass/reinforced,
 /area/vtm/interior/strip_elysium)
 "bmN" = (
@@ -16033,8 +16032,8 @@
 	dir = 4
 	},
 /obj/effect/mapping_helpers/door/lock_difficulty/eight,
-/obj/effect/mapping_helpers/door/lock,
 /obj/effect/mapping_helpers/door/access/primogen_toreador,
+/obj/effect/mapping_helpers/door/unlock,
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/strip_elysium)
 "kAW" = (
@@ -24133,8 +24132,8 @@
 "pJv" = (
 /obj/structure/vampdoor/wood,
 /obj/effect/mapping_helpers/door/lock_difficulty/ten,
-/obj/effect/mapping_helpers/door/lock,
 /obj/effect/mapping_helpers/door/access/primogen_toreador,
+/obj/effect/mapping_helpers/door/unlock,
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/strip)
 "pJN" = (
@@ -26739,9 +26738,8 @@
 	dir = 4
 	},
 /obj/effect/mapping_helpers/door/lock_difficulty/six,
-/obj/effect/mapping_helpers/door/lock,
+/obj/effect/mapping_helpers/door/unlock,
 /obj/effect/mapping_helpers/door/access/primogen_toreador,
-/obj/effect/mapping_helpers/door/access/strip,
 /turf/open/floor/wood/parquet,
 /area/vtm/interior/strip)
 "rkd" = (
@@ -30702,7 +30700,6 @@
 /obj/structure/vampdoor/wood{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/door/access/toreador,
 /obj/effect/mapping_helpers/door/lock_difficulty/six,
 /obj/effect/mapping_helpers/door/deadbolt/west,
 /turf/open/floor/city/toilet,
