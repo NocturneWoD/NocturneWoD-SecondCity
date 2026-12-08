@@ -18,7 +18,7 @@
 
 	display_order = JOB_DISPLAY_ORDER_MALKAVIAN
 	departments_list = list(
-		/datum/job_department/clinic,
+		/datum/job_department/oracle,
 		/datum/job_department/camarilla,
 	)
 
