@@ -29,12 +29,12 @@
 	display_order = DEPARTMENT_DISPLAY_ORDER_CHURCH // NOCTURNE EDIT - ORIGINAL: display_order = 2
 	ui_color = "#8c66a5"
 
-/datum/job_department/clinic
-	department_name = DEPARTMENT_CLINIC
-	department_bitflags = DEPARTMENT_BITFLAG_CLINIC
+/datum/job_department/oracle
+	department_name = DEPARTMENT_ORACLE
+	department_bitflags = DEPARTMENT_BITFLAG_ORACLE
 	department_head = /datum/job/vampire/primogen_malkavian
-	department_experience_type = EXP_TYPE_CLINIC
-	display_order = DEPARTMENT_DISPLAY_ORDER_CLINIC // NOCTURNE EDIT - ORIGINAL: display_order = 3
+	department_experience_type = EXP_TYPE_ORACLE
+	display_order = DEPARTMENT_DISPLAY_ORDER_ORACLE // NOCTURNE EDIT - ORIGINAL: display_order = 3
 	ui_color = "#6681a5"
 
 /datum/job_department/strip_club
