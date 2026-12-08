@@ -557,7 +557,7 @@ export function JobsPage() {
                   setDragging={setDragging}
                   hoveringOver={hoveringOver}
                   setHoveringOver={setHoveringOver}/>
-                <Department department="Clinic"
+                <Department department="Oracle"
                                   dragging={dragging}
                   setDragging={setDragging}
                   hoveringOver={hoveringOver}
@@ -663,6 +663,18 @@ export function JobsPage() {
                   setDragging={setDragging}
                   hoveringOver={hoveringOver}
                   setHoveringOver={setHoveringOver}
+                  />
+                <Department department="Oracle"
+                  dragging={dragging}
+                  setDragging={setDragging}
+                  hoveringOver={hoveringOver}
+                  setHoveringOver={setHoveringOver}
+                  />
+                  <Department department="Strip Club"
+                                  dragging={dragging}
+                  setDragging={setDragging}
+                  hoveringOver={hoveringOver}
+                  setHoveringOver={setHoveringOver}
                 />
                 <Department department="Anarch"
                   dragging={dragging}
@@ -739,7 +751,7 @@ export function JobsPage() {
                   hoveringOver={hoveringOver}
                   setHoveringOver={setHoveringOver}
                 />
-                <Department department="Bushwhacker"
+                <Department department="Hunter"
                   dragging={dragging}
                   setDragging={setDragging}
                   hoveringOver={hoveringOver}
