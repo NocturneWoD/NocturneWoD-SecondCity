@@ -14,6 +14,8 @@
 		/datum/job_department/city_services, // NOCTURNE EDIT
 	)
 
+	tgui_icon = FA_ICON_GLASS_WHISKEY
+
 	alt_titles = list(
 		"Bartender",
 		"Barkeeper",
@@ -27,6 +29,13 @@
 	known_contacts = list("Baron", "Bouncer", "Emissary", "Sweeper")
 	// NOCTURNE REMOVAL START - make all splats work at the bar
 	/*
+	known_contacts = list(
+		JOB_BARON,
+		JOB_BRUISER,
+		JOB_EMISSARY,
+		JOB_SWEEPER,
+		JOB_TAPSTER
+	)
 	allowed_splats = list(SPLAT_NONE, SPLAT_GHOUL)
 	splat_slots = list(SPLAT_NONE = 2, SPLAT_GHOUL = 2)
 	*/
@@ -35,7 +44,7 @@
 	minimum_masquerade = 0
 
 /datum/outfit/job/vampire/tapster
-	name = "Tapster"
+	name = JOB_TAPSTER
 	jobtype = /datum/job/vampire/tapster
 
 	id = /obj/item/card/tapster

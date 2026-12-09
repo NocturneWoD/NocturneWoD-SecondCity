@@ -7,6 +7,7 @@
 ●●●● Siren's Beckoning: Wits + Performance vs. target's Willpower
 ●●●●● Virtuosa: Passive toggle
 ●●●●●● Shattering Crescendo: Passive"}
+	id = DISCIPLINE_MELPOMINEE
 	icon_state = "melpominee"
 	clan_restricted = TRUE
 	power_type = /datum/discipline_power/melpominee
@@ -19,6 +20,7 @@
 
 	vitae_cost = 1 // All Melpominee powers below 5 dots cost blood except for Missing Voice
 	var/obj/effect/abstract/particle_holder/particle_generator
+	frenzy_usable = FALSE
 
 /datum/discipline_power/melpominee/proc/setup_particles()
 	if(!particle_generator)
@@ -104,7 +106,7 @@
 	successes_needed = 1
 	applicable_stats = list(STAT_WITS, STAT_PERFORMANCE)
 	numerical = TRUE
-	roll_output_type = ROLL_PRIVATE
+	roll_output_type = ROLL_FLAG_ROLLER
 	spammy_roll = TRUE
 
 /datum/discipline_power/melpominee/phantom_speaker
@@ -116,7 +118,7 @@
 
 	cooldown_length = 5 SECONDS
 	// the guys we last talked to
-	var/list/free_speakers
+	var/list/free_speakers = list()
 
 /datum/discipline_power/melpominee/phantom_speaker/activate()
 	. = ..()
@@ -133,25 +135,31 @@
 			targets += character
 
 	var/list/mob/living/listener_list = list()
-	var/mob/living/listener
 
 	if(!HAS_TRAIT_FROM(owner, TRAIT_VIRTUOSA, type))
-		listener = tgui_input_list(owner, "Who will you project your voice to?", "Phantom Speaker", targets)
-		if(!listener)
+		var/mob/living/listener = tgui_input_list(owner, "Who will you project your voice to?", "Phantom Speaker", targets)
+		if(isnull(listener))
 			return
-		listener_list[WEAKREF(listener)] = 0
+		listener_list += listener
 	else // We can talk to mulitple people (Melpominee 5)
-		listener_list = tgui_input_checkboxes(owner, "Who will you project your voice to?", "Phantom Speaker", targets)
+		//DARKPACK TODO: This is not how `tgui_input_checkboxes` works, it returns a list of character names and not the characters.
+		//This doesn't get called anyways beacuse HAS_TRAIT_FROM is like, not possible.
+		var/list/listeners = tgui_input_checkboxes(owner, "Who will you project your voice to?", "Phantom Speaker", targets)
+		for(var/list/listening_list as anything in listeners)
+			var/mob/found_listener = locate(listening_list[1])
+			if(isnull(found_listener))
+				continue
+			listener_list += found_listener
 
 	if(!length(listener_list)) // We didn't pick anyone
 		return
 
-	var/input_message = tgui_input_text(owner, "What message will you project to them?", title = "Phantom Speaker")
+	var/input_message = tgui_input_text(owner, "What message will you project to them?", title = "Phantom Speaker", max_length = MAX_MESSAGE_LEN)
 	if (!input_message)
 		return
 
 	//sanitisation!
-	input_message = trim(copytext_char(sanitize(input_message), 1, MAX_MESSAGE_LEN))
+	input_message = trim(copytext_char(input_message, 1, MAX_MESSAGE_LEN))
 	if(!owner.try_speak(input_message))
 		return
 
@@ -160,14 +168,15 @@
 		return
 
 	var/language = owner.get_selected_language()
-	var/message = owner.compose_message(owner, language, input_message)
 	// Composed message of all the people in listener_list
-	var/those_who_hear = "[jointext(listener_list, ", ", 1, length(listener_list))], and [listener_list[length(listener_list)]]."
+	var/those_who_hear = "[english_list(listener_list)]."
 
 	// The roll itself; wits+perception against diff 7
 	var/mob/living/caster = owner
 
 	var/datum/storyteller_roll/phantom_speaker/roll_datum = new()
+	if(HAS_TRAIT(owner, TRAIT_ENCHANTING_VOICE))
+		roll_datum.difficulty -= 2
 	var/roll_result = roll_datum.st_roll(caster)
 
 	if(roll_result < ROLL_SUCCESS)
@@ -191,7 +200,7 @@
 
 	for(var/mob/living/final_listeners in listener_list)
 		to_chat(final_listeners, span_boldannounce("<i>You hear a voice in your head...</i>"))
-		final_listeners.Hear(owner, language, span_purple(message), message_mods = list(MODE_SING))
+		final_listeners.Hear(owner, language, span_purple(input_message), message_mods = list(MODE_SING), message_range = INFINITY)
 
 	to_chat(owner, span_notice("Your voice reaches the ears of [those_who_hear]"))
 
@@ -216,14 +225,26 @@
 	duration_length = 1 SCENES
 	var/list/audience = list()
 
+/datum/storyteller_roll/madrigal
+	bumper_text = "madrigal protection"
+	applicable_stats = list(STAT_WITS, STAT_AWARENESS)
+	roll_output_type = ROLL_FLAG_ROLLER|ROLL_FLAG_TARGET
+	numerical = TRUE
+
 /datum/discipline_power/melpominee/madrigal/activate()
 	. = ..()
-	var/our_power = SSroll.storyteller_roll_datum(owner, difficulty = 7, applic_stats = list(STAT_WITS, STAT_PERFORMANCE), numerical = TRUE)
+	var/our_difficulty = 7
+	if(HAS_TRAIT(owner, TRAIT_ENCHANTING_VOICE))
+		our_difficulty -= 2
+	var/our_power = SSroll.storyteller_roll_datum(owner, difficulty = our_difficulty, applic_stats = list(STAT_WITS, STAT_PERFORMANCE), numerical = TRUE)
 	var/emotion = tgui_input_list(owner, "What emotion do you wish to incite?", "Madrigal", GLOB.emotion_to_quality)
 
 	for(var/mob/living/carbon/member in ohearers(7, owner))
 		audience += member
-		var/their_power = SSroll.storyteller_roll_datum(member, difficulty = 7, applic_stats = list(STAT_WITS, STAT_AWARENESS), numerical = TRUE)
+		var/their_difficulty = 7
+		if(HAS_TRAIT(member, TRAIT_COLDLY_LOGICAL))
+			their_difficulty -= 1
+		var/their_power = SSroll.storyteller_roll_datum(member, owner, difficulty = their_difficulty, roll_datum = /datum/storyteller_roll/madrigal)
 		if(our_power > their_power)
 			set_emotion(member, emotion)
 
@@ -261,12 +282,12 @@
 	bumper_text = "Siren's Beckoning"
 	applicable_stats = list(STAT_WITS, STAT_PERFORMANCE)
 	numerical = TRUE
-	roll_output_type = ROLL_PRIVATE_AND_TARGET
+	roll_output_type = ROLL_FLAG_ROLLER|ROLL_FLAG_TARGET
 	spammy_roll = TRUE
 
 /datum/storyteller_roll/sirens_beckoning/victim // Difficulty is the siren's Appearance + Performance
 	applicable_stats = list(STAT_TEMPORARY_WILLPOWER)
-	roll_output_type = ROLL_PRIVATE
+	roll_output_type = ROLL_FLAG_ROLLER
 
 /datum/discipline_power/melpominee/sirens_beckoning
 	name = "Siren's Beckoning"
@@ -327,9 +348,16 @@
 		listener_list = ohearers(owner, 7)
 
 	for(var/mob/living/carbon/listener in listener_list)
-		var/our_power = SSroll.storyteller_roll_datum(owner, target, /datum/storyteller_roll/sirens_beckoning, 0, listener.st_get_stat(STAT_TEMPORARY_WILLPOWER))
+		var/our_difficulty = listener.st_get_stat(STAT_TEMPORARY_WILLPOWER)
+		if(HAS_TRAIT(owner, TRAIT_ENCHANTING_VOICE))
+			our_difficulty -= 2
+		var/our_power = SSroll.storyteller_roll_datum(owner, target, /datum/storyteller_roll/sirens_beckoning, 0,  difficulty = our_difficulty)
 		cumulative_our_power[listener] += our_power
-		var/their_power = SSroll.storyteller_roll_datum(listener, owner, /datum/storyteller_roll/sirens_beckoning/victim, 0, owner.st_get_stat(STAT_APPEARANCE) + owner.st_get_stat(STAT_PERFORMANCE))
+
+		var/their_difficulty = owner.st_get_stat(STAT_APPEARANCE) + owner.st_get_stat(STAT_PERFORMANCE)
+		if(HAS_TRAIT(listener, TRAIT_COLDLY_LOGICAL))
+			their_difficulty -= 1
+		var/their_power = SSroll.storyteller_roll_datum(listener, owner, /datum/storyteller_roll/sirens_beckoning/victim, 0, difficulty = their_difficulty)
 		cumulative_list[listener] += their_power
 		if(our_power > their_power && should_run_effect(listener))
 			effect(listener)

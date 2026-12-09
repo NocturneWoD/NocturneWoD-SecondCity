@@ -32,7 +32,7 @@ GLOBAL_LIST_INIT(source_book_priority, list(
 /datum/source_book/wta20
 	name = "Werewolf The Apocalypse 20th Anniversary Edition"
 	offical_status = SOURCE_OFFICAL
-	
+
 /datum/source_book/gt_tmr
 	name = "The Black Hand Guide to The Tal'Mahe'Ra"
 	offical_status = SOURCE_OFFICAL
@@ -48,6 +48,10 @@ GLOBAL_LIST_INIT(source_book_priority, list(
 /datum/source_book/mta20/bos
 	name = "The Book of Secrets"
 
+/datum/source_book/huntershunted1
+	name = "The Hunters Hunted (1st Edition)"
+	offical_status = SOURCE_OFFICAL
+
 /datum/source_book/htr3
 	name = "Hunter the Reckoning Revised Edition"
 	offical_status = SOURCE_OFFICAL
@@ -58,6 +62,10 @@ GLOBAL_LIST_INIT(source_book_priority, list(
 /datum/source_book/vtm20/vampire_wild_west
 	name = "Vampire The Wild West"
 	offical_status = SOURCE_STORYTELLER_VAULT
+
+/datum/source_book/wta_2nd_edition/kinfolk_unsung_heroes
+	name = "Kinfolk: Unsung Heroes"
+	offical_status = SOURCE_OFFICAL
 
 /datum/source_book/homebrew
 	name = "Homebrew"

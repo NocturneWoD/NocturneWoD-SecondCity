@@ -9,8 +9,12 @@
 		/datum/discipline/fortitude,
 		/datum/discipline/valeren
 	)
-	clan_traits = list()
+	subsplat_traits = list()
 	male_clothes = /obj/item/clothing/under/vampire/salubri
 	female_clothes = /obj/item/clothing/under/vampire/salubri/female
 	enlightenment = FALSE
-	// subsplat_keys = /obj/item/vamp/keys/salubri // NOCTURNE REMOVAL
+	subsplat_keys = /obj/item/vamp/keys/salubri
+
+/datum/subsplat/vampire_clan/salubri/warrior/on_join_round(mob/living/carbon/human/joining)
+	. = ..()
+	sense_the_sin_text = "[joining] pursues an endless revenge."
