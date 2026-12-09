@@ -253,14 +253,6 @@
 		try_deactivate(direct = TRUE)
 		return
 
-	// NOCTURNE ADDITION START
-	// im paranoid of people shapeshifting into disconnected war form garou and shit
-	if(!isnpc(target) && !target.client)
-		to_chat(owner, span_warning("Something about [chosen_name] just doesn't feel right..."))
-		try_deactivate(direct = TRUE)
-		return
-	// NOCTURNE ADDITION END
-
 	var/appearance_difference = target.st_get_stat(STAT_APPEARANCE) - owner.st_get_stat(STAT_APPEARANCE)
 	owner.adjust_blood_pool(-max(appearance_difference, 1))
 
