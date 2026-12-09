@@ -220,7 +220,7 @@
 #define DEPARTMENT_BITFLAG_CHURCH (1<<3)
 #define DEPARTMENT_CHURCH "Church"
 #define DEPARTMENT_BITFLAG_ORACLE (1<<4)
-#define DEPARTMENT_CLINIC "Oracle"
+#define DEPARTMENT_CLINIC "Clinic"           // Nocturne - I want to turn this into the Oracle department eventually
 #define DEPARTMENT_BITFLAG_ANARCH (1<<5)
 #define DEPARTMENT_ANARCH "Anarch"
 #define DEPARTMENT_BITFLAG_STRIP_CLUB (1<<6)
