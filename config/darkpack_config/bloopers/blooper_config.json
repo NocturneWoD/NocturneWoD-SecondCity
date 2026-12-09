@@ -1,24 +1,307 @@
 [
-    {
-        "name":  "Ehh 1",
-        "id":  "ehh1",
-        "files":  [
-                      "ehh.ogg"
-                  ]
-    },
+	{
+		"name": "Alphys",
+		"id": "voice_alphys",
+		"files": ["voice_alphys.ogg"]
+	},
 
-    {
-        "name":  "Pencil",
-        "id":  "pencil",
-        "files":  [
-                      "pencil.ogg"
-                  ]
-    },
-    {
-        "name":  "Dot",
-        "id":  "dot",
-        "files":  [
-                      "dot.ogg"
-                  ]
-    }
+	{
+		"name": "Asgore",
+		"id": "voice_asgore",
+		"files": ["voice_asgore.ogg"]
+	},
+
+	{
+		"name": "Banjo 1",
+		"id": "banjo1",
+		"files": ["banjo1.ogg"]
+	},
+
+	{
+		"name": "Banjo 2",
+		"id": "banjo2",
+		"files": ["banjo2.ogg"]
+	},
+
+	{
+		"name": "Bird Whistle 1",
+		"id": "birdwhistle1",
+		"files": ["birdwhistle1.ogg"]
+	},
+
+	{
+		"name": "Bird Whistle 2",
+		"id": "birdwhistle2",
+		"files": ["birdwhistle2.ogg"]
+	},
+
+	{
+		"name": "Caw 1",
+		"id": "caw1",
+		"files": ["caw1.ogg"]
+	},
+
+	{
+		"name": "Caw 2",
+		"id": "caw2",
+		"files": ["caw2.ogg"]
+	},
+
+	{
+		"name": "Caw 3",
+		"id": "caw3",
+		"files": ["caw3.ogg"]
+	},
+
+	{
+		"name": "Chitter",
+		"id": "chitter",
+		"files": ["chitter.ogg"]
+	},
+
+	{
+		"name": "Chitter 2",
+		"id": "chitter2",
+		"files": ["chitter2.ogg"]
+	},
+
+	{
+		"name": "Chirp",
+		"id": "chirp",
+		"files": ["chirp.ogg"]
+	},
+
+	{
+		"name": "Ehh 1",
+		"id": "ehh1",
+		"files": ["ehh1.ogg"]
+	},
+
+	{
+		"name": "Ehh 2",
+		"id": "ehh2",
+		"files": ["ehh2.ogg"]
+	},
+
+	{
+		"name": "Ehh 3",
+		"id": "ehh3",
+		"files": ["ehh3.ogg"]
+	},
+
+	{
+		"name": "Ehh 4",
+		"id": "ehh4",
+		"files": ["ehh4.ogg"]
+	},
+
+	{
+		"name": "Ehh 5",
+		"id": "ehh5",
+		"files": ["ehh5.ogg"]
+	},
+
+	{
+		"name": "Flowey 1",
+		"id": "voice_flowey_1",
+		"files": ["voice_flowey_1.ogg"]
+	},
+
+	{
+		"name": "Flowey 2",
+		"id": "voice_flowey_2",
+		"files": ["voice_flowey_2.ogg"]
+	},
+
+	{
+		"name": "Pencil",
+		"id": "pencil",
+		"files": ["pencil.ogg"]
+	},
+
+	{
+		"name": "Dot",
+		"id": "dot",
+		"files": ["dot.ogg"]
+	},
+
+	{
+		"name": "Guitar (Low)",
+		"id": "guitar1",
+		"files": ["guitar1.ogg"]
+	},
+
+	{
+		"name": "Guitar (Medium)",
+		"id": "guitar2",
+		"files": ["guitar2.ogg"]
+	},
+
+	{
+		"name": "Guitar (High)",
+		"id": "guitar3",
+		"files": ["guitar3.ogg"]
+	},
+
+	{
+		"name": "Gaster 1",
+		"id": "gaster1",
+		"files": ["voice_gaster_1.ogg"]
+	},
+
+	{
+		"name": "Gaster 2",
+		"id": "gaster2",
+		"files": ["voice_gaster_2.ogg"]
+	},
+
+	{
+		"name": "Gaster 3",
+		"id": "gaster3",
+		"files": ["voice_gaster_3.ogg"]
+	},
+
+	{
+		"name": "Gaster 4",
+		"id": "gaster4",
+		"files": ["voice_gaster_4.ogg"]
+	},
+
+	{
+		"name": "Gaster 5",
+		"id": "gaster5",
+		"files": ["voice_gaster_5.ogg"]
+	},
+
+	{
+		"name": "Gaster 6",
+		"id": "gaster6",
+		"files": ["voice_gaster_6.ogg"]
+	},
+
+	{
+		"name": "Gaster 7",
+		"id": "gaster7",
+		"files": ["voice_gaster_7.ogg"]
+	},
+
+	{
+		"name": "Hoot",
+		"id": "hoot",
+		"files": ["hoot.ogg"]
+	},
+
+	{
+		"name": "Meow",
+		"id": "meow",
+		"files": ["meow.ogg"]
+	},
+
+	{
+		"name": "Moth Chitter",
+		"id": "Mothchitter",
+		"files": ["mothchitter.ogg"]
+	},
+
+	{
+		"name": "Moth Squeak",
+		"id": "mothsqueak",
+		"files": ["mothsqueak.ogg"]
+	},
+
+	{
+		"name": "Monster 1",
+		"id": "voice_monster_1",
+		"files": ["voice_monster_1.ogg"]
+	},
+
+	{
+		"name": "Monster 2",
+		"id": "voice_monster_2",
+		"files": ["voice_monster_2.ogg"]
+	},
+
+	{
+		"name": "Papyrus",
+		"id": "voice_papyrus",
+		"files": ["voice_papyrus.ogg"]
+	},
+
+	{
+		"name": "Ribit",
+		"id": "ribit",
+		"files": ["ribit.ogg"]
+	},
+
+	{
+		"name": "Ralsei",
+		"id": "voice_ralsei",
+		"files": ["voice_ralsei.ogg"]
+	},
+
+	{
+		"name": "Squeak",
+		"id": "toysqueak",
+		"files": ["toysqueak.ogg"]
+	},
+
+	{
+		"name": "Sans",
+		"id": "voice_sans",
+		"files": ["voice_sans.ogg"]
+	},
+
+	{
+		"name": "Susie",
+		"id": "voice_susie",
+		"files": ["voice_susie.ogg"]
+	},
+
+	{
+		"name": "Tweet",
+		"id": "tweet",
+		"files": ["tweet.ogg"]
+	},
+
+	{
+		"name": "Temmie",
+		"id": "voice_temmie",
+		"files": ["voice_temmie.ogg"]
+	},
+
+	{
+		"name": "Toriel",
+		"id": "voice_toriel",
+		"files": ["voice_toriel.ogg"]
+	},
+
+	{
+		"name": "Uhm",
+		"id": "uhm",
+		"files": ["uhm.ogg"]
+	},
+
+	{
+		"name": "Undyne",
+		"id": "voice_undyne",
+		"files": ["voice_undyne.ogg"]
+	},
+
+	{
+		"name": "Wilson",
+		"id": "wilson",
+		"files": ["wilson.ogg"]
+	},
+
+	{
+		"name": "Wolfgang",
+		"id": "wolfgang",
+		"files": ["wolfgang.ogg"]
+	},
+
+	{
+		"name": "Wurble",
+		"id": "wurble",
+		"files": ["wurble.ogg"]
+	}
 ]
