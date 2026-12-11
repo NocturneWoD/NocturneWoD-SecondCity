@@ -4879,6 +4879,11 @@
 /obj/structure/closet/crate/bin,
 /turf/open/floor/plating/concrete,
 /area/vtm/palm_desert/interior/strip_mall)
+"drP" = (
+/obj/effect/decal/cleanable/trash,
+/obj/machinery/light/floor/lamppost/four,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/palm_desert/outside/commercial)
 "drV" = (
 /obj/structure/vampdoor/old{
 	dir = 4
@@ -15546,6 +15551,10 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/commercial)
+"kkZ" = (
+/obj/machinery/light/floor/lamppost/sidewalk,
+/turf/open/floor/plating/sidewalk,
+/area/vtm/palm_desert/outside/residential)
 "klj" = (
 /obj/structure/vampdoor/wood{
 	dir = 4
@@ -23580,13 +23589,6 @@
 /obj/structure/chair/stool/bar/darkpack/red,
 /turf/open/floor/plating/rough,
 /area/vtm/palm_desert/interior/anarch)
-"ptM" = (
-/obj/effect/turf_decal/bordur{
-	dir = 5
-	},
-/obj/machinery/light/floor/lamppost/four,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/palm_desert/outside/commercial)
 "ptX" = (
 /obj/structure/table,
 /obj/item/ammo_box/magazine/semi9mm{
@@ -25786,10 +25788,6 @@
 	},
 /turf/open/misc/grass/nosmooth,
 /area/vtm/palm_desert/outside/office)
-"qJX" = (
-/obj/machinery/light/floor/lamppost/four,
-/turf/open/floor/plating/sidewalk/rich,
-/area/vtm/palm_desert/outside/office)
 "qKk" = (
 /obj/structure/stone_tile/surrounding_tile{
 	dir = 4
@@ -27656,6 +27654,13 @@
 /obj/effect/mapping_helpers/door/autoname,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/interior/farm)
+"rXx" = (
+/obj/effect/turf_decal/bordur{
+	dir = 9
+	},
+/obj/machinery/light/floor/lamppost/four,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/palm_desert/outside/commercial)
 "rXz" = (
 /obj/structure/chair/sofa/left/brown{
 	dir = 8
@@ -27941,10 +27946,6 @@
 /obj/machinery/light/small/directional/south,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/palm_desert/interior/farm)
-"shu" = (
-/obj/machinery/light/floor/lamppost/sidewalk,
-/turf/open/floor/plating/sidewalk,
-/area/vtm/palm_desert/outside/residential)
 "shw" = (
 /obj/effect/decal/wallpaper/grey{
 	color = "#6d6d6d"
@@ -28265,7 +28266,9 @@
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/strip)
 "srR" = (
-/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/turf_decal/bordur{
+	dir = 5
+	},
 /obj/machinery/light/floor/lamppost/four,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/commercial)
@@ -28874,10 +28877,9 @@
 /turf/open/floor/plating/canal,
 /area/vtm/interior/sabbat_lair)
 "sSZ" = (
-/obj/effect/decal/cleanable/trash,
 /obj/machinery/light/floor/lamppost/four,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/palm_desert/outside/commercial)
+/turf/open/floor/plating/sidewalk/rich,
+/area/vtm/palm_desert/outside/office)
 "sTh" = (
 /obj/structure/vampdoor/woodglass,
 /obj/effect/mapping_helpers/door/lock,
@@ -29704,6 +29706,11 @@
 "twt" = (
 /turf/open/floor/city/toilet,
 /area/vtm/palm_desert/interior/hunter)
+"twB" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/machinery/light/floor/lamppost/four,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/palm_desert/outside/commercial)
 "twD" = (
 /turf/open/floor/city/bacotell{
 	color = "#ffe1b5"
@@ -30335,13 +30342,6 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/graveyard)
-"tSB" = (
-/obj/effect/turf_decal/bordur{
-	dir = 9
-	},
-/obj/machinery/light/floor/lamppost/four,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/palm_desert/outside/commercial)
 "tTa" = (
 /obj/structure/platform/lowwall/junk/window,
 /obj/structure/barricade/wooden/crude{
@@ -61332,7 +61332,7 @@ fkd
 fkd
 doX
 doX
-ptM
+srR
 dqD
 dqD
 alZ
@@ -61928,7 +61928,7 @@ cjt
 eie
 eie
 reE
-srR
+twB
 ojz
 dte
 ceW
@@ -63156,7 +63156,7 @@ xLe
 oKS
 sVo
 sVo
-tSB
+rXx
 dqD
 dqD
 ylw
@@ -64918,7 +64918,7 @@ rvT
 afK
 tgb
 dqD
-sSZ
+drP
 ojz
 cXF
 eie
@@ -68128,7 +68128,7 @@ ygn
 xwg
 qbT
 jjf
-shu
+kkZ
 nEs
 jLq
 aEy
@@ -68152,7 +68152,7 @@ uoU
 uoU
 uoU
 uoU
-qJX
+sSZ
 cYQ
 tgl
 tgl
@@ -68160,7 +68160,7 @@ tgl
 tgl
 tgl
 heP
-qJX
+sSZ
 uoU
 shT
 epn
@@ -68730,7 +68730,7 @@ qlq
 qlq
 qlq
 nEs
-shu
+kkZ
 nsi
 eHR
 xwg
@@ -69064,7 +69064,7 @@ uoU
 uoU
 uoU
 uoU
-qJX
+sSZ
 cYQ
 tgl
 tgl
@@ -69072,7 +69072,7 @@ tgl
 tgl
 tgl
 heP
-qJX
+sSZ
 uoU
 shT
 epn
@@ -69490,7 +69490,7 @@ qlq
 qlq
 qlq
 oeb
-shu
+kkZ
 nsi
 eHR
 xwg
@@ -69648,7 +69648,7 @@ eHR
 xwg
 eHR
 jjf
-shu
+kkZ
 nEs
 bUf
 uky
@@ -70250,7 +70250,7 @@ qlq
 qlq
 qlq
 nEs
-shu
+kkZ
 nsi
 eHR
 xwg
@@ -70712,7 +70712,7 @@ eHR
 xwg
 eHR
 jjf
-shu
+kkZ
 nEs
 lil
 svy
@@ -71466,7 +71466,7 @@ eTL
 pIw
 szn
 nEs
-shu
+kkZ
 nsi
 eHR
 xwg
@@ -72080,7 +72080,7 @@ efa
 efa
 efa
 eFi
-shu
+kkZ
 nEs
 gYM
 gYM
@@ -72682,7 +72682,7 @@ chr
 chr
 chr
 nEs
-shu
+kkZ
 nsi
 eHR
 oLv
@@ -73296,7 +73296,7 @@ efa
 efa
 efa
 eFi
-shu
+kkZ
 nEs
 gYM
 gYM
@@ -74202,7 +74202,7 @@ nEs
 nEs
 nEs
 nEs
-shu
+kkZ
 nsi
 eHR
 xwg
@@ -74360,7 +74360,7 @@ eHR
 xwg
 eHR
 jjf
-shu
+kkZ
 nEs
 rVr
 voJ
@@ -75246,7 +75246,7 @@ uha
 cAL
 jjf
 nEs
-shu
+kkZ
 nEs
 nEs
 nEs
@@ -75260,7 +75260,7 @@ nEs
 nEs
 nEs
 nEs
-shu
+kkZ
 nEs
 nEs
 nEs
@@ -75728,7 +75728,7 @@ eHR
 xwg
 eHR
 jjf
-shu
+kkZ
 nEs
 tmt
 qFT
@@ -76009,7 +76009,7 @@ jjf
 nEs
 nEs
 nEs
-shu
+kkZ
 nEs
 nEs
 nsi
@@ -76026,7 +76026,7 @@ eHR
 daU
 rrv
 jjf
-shu
+kkZ
 kAt
 eHR
 xwg
@@ -76944,7 +76944,7 @@ eHR
 xwg
 eHR
 jjf
-shu
+kkZ
 nEs
 fuQ
 dJD
@@ -77073,7 +77073,7 @@ jjf
 nEs
 nEs
 nEs
-shu
+kkZ
 nEs
 nEs
 nsi
@@ -77090,7 +77090,7 @@ iDZ
 daU
 eHR
 jjf
-shu
+kkZ
 nsi
 eHR
 xwg
@@ -77830,7 +77830,7 @@ nFu
 cAL
 jjf
 nEs
-shu
+kkZ
 nEs
 nEs
 nEs
@@ -77844,7 +77844,7 @@ nEs
 nEs
 nEs
 nEs
-shu
+kkZ
 nEs
 nEs
 nEs
@@ -78768,7 +78768,7 @@ eHR
 xwg
 eHR
 jjf
-shu
+kkZ
 nEs
 nEs
 nEs
@@ -79984,7 +79984,7 @@ eHR
 xwg
 eHR
 jjf
-shu
+kkZ
 nEs
 nEs
 nEs
@@ -81656,7 +81656,7 @@ eHR
 xwg
 eHR
 jjf
-shu
+kkZ
 nEs
 fuQ
 dJD
