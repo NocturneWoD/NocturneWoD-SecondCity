@@ -30,7 +30,6 @@
 	backpack_contents = list(
 		/obj/item/knife = 1,
 		/obj/item/sharpener = 1,
-		/obj/item/choice_beacon/ingredient = 1,
 		/obj/item/card/credit = 1,
 	)
 	head = /obj/item/clothing/head/utility/chefhat

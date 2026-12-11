@@ -143,8 +143,8 @@
 #define JOB_DISPLAY_ORDER_PRIEST 9
 // NOCTURNE ADDITION END
 
-#define JOB_DISPLAY_ORDER_SUPPLY 1
-#define JOB_DISPLAY_ORDER_DEALER 2
+#define JOB_DISPLAY_ORDER_DEALER 1
+#define JOB_DISPLAY_ORDER_SUPPLY 2
 
 #define JOB_DISPLAY_ORDER_BARON 1
 #define JOB_DISPLAY_ORDER_EMISSARY 2
@@ -219,8 +219,8 @@
 #define DEPARTMENT_CAMARILLA "Camarilla"
 #define DEPARTMENT_BITFLAG_CHURCH (1<<3)
 #define DEPARTMENT_CHURCH "Church"
-#define DEPARTMENT_BITFLAG_CLINIC (1<<4)
-#define DEPARTMENT_CLINIC "Clinic"
+#define DEPARTMENT_BITFLAG_ORACLE (1<<4)
+#define DEPARTMENT_CLINIC "Clinic"           // Nocturne - I want to turn this into the Oracle department eventually
 #define DEPARTMENT_BITFLAG_ANARCH (1<<5)
 #define DEPARTMENT_ANARCH "Anarch"
 #define DEPARTMENT_BITFLAG_STRIP_CLUB (1<<6)
@@ -249,7 +249,7 @@
 #define DEPARTMENT_BITFLAG_MAGADON (1<<17)
 #define DEPARTMENT_MAGADON "Magadon"
 #define DEPARTMENT_BITFLAG_HUNTER (1<<18)
-#define DEPARTMENT_HUNTER "Bushwhacker"
+#define DEPARTMENT_HUNTER "Hunter"
 // NOCTURNE ADDITION END
 
 /* // NOCTURNE REMOVAL START
@@ -291,6 +291,8 @@ DEFINE_BITFIELD(departments_bitflags, list(
 	"MAGADON" = DEPARTMENT_BITFLAG_MAGADON,
 	"HUNTER" = DEPARTMENT_BITFLAG_HUNTER,
 	"CHURCH" = DEPARTMENT_BITFLAG_CHURCH,
+	"ORACLE" = DEPARTMENT_BITFLAG_ORACLE,
+	"STRIP_CLUB" = DEPARTMENT_BITFLAG_STRIP_CLUB,
 ))
 // NOCTURNE ADDITION END
 
@@ -304,7 +306,7 @@ DEFINE_BITFIELD(departments_bitflags, list(
 #define SUPERVISOR_SHERIFF "the Sheriff"
 #define SUPERVISOR_PRIMOGEN_BANU_HAQIM "the Banu Haqim Primogen"
 #define SUPERVISOR_BARON "the Baron"
-#define SUPERVISOR_CLINIC_DIRECTOR "the Clinic Director"
+#define SUPERVISOR_CLINIC_DIRECTOR "the Oracle"
 #define SUPERVISOR_CLUB_DIRECTOR PRIMARY_NIGHTCLUB_COMPANY + " Night Club Owner"
 #define SUPERVISOR_POLICE_CAPTAIN "the Police Captain"
 #define SUPERVISOR_POLICE_CAPTAIN_AND_SERGEANT "the Police Captain and Sergeant"
@@ -316,7 +318,7 @@ DEFINE_BITFIELD(departments_bitflags, list(
 
 // Playtime tracking system, see jobs_exp.dm
 // weird one.
-#define EXP_TYPE_KINDRED "Kindred"
+#define EXP_TYPE_PLAYTIME "Playtime"
 #define EXP_TYPE_GAIA "Garou Nation"
 #define EXP_TYPE_SPIRAL "Pentex"
 #define EXP_TYPE_CAMARILLA "Camarilla Authorities"
@@ -324,12 +326,9 @@ DEFINE_BITFIELD(departments_bitflags, list(
 #define EXP_TYPE_CHANTRY "Chantry"
 #define EXP_TYPE_ANARCH "Anarchs"
 #define EXP_TYPE_SABBAT "Sabbat"
-#define EXP_TYPE_COUNCIL "Camarilla Primogen Council"
 #define EXP_TYPE_POLICE "Police Force"
-#define EXP_TYPE_NATIONAL_SECURITY "National Security"
 #define EXP_TYPE_SERVICES "City Services"
-// this prob should just say clinic genericly.
-#define EXP_TYPE_CLINIC "St. John's Clinic"
+#define EXP_TYPE_CLINIC "Clinic"
 #define EXP_TYPE_GIOVANNI "Giovanni Family"
 #define EXP_TYPE_MANOR "Tzimisce Manor"
 #define EXP_TYPE_CHURCH "Church"
@@ -338,3 +337,8 @@ DEFINE_BITFIELD(departments_bitflags, list(
 #define EXP_TYPE_MAGADON "Magadon"
 #define EXP_TYPE_HUNTER "Hunter"
 // NOCTURNE ADDITION END
+#define EXP_TYPE_SOCIETY_OF_LEOPOLD "Society of Leopold"
+
+#define EXP_REQ_CRITICAL 720
+#define EXP_REQ_HEAD 360
+#define EXP_REQ_MINOR 180

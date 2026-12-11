@@ -1,6 +1,6 @@
 /datum/job/vampire/hunter_cell_head
 	title = JOB_HUNTER_CELL_HEAD
-	description = "You are the leader of " + CITY_NAME + "'s local hunter cell, the Bushwhackers. Follow the will of God and lead His holy army to purge the supernatural forces of Hell from your community."
+	description = "You are the leader of " + CITY_NAME + "'s local hunter cell, Network Zero. Follow the will of God and lead His holy army to purge the supernatural forces of Hell from your community."
 	auto_deadmin_role_flags = DEADMIN_POSITION_HEAD
 	faction = FACTION_CITY
 	total_positions = 1

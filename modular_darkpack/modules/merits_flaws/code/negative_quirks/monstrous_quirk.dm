@@ -1,6 +1,11 @@
 /datum/quirk/darkpack/monstrous
 	name = "Monstrous"
-	desc = "Your physical form was twisted and reflects your beastly state openly, clearly not of natural source to any who lay eyes upon it. You barely recognize yourself in the mirror as you look more like a savage monster than human. Your appearance rating must always be zero, and your appearance violates the Masquerade, meaning you must always wear a mask in public. Nosferatu and other bloodlines whose appearance start at zero cannot take this flaw."
+	desc = {"Your physical form was twisted and reflects your beastly state openly, clearly not of
+			natural source to any who lay eyes upon it. You barely recognize yourself in the mirror
+			as you look more like a savage monster than human. Your appearance rating must always
+			be zero, and your appearance violates the Masquerade, meaning you must always wear a
+			mask in public. Nosferatu and other bloodlines whose appearance start at zero cannot
+			take this flaw."}
 	value = -3
 	mob_trait = TRAIT_MONSTROUS
 	gain_text = span_notice("Your physical form is corrupted, taking a horrific appearance...")
@@ -16,6 +21,9 @@
 	if(!human_holder)
 		return
 	human_holder.rot_body(1)
-	ADD_TRAIT(human_holder, TRAIT_MASQUERADE_VIOLATING_FACE, "Monstrous")
-	if(human_holder.st_get_stat(STAT_APPEARANCE) > 0)
-		human_holder.st_add_stat_mod(STAT_APPEARANCE, -human_holder.st_get_stat(STAT_APPEARANCE), "Monstrous")
+	ADD_TRAIT(human_holder, TRAIT_MASQUERADE_VIOLATING_FACE, type)
+	human_holder.st_add_stat_clamp(STAT_APPEARANCE, 0, type)
+
+/datum/quirk/darkpack/monstrous/remove()
+	. = ..()
+	quirk_holder.st_remove_stat_clamp(STAT_APPEARANCE, type)

@@ -16,7 +16,12 @@ Remember to update _globalvars/traits.dm if you're adding/removing/renaming trai
 #define STATION_TRAIT_STRAY_MIGRATION "station_trait_stray_migration"
 #define STATION_TRAIT_WILD_MASQUERADE "station_trait_wild_masquerade"
 
+/// Prevents passive fire acts from igniting the ground below it.
+#define TRAIT_ELEVATED_FLAME "elevated_flame" // TURF_FIRE
+
 // Mob traits
+/// Prevent any data being written to pref for this mob
+#define TRAIT_NO_CANON "no_canon"
 
 // If the user is unbondable via blood bonds.
 #define TRAIT_UNBONDABLE "unbondable"
@@ -34,6 +39,7 @@ Remember to update _globalvars/traits.dm if you're adding/removing/renaming trai
 #define TRAIT_STAKE_RESISTANT "stake_resistant"
 #define TRAIT_STAKE_IMMUNE "stake_immune"
 #define TRAIT_STAKED "staked"
+#define TRAIT_DECOMPOSED "decomposed"
 #define TRAIT_LAZY "lazy"
 #define TRAIT_HOMOSEXUAL "homosexual"
 #define TRAIT_HUNTED "hunted"
@@ -76,6 +82,8 @@ Remember to update _globalvars/traits.dm if you're adding/removing/renaming trai
 #define TRAIT_SENSITIVE_HUMANITY "sensitive_humanity"
 /// Difficulty rolls to resist or guide frenzy are two higher. They can also never spend willpower to avoid frenzy
 #define TRAIT_DIFFICULT_FRENZY "difficult_frenzy"
+/// Difficulty rolls to resist or guide frenzy are one lower.
+#define TRAIT_FRENZY_RESISTANT "frenzy_resistant"
 /// Difficulty rolls to rage roles are one higher.
 #define TRAIT_DIFFICULT_RAGE "difficult_rage"
 // Setite weakness, sunlight is particularly bad bad.
@@ -107,9 +115,10 @@ Remember to update _globalvars/traits.dm if you're adding/removing/renaming trai
 /// Stepping on glass shards immunity. Currently used for a couple Garou forms but could be used elsewhere.
 #define TRAIT_HARDENED_SOLES "hardened_soles"
 
-
-// Allows the user to pass through doors
 #define TRAIT_IN_FRENZY "in_frenzy"
+
+// Can't examine people
+#define TRAIT_CANNOT_FOCUS "cannot_focus"
 
 // Is the mob silenced (by Quietus 1 for example)
 #define TRAIT_SILENCED "silenced"
@@ -146,6 +155,9 @@ Remember to update _globalvars/traits.dm if you're adding/removing/renaming trai
 #define TRAIT_NO_LYING_ANGLE "no_lying_angle"
 // Expensive but allows us to ensure there resting gets updated.
 #define TRAIT_TRANSFORM_UPDATES_ICON "transform_updates_icon"
+#define TRAIT_OPENS_MOONGATES "opens_moongates"
+/// Friends and allowed to interact with the main gaian caern
+#define TRAIT_GAIA_CAERN_FRIEND "gaia_caern_friend"
 // Fera both grants a flight ability, and has the sprites to support such a thing. (Presently only designed to supprot feral form.)
 #define TRAIT_FERA_FLIGHT "fera_flight"
 #define TRAIT_SILVER_WEAKNESS "silver_weakness"
@@ -170,16 +182,22 @@ Remember to update _globalvars/traits.dm if you're adding/removing/renaming trai
 /// If the mob can't have surgery done on it. See: Blood form Tzimisce
 #define TRAIT_SURGERY_INAPPLICABLE "surgery_inapplicable"
 // BELOW ARE ALL MERITS/FLAWS
+#define TRAIT_ABYSSAL_EYES "abyssal_eyes"
 #define TRAIT_ACUTE_HEARING "acute_hearing"
+#define TRAIT_AMBIDEXTROUS "ambidextrous"
 #define TRAIT_ANIMAL_MUSK "animal_musk"
+#define TRAIT_ANTHROPIC_TASTE "anthropic_taste"
 #define TRAIT_BANNED_TRANSFORMATION "banned_transformation"
 #define TRAIT_BEACON_OF_THE_UNHOLY "beacon_of_the_unholy"
 #define TRAIT_BETRAYERS_MARK "betrayers_mark"
+#define TRAIT_BLOOD_SORCERY_PRODIGY "blood_sorcery_prodigy"
 #define TRAIT_CALM_HEART "calm_heart"
+#define TRAIT_COLDLY_LOGICAL "coldly_logical"
 #define TRAIT_DISFIGURED_APPEARANCE "disfigured_appearance"
 #define TRAIT_DULLFANGS "dullfangs"
 #define TRAIT_EAT_FOOD "eat_food"
 #define TRAIT_EFFICIENT_DIGESTION "efficient_digestion"
+#define TRAIT_ENCHANTING_VOICE "enchanting_voice"
 #define TRAIT_FAIR_GLABRO "fair_glabro"
 #define TRAIT_GLOWING_EYES "glowing_eyes"
 #define TRAIT_GRAVE_SMELL "grave_smell"
@@ -187,6 +205,7 @@ Remember to update _globalvars/traits.dm if you're adding/removing/renaming trai
 #define TRAIT_HORRIFIC_APPEARANCE "horrific_appearance"
 #define TRAIT_HUGE_SIZE "huge_size"
 #define TRAIT_ILLEGAL_IDENTITY "illegal_identity" // GOVERNMENT
+#define TRAIT_IRON_WILL "iron_will"
 #define TRAIT_MERIT_UNTAMABLE "merit_untamable"
 #define TRAIT_METAMORPH "metamorph"
 #define TRAIT_MONSTROUS "monstrous"
@@ -195,6 +214,7 @@ Remember to update _globalvars/traits.dm if you're adding/removing/renaming trai
 #define TRAIT_PIERCED_VEIL "pierced_veil"
 #define TRAIT_PREY_EXCLUSION "prey_exclusion"
 #define TRAIT_PROMETHEAN_CLAY "promethean_clay"
+#define TRAIT_RITE_OF_TALISMAN_DEDICATION "rite_of_talisman_dedication"
 #define TRAIT_SANGUINE_INCONGRUITY "sanguine_incongruity"
 #define TRAIT_STILLNESS_OF_DEATH "stillness_of_death"
 #define TRAIT_THE_LARGEST_MAW "the_largest_maw"
@@ -205,6 +225,12 @@ Remember to update _globalvars/traits.dm if you're adding/removing/renaming trai
 #define TRAIT_VAMPIRE_TERRITORIAL "territorial"
 #define TRAIT_VICTIM_OF_THE_MASQUERADE "victim_of_the_masquerade"
 #define TRAIT_WEAK_WILLED "weak_willed"
+#define TRAIT_PRIMAL_PERCEPTION "primal_perception"
+#define TRAIT_UNSCENTED "unscented"
+#define TRAIT_RECOGNIZE_WEREWOLVES "recognize_werewolves"
+#define TRAIT_OUTSIDER "outsider"
+#define TRAIT_VEILED "veiled"
+#define TRAIT_GOOD_OLD_BOY_OR_GIRL "good_old_boy_or_girl"
 
 // Below are traits given by items/clothing being equiped or worn
 #define TRAIT_BRASSKNUCKLES "brassknuckles"

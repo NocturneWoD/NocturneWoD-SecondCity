@@ -8,18 +8,19 @@
 ●●● The Forgetful Mind: Wits + Subterfuge
 ●●●● Conditioning: Charisma + Leadership
 ●●●●● Possession: Charisma + Intimidation"}
+	id = DISCIPLINE_DOMINATE
 	icon_state = "dominate"
 	power_type = /datum/discipline_power/dominate
 	var/list/botched_targets //a lazylist of weakrefs
 
-/datum/discipline/dominate/post_gain()
+/datum/discipline/dominate/post_gain(post_gain_applied)
 	. = ..()
 	if(level >= 4)
 		RegisterSignal(owner, COMSIG_MOB_EMOTE, PROC_REF(on_snap))
 
 /datum/discipline/dominate/post_loss()
-	. = ..()
 	UnregisterSignal(owner, COMSIG_MOB_EMOTE)
+	return ..()
 
 /datum/discipline/dominate/proc/on_snap(atom/source, datum/emote/emote_args)
 	SIGNAL_HANDLER
@@ -59,6 +60,7 @@
 	name = "Dominate power name"
 	desc = "Dominate power description"
 	vitae_cost = 0 //No Dominate 1-5 abilities cost blood.
+	frenzy_usable = FALSE
 
 	activate_sound = 'modular_darkpack/modules/powers/sounds/dominate.ogg'
 
@@ -115,6 +117,9 @@
 
 	var/theirpower = target.st_get_stat(STAT_TEMPORARY_WILLPOWER)
 
+	if(HAS_TRAIT(target, TRAIT_IRON_WILL))
+		theirpower += 3
+
 	//tremere have built-in safeguards to easily dominate their stone servitors
 	if(HAS_TRAIT(target, TRAIT_WEAK_TO_DOMINATE))
 		theirpower -= 2
@@ -122,8 +127,14 @@
 	if(HAS_TRAIT(target, TRAIT_WEAK_WILLED))
 		theirpower -= 2
 
+	if(HAS_TRAIT(target, TRAIT_IN_FRENZY))
+		theirpower += 2
+
 	if((!(owner.obscured_slots & HIDEFACE))&(HAS_TRAIT(owner, TRAIT_DISFIGURED_APPEARANCE))) // Are we visibly disfigured?
 		theirpower += 2
+
+	if(HAS_TRAIT(owner, TRAIT_ENCHANTING_VOICE))
+		theirpower -= 2
 
 	if(!get_kindred_splat(target)) // Is our target mortal?
 		if(HAS_TRAIT(owner, TRAIT_GRAVE_SMELL)) // Are we stinky?
@@ -545,7 +556,7 @@
 
 /datum/discipline_power/dominate/autonomic_mastery/pre_activation_checks(mob/living/carbon/human/target)
 
-	var/roll_success = dominate_check(owner, target)
+	var/roll_success = dominate_check(owner, target, list(STAT_MANIPULATION, STAT_INTIMIDATION))
 	if(roll_success)
 		return TRUE
 	else
@@ -561,23 +572,23 @@
 		return
 	switch(order)
 		if("Sleep")
-			owner.say("Sleep")
+			owner.say("Sleep.")
 			target.Sleeping(200)
 			to_chat(target, span_danger("You feel suddenly exhausted"))
 			SEND_SOUND(target, sound('modular_darkpack/modules/powers/sounds/dominate.ogg'))
 		if("Wake")
-			owner.say("Wake")
+			owner.say("Wake.")
 			target.SetSleeping(0)
 			to_chat(target, span_danger("You feel suddenly energetic"))
 			SEND_SOUND(target, sound('modular_darkpack/modules/powers/sounds/dominate.ogg'))
 		if("Heart Attack")
-			owner.say("Die")
+			owner.say("Die.")
 			target.adjust_stamina_loss(60, FALSE)
 			target.set_heartattack(TRUE)
 			to_chat(target, span_danger("You feel a terrible pain in your chest!"))
 			SEND_SOUND(target, sound('modular_darkpack/modules/powers/sounds/dominate.ogg'))
 		if("Revive")
-			owner.say("Live")
+			owner.say("Live.")
 			target.set_heartattack(FALSE)
 			to_chat(target, span_danger("You feel your heart pound!"))
 			target.revive()
