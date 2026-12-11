@@ -10,11 +10,11 @@
 
 	display_order = JOB_DISPLAY_ORDER_DOCTOR
 	departments_list = list(
-		/datum/job_department/clinic,
+	//	/datum/job_department/clinic, // Nocturne removal
 	)
 
 	tgui_icon = FA_ICON_STAFF_SNAKE
-	
+
 	known_contacts = list(
 		JOB_CLINIC_DIRECTOR,
 		JOB_DOCTOR,
