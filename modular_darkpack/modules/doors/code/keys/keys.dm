@@ -57,6 +57,7 @@ GLOBAL_LIST_INIT(city_door_lock_ids, list())
 		LOCKACCESS_JAZZ_CLUB,
 		LOCKACCESS_PRIMOGEN,
 		LOCKACCESS_JAZZ_CLUB_DELIVERY,
+		LOCKACCESS_STRIP, // nocturne change
 	)
 	color = "#bd3327"
 
@@ -234,6 +235,7 @@ GLOBAL_LIST_INIT(city_door_lock_ids, list())
 	name = "sexy keys"
 	accesslocks = list(
 		LOCKACCESS_TOREADOR,
+		LOCKACCESS_STRIP, // nocturne change - toreadors get strip clubs
 		"toreador1",
 		"toreador2",
 		"toreador3",
@@ -263,9 +265,10 @@ GLOBAL_LIST_INIT(city_door_lock_ids, list())
 		LOCKACCESS_PRIMOGEN_TOREADOR,
 		LOCKACCESS_TOREADOR,
 		LOCKACCESS_PRIMOGEN,
-		LOCKACCESS_JAZZ_CLUB,
+		LOCKACCESS_STRIP, // Nocturne change - Toreadors get jizz instead of jazz
 		LOCKACCESS_CAMARILLA,
-		LOCKACCESS_JAZZ_CLUB_DELIVERY,
+		// LOCKACCESS_JAZZ_CLUB,
+		// LOCKACCESS_JAZZ_CLUB_DELIVERY,
 	)
 	color = "#ff2fc4"
 
