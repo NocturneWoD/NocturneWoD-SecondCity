@@ -2479,7 +2479,6 @@
 "bDp" = (
 /obj/effect/turf_decal/siding/purple/corner,
 /turf/open/floor/city/plating_mono,
-/turf/open/floor/city/plating_mono,
 /area/vtm/interior/strip)
 "bDN" = (
 /obj/structure/closet/crate/large,
@@ -6071,14 +6070,6 @@
 /obj/effect/turf_decal/siding/wood/light,
 /turf/open/floor/carpet/royalblack,
 /area/vtm/palm_desert/interior/giovanni/mansion)
-"dSh" = (
-/obj/structure/platform/lowwall/junk,
-/obj/structure/railing{
-	dir = 5
-	},
-/turf/open/floor/city/plating_mono,
-/turf/open/floor/city/plating_mono,
-/area/vtm/interior/strip)
 "dSm" = (
 /obj/structure/chair/darkpack/green,
 /turf/open/floor/wood/smooth,
@@ -13974,7 +13965,7 @@
 /area/vtm/palm_desert/outside/residential)
 "iQI" = (
 /obj/structure/platform/lowwall/bar,
-/turf/open/floor/plating/sidewalk/poor,
+/turf/open/floor/city/plating_mono,
 /area/vtm/palm_desert/outside/industrial)
 "iQK" = (
 /obj/effect/turf_decal/bordur/corner,
@@ -14053,7 +14044,6 @@
 /obj/structure/railing{
 	dir = 9
 	},
-/turf/open/floor/city/plating_mono,
 /turf/open/floor/city/plating_mono,
 /area/vtm/interior/strip)
 "iSP" = (
@@ -18367,7 +18357,6 @@
 /obj/effect/turf_decal/siding/dark/corner{
 	dir = 4
 	},
-/turf/open/floor/city/plating_mono,
 /turf/open/floor/city/plating_mono,
 /area/vtm/interior/strip)
 "lwX" = (
@@ -22703,15 +22692,6 @@
 /obj/structure/table/no_smooth/large/metal,
 /turf/open/floor/city/plating_mono,
 /area/vtm/palm_desert/interior/giovanni)
-"omC" = (
-/obj/structure/platform/lowwall/junk,
-/obj/structure/railing{
-	dir = 9
-	},
-/turf/open/space/basic,
-/turf/open/space/basic,
-/turf/open/floor/city/plating_mono,
-/area/vtm/interior/strip)
 "omG" = (
 /obj/machinery/light/red/dim/directional/north,
 /turf/open/floor/carpet/neon/simple/red,
@@ -24999,10 +24979,6 @@
 /obj/effect/landmark/navigate_destination,
 /turf/open/floor/carpet/red,
 /area/vtm/palm_desert/interior/millennium)
-"pCB" = (
-/turf/open/floor/city/plating_mono,
-/turf/open/floor/city/plating_mono,
-/area/vtm/interior/strip)
 "pCR" = (
 /obj/effect/turf_decal/siding/wideplating/dark{
 	dir = 8
@@ -78744,7 +78720,7 @@ qHX
 rqR
 iKB
 lCt
-pCB
+waz
 bDp
 aJG
 nSY
@@ -79051,7 +79027,7 @@ bzy
 gOz
 laf
 xUZ
-omC
+iSI
 gHK
 kpx
 mGj
@@ -79203,7 +79179,7 @@ dRw
 gOz
 laf
 xCw
-dSh
+bty
 gxU
 niB
 dvO
