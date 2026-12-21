@@ -71,6 +71,7 @@ GLOBAL_LIST_INIT(city_door_lock_ids, list())
 		LOCKACCESS_PRIMOGEN,
 		LOCKACCESS_CLERK,
 		LOCKACCESS_JAZZ_CLUB_DELIVERY,
+		LOCKACCESS_STRIP, // nocturne change
 	)
 	color = "#bd3327"
 
