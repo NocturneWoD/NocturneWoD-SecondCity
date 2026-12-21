@@ -3064,6 +3064,10 @@
 	},
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/chair/sofa/left/brown,
+/obj/effect/decal/graffiti/large{
+	pixel_x = -14;
+	pixel_y = 0
+	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/industrial)
 "bZZ" = (
@@ -13481,6 +13485,7 @@
 /obj/structure/chair/wood/darkpack{
 	dir = 4
 	},
+/obj/effect/decal/graffiti,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/palm_desert/outside/industrial)
 "iBp" = (
@@ -16205,6 +16210,7 @@
 /obj/structure/railing{
 	dir = 8
 	},
+/obj/structure/pole,
 /turf/open/floor/light/colour_cycle,
 /area/vtm/interior/strip)
 "kiu" = (
@@ -22484,6 +22490,7 @@
 /obj/structure/railing{
 	dir = 4
 	},
+/mob/living/carbon/human/npc/stripper,
 /turf/open/floor/light/colour_cycle,
 /area/vtm/interior/strip)
 "ocj" = (
@@ -24286,6 +24293,14 @@
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/palm_desert/interior/restaurant)
+"pgq" = (
+/obj/fake_platform/stone,
+/obj/effect/decal/graffiti/large{
+	pixel_x = -14;
+	pixel_y = 0
+	},
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/palm_desert/outside/industrial)
 "pgC" = (
 /obj/item/paper_bin{
 	pixel_y = 6
@@ -33871,6 +33886,9 @@
 "vos" = (
 /obj/effect/vip_barrier/stripclub{
 	dir = 8
+	},
+/obj/structure/curtain/cloth{
+	color = "#6e2759"
 	},
 /turf/open/floor/city/plating_mono,
 /area/vtm/interior/strip)
@@ -78442,7 +78460,7 @@ lql
 lql
 pIE
 gYM
-gYM
+yew
 rpx
 sfa
 jtB
@@ -78897,7 +78915,7 @@ lql
 vtd
 cnZ
 lql
-bPm
+pgq
 gYM
 sfa
 fdi
@@ -79193,8 +79211,8 @@ iSI
 gHK
 kpx
 mGj
-mGj
 jRb
+mGj
 kij
 mGj
 rEP
@@ -101847,7 +101865,7 @@ dWr
 dWr
 dWr
 uXx
-mYF
+waz
 fbx
 lql
 qhV
