@@ -28,7 +28,7 @@
 /datum/status_effect/werewolf_soaking/on_remove()
 	. = ..()
 
-    if (ishuman(owner))
+	if (ishuman(owner))
 		owner.remove_inner_armor(/datum/armor/werewolf)
 // Nocturne change end
 // Equal to Fortitude 4; 4x15 (60) for bash, 4x10 (40) for agg on fort 4
