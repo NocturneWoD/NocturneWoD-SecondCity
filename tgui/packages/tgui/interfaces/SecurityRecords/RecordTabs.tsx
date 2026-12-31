@@ -13,7 +13,6 @@ import {
   Tabs,
 } from 'tgui-core/components';
 
-import { JOB2ICON } from '../common/JobToIcon';
 import { CRIMESTATUS2COLOR } from './constants';
 import { isRecordMatch } from './helpers';
 import type { SecurityRecord, SecurityRecordsData } from './types';
@@ -68,7 +67,8 @@ export const SecurityRecordTabs = (props) => {
               Create
             </Button>
           </Stack.Item>
-          <Stack.Item>
+          {/* DARKPACK REMOVAL START - Security console and records */}
+          {/* <Stack.Item>
             <Button.Confirm
               content="Purge"
               disabled={!higher_access || !station_z}
@@ -76,7 +76,8 @@ export const SecurityRecordTabs = (props) => {
               onClick={() => act('purge_records')}
               tooltip="Wipe criminal record data."
             />
-          </Stack.Item>
+          </Stack.Item> */}
+          {/* DARKPACK REMOVAL END */}
         </Stack>
       </Stack.Item>
     </Stack>
@@ -92,7 +93,7 @@ const CrewTab = (props: { record: SecurityRecord }) => {
   const { act, data } = useBackend<SecurityRecordsData>();
   const { assigned_view } = data;
   const { record } = props;
-  const { crew_ref, name, trim, wanted_status } = record;
+  const { crew_ref, name, job_icon, wanted_status } = record;
 
   /** Chooses a record */
   const selectRecord = (record: SecurityRecord) => {
@@ -122,7 +123,7 @@ const CrewTab = (props: { record: SecurityRecord }) => {
       selected={isSelected}
     >
       <Box bold={isSelected} color={CRIMESTATUS2COLOR[wanted_status]}>
-        <Icon name={JOB2ICON[trim] || 'question'} /> {name}
+        <Icon name={job_icon || 'question'} /> {name}
       </Box>
     </Tabs.Tab>
   );

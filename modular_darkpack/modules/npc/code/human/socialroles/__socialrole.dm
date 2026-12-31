@@ -338,23 +338,23 @@
 		age = rand(socialrole.min_age, socialrole.max_age)
 		skin_tone = pick(socialrole.s_tones)
 
-		if (age >= 55 && dna.species.id != SPECIES_ANTHRO) // NOCTURNE EDIT - ORIGINAL: if (age >= 55)
-			set_haircolor("#a2a2a2")
-			set_facial_haircolor(hair_color)
+		if (age >= 55 && dna.species.id != SPECIES_ANTHRO) // NOCTURNE EDIT - ORIGINAL: if (age >= 55))
+			set_haircolor("#a2a2a2", update = FALSE)
+			set_facial_haircolor(hair_color, update = FALSE)
 		else
-			set_haircolor(pick(socialrole.hair_colors))
-			set_facial_haircolor(hair_color)
+			set_haircolor(pick(socialrole.hair_colors), update = FALSE)
+			set_facial_haircolor(hair_color, update = FALSE)
 		if (gender == MALE)
-			set_hairstyle(pick(socialrole.male_hair))
+			set_hairstyle(pick(socialrole.male_hair), update = FALSE)
 			if (prob(25) || age >= 25)
-				set_facial_hairstyle(pick(socialrole.male_facial))
+				set_facial_hairstyle(pick(socialrole.male_facial), update = FALSE)
 			else
-				set_facial_hairstyle("Shaved")
+				set_facial_hairstyle("Shaved", update = FALSE)
 			random_name = "[pick(m_names)] [pick(s_names)]"
 			fully_replace_character_name(newname = random_name)
 		else
-			set_hairstyle(pick(socialrole.female_hair))
-			set_facial_hairstyle("Shaved")
+			set_hairstyle(pick(socialrole.female_hair), update = FALSE)
+			set_facial_hairstyle("Shaved", update = FALSE)
 			random_name = "[pick(f_names)] [pick(s_names)]"
 			fully_replace_character_name(newname = random_name)
 
@@ -369,6 +369,8 @@
 			socks = random_socks()
 
 		update_body(is_creating = (dna.species.id == SPECIES_ANTHRO)) // NOCTURNE EDIT - ORIGINAL: update_body()
+		// needed to also redraw hair
+		update_hair()
 
 	// this should be refactored into just... applying a premade outfit
 	var/datum/outfit/O = new()
@@ -399,18 +401,18 @@
 
 	if (check_holidays(FESTIVE_SEASON))
 		if (!length(O.suit))
-			O.suit = list(
+			O.suit = pick(list(
 				/obj/item/clothing/suit/vampire/coat/winter,
 				/obj/item/clothing/suit/vampire/coat/winter/alt
-			)
+			))
 		if (!length(O.neck) && prob(50))
-			O.neck = list(
+			O.neck = pick(list(
 				/obj/item/clothing/neck/vampire/scarf/red,
 				/obj/item/clothing/neck/vampire/scarf,
 				/obj/item/clothing/neck/vampire/scarf/blue,
 				/obj/item/clothing/neck/vampire/scarf/green,
 				/obj/item/clothing/neck/vampire/scarf/white
-			)
+			))
 
 	if(socialrole.id_type)
 		O.id = socialrole.id_type

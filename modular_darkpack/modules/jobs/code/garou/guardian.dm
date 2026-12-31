@@ -9,8 +9,6 @@
 	req_admin_notify = 1
 	/* // NOCTURNE REMOVAL START
 	minimal_player_age = 25
-	exp_requirements = 50
-	exp_required_type = EXP_TYPE_GAIA
 	exp_required_type_department = EXP_TYPE_GAIA
 	*/ // NOCTURNE REMOVAL END
 	exp_granted_type = EXP_TYPE_GAIA
@@ -26,15 +24,18 @@
 		/datum/job_department/gaia,
 	)
 
+	tgui_icon = FA_ICON_SHIELD_DOG
+
 	known_contacts = list(
-		"Councillor",
-		"Truthcatcher",
-		"Warder",
-		"Wyrmfoe"
+		JOB_GAROU_COUNCIL,
+		JOB_GAROU_TRUTHCATCHER,
+		JOB_GAROU_WARDER,
+		JOB_GAROU_WYRMFOE,
+		JOB_GAROU_GUARDIAN
 	)
 
 /datum/outfit/job/vampire/guardian
-	name = "Sept Guardian"
+	name = JOB_GAROU_GUARDIAN
 	jobtype = /datum/job/vampire/guardian
 
 	id = /obj/item/card/park_ranger
@@ -44,6 +45,6 @@
 	belt = /obj/item/melee/baton/vamp
 	gloves = /obj/item/clothing/gloves/vampire/leather
 	suit = /obj/item/clothing/suit/vampire/jacket
-	l_pocket = /obj/item/smartphone
 	r_pocket = /obj/item/vamp/keys/nps
+	l_pocket = /obj/item/smartphone/garou_guardian
 	backpack_contents = list(/obj/item/card/credit=1)

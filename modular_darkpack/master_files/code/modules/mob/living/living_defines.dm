@@ -1,5 +1,6 @@
 /mob/living
 	has_emotion = TRUE
+	mob_flags = MOB_HAS_SCREENTIPS_NAME_OVERRIDE
 
 	//Damage related vars, NOTE: THESE SHOULD ONLY BE MODIFIED BY PROCS
 	///Aggravated damage caused by supernatural attacks.
@@ -20,6 +21,9 @@
 	/// The quality of the mobs blood when drank from. Decides how much BP a vampire will regain.
 	var/bloodquality = BLOOD_QUALITY_LOW
 
+	// "True faith" stuff, only used for the cross rn
+	COOLDOWN_DECLARE(true_faith_cd)
+
 	COOLDOWN_DECLARE(masquerade_timer)
 	var/masquerade_score = 5
 
@@ -31,8 +35,6 @@
 	/// Multiplier for how efficently bloodpool is spent for BLOODPOWER SPECIFICLY
 	var/blood_efficiency = 1
 	var/thaum_damage_plus = 0
-	// DARKPACK TODO - FRENZY - (This never did FUCK anything.)
-	var/frenzy_chance_boost = 10
 
 	var/resistant_to_disciplines = FALSE
 
@@ -54,3 +56,6 @@
 	var/collected_souls = 0
 
 	var/last_shown_area_name // AREAS
+
+	/// Lazy list of weakrefs for mobs the user has tasted the blood of
+	var/list/mobs_tasted_blood_of // WEREWOLF

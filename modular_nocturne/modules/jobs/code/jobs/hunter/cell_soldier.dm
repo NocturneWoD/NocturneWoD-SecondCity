@@ -1,6 +1,6 @@
 /datum/job/vampire/hunter_cell_soldier
 	title = JOB_HUNTER_CELL_SOLDIER
-	description = "You are a solider of " + CITY_NAME + "'s local hunter cell, the Bushwhackers. Follow the will of the Field Lead and serve as God's sword to purge the supernatural from your community."
+	description = "You are a solider of " + CITY_NAME + "'s local hunter cell, Network Zero. Follow the will of the Field Lead and serve as God's sword to purge the supernatural from your community."
 	auto_deadmin_role_flags = DEADMIN_POSITION_HEAD
 	faction = FACTION_CITY
 	total_positions = 4

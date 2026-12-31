@@ -29,9 +29,9 @@
 	display_order = DEPARTMENT_DISPLAY_ORDER_CHURCH // NOCTURNE EDIT - ORIGINAL: display_order = 2
 	ui_color = "#8c66a5"
 
-/datum/job_department/clinic
+/datum/job_department/oracle
 	department_name = DEPARTMENT_CLINIC
-	department_bitflags = DEPARTMENT_BITFLAG_CLINIC
+	department_bitflags = DEPARTMENT_BITFLAG_ORACLE
 	department_head = /datum/job/vampire/primogen_malkavian
 	department_experience_type = EXP_TYPE_CLINIC
 	display_order = DEPARTMENT_DISPLAY_ORDER_CLINIC // NOCTURNE EDIT - ORIGINAL: display_order = 3
@@ -128,6 +128,7 @@
 	department_bitflags = DEPARTMENT_BITFLAG_CITY_SERVICES
 	department_head = /datum/job/vampire/aide // NOCTURNE ADDITION
 	display_order = DEPARTMENT_DISPLAY_ORDER_CITY_SERVICES // NOCTURNE EDIT - ORIGINAL: display_order = 14
+	department_experience_type = EXP_TYPE_SERVICES
 	// give its own ui color?
 
 // Antag*
@@ -135,8 +136,7 @@
 	department_name = DEPARTMENT_SOCIETY_OF_LEOPOLD
 	department_bitflags = DEPARTMENT_BITFLAG_SOCIETY_OF_LEOPOLD
 	department_head = /datum/job/vampire/abbe
-	// why are you reusing the church xp.
-	department_experience_type = EXP_TYPE_CHURCH
+	department_experience_type = EXP_TYPE_SOCIETY_OF_LEOPOLD
 	display_order = DEPARTMENT_DISPLAY_ORDER_SOCIETY_OF_LEOPOLD // NOCTURNE EDIT - ORIGINAL: display_order = 15
 	ui_color = "#fff022"
 
