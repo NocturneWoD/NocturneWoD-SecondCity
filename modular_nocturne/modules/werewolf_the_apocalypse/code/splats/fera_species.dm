@@ -18,18 +18,18 @@
 
 // Nocturne change start
 /datum/status_effect/werewolf_soaking/on_apply()
-    . = ..()
-    if (!.)
-        return
+	. = ..()
+	if (!.)
+		return
 
-    if (ishuman(owner))
-        owner.add_inner_armor(/datum/armor/werewolf)
+	if (ishuman(owner))
+		owner.add_inner_armor(/datum/armor/werewolf)
 
 /datum/status_effect/werewolf_soaking/on_remove()
-    . = ..()
+	. = ..()
 
     if (ishuman(owner))
-        owner.remove_inner_armor(/datum/armor/werewolf)
+		owner.remove_inner_armor(/datum/armor/werewolf)
 // Nocturne change end
 // Equal to Fortitude 4; 4x15 (60) for bash, 4x10 (40) for agg on fort 4
 // If it's too weak you can tune up to Fort 5 (75 bash and 60 agg) but that felt too strong when tried w/ the passive regen.
