@@ -1,0 +1,5 @@
+author: "Yakarume"
+delete-after: True
+changes:
+  - rscadd: "Renovated Dora Club"
+  - qol: "Added Strip Club Access to sheriff keys"

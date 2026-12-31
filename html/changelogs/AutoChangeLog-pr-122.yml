@@ -1,0 +1,4 @@
+author: "Yakarume"
+delete-after: True
+changes:
+  - bugfix: "fixed toreador primogen keys"
